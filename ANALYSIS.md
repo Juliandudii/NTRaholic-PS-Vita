@@ -190,8 +190,8 @@ What the port needs at most, measured there:
 | | |
 |---|---|
 | Draws in one frame | 124 |
-| C++ objects, sound and files | 48 MB of 72 MB |
-| C# objects | 49 MB of 80 MB |
+| C++ objects, sound and files | 64 MB of 80 MB, all stories in one go |
+| C# objects | 34 MB of 72 MB |
 | Pictures that one frame needs | 79 MB in stories and 103 MB close up at home, of 109 MB |
 
 `SPEED.md` has the times.

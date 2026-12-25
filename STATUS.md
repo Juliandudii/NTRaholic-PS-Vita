@@ -92,6 +92,8 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 | Walking in three places | 12,000 ways, never into something, never stuck |
 | Saving, overwriting, deleting, loading and photos in awkward moments | All right |
 | Kept picture against a full repaint | 550 pictures, no difference |
+| Time for each picture on the model of the Vita's processor, all 114 stories and replays and all 48 chats | 178,149 visible pictures, none over 16.67 ms. Average 3.6 ms, slowest 16.08 ms |
+| Memory in all of these | At most 60 of 80 MB for the program, 31 of 72 MB for the game's C# objects, nothing refused |
 | 30 pictures on the simulated console against the PC program | The scenes are the same. Only messages and cursors that were just moving differ |
 | Building from a fresh copy of this repository by the steps above | Works, and the program code is identical |
 | Strict memory check in all places and all weathers | 27 runs, no error |
@@ -99,7 +101,7 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 
 ## Still to do
 
-1. The full timing run with this build is going on: all places, 48 chats, 114 stories and replays, all test scripts. A first pass over all places and 43 chats showed no visible picture over the limit, apart from the one repaired above.
+1. The rest of the timing run: 266 older and 218 newer test scripts, every window, random input, and the count of the graphics chip's work.
 2. `SPEED.md` with its results. `README.md` already mentions it, but it doesn't exist yet.
 3. The complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
 

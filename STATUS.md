@@ -81,7 +81,8 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 - Running, softer walking, small steps aside at corners
 - Four crashes or possible crashes, and the memory that filled up over hours
 - Every picture, cut-out and sound of the original compared by numbers: nothing is missing or cut
-- The last slow picture that the measurements had shown (a story at the baths): 19.5 ms before, 14.6 ms now. The limit for 60 pictures per second is 16.67 ms
+- The last slow picture that the measurements had shown for the processor (a story at the baths): 19.5 ms before, 14.6 ms now. The limit for 60 pictures per second is 16.67 ms
+- The last ones for the graphics chip (phone apps at home while it storms): 19.2 ms before, 12.2 ms now. The weather rests while a page is open, and a new letter no longer makes the engine paint the whole room again
 
 ## Tested with exactly this build
 
@@ -91,19 +92,18 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 | Story engine against the original | 4,477 lines and 299,921 numbers, no difference |
 | Walking in three places | 12,000 ways, never into something, never stuck |
 | Saving, overwriting, deleting, loading and photos in awkward moments | All right |
-| Kept picture against a full repaint | 550 pictures, no difference |
-| Time for each picture on the model of the Vita's processor, all 114 stories and replays and all 48 chats | 178,149 visible pictures, none over 16.67 ms. Average 3.6 ms, slowest 16.08 ms |
-| Memory in all of these | At most 60 of 80 MB for the program, 31 of 72 MB for the game's C# objects, nothing refused |
+| Kept picture against a full repaint: phone apps and every window during a storm | 1,500 pictures, no difference |
+| Time for each picture on the model of the Vita's processor, all 114 stories and replays and all 48 chats | 172,909 visible pictures, none over 16.67 ms. Average 3.6 ms, slowest 16.5 ms. No refresh of the screen missed, with a tenth of time to spare |
+| The same for 481 test scripts, every window and random input | 315,056 visible pictures, two over the limit (18.5 and 17.8 ms). `SPEED.md` explains them |
+| Memory in all stories and chats | At most 60 of 80 MB for the program, 31 of 72 MB for the game's C# objects, nothing refused |
 | 30 pictures on the simulated console against the PC program | The scenes are the same. Only messages and cursors that were just moving differ |
 | Building from a fresh copy of this repository by the steps above | Works, and the program code is identical |
-| Strict memory check in all places and all weathers | 27 runs, no error |
-| Random input on the simulated console | 4 runs of 8,000 steps, nothing refused, at least 14 MB of graphics memory free |
+| Strict memory check in all places and all weathers, with the phone's apps and every window | 38 test scripts and 24,000 steps of random input, no error |
+| Work of the graphics chip in all stories, chats and 451 test scripts | 745,761 pictures, two over 16.67 ms (17.0 ms at most), both from a robot that opens windows blindly one after another |
 
 ## Still to do
 
-1. The rest of the timing run: 266 older and 218 newer test scripts, every window, random input, and the count of the graphics chip's work.
-2. `SPEED.md` with its results. `README.md` already mentions it, but it doesn't exist yet.
-3. The complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
+Nothing that I know of. `SPEED.md` has all measurements, `CHANGES.md` the complete list of changes.
 
 ## Never tested
 

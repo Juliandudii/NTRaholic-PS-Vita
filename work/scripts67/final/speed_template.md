@@ -44,7 +44,7 @@ What counts in the end is whether the screen gets a new picture at every refresh
 
 {heavy}
 
-The graphics chip's work was counted for more than that: all 301 combinations of story and place, the chats, and {tests} tests of menus, phone, apps, places, zooming and minigames. That is {chiptotal} pictures. **None is over the limit**, the heaviest takes {chipmaxall} ms.
+The graphics chip's work was counted for more than that: all stories, replays and chats, and {tests} tests of menus, phone, apps, places, zooming and minigames. That is {chiptotal} pictures. **Two are over the limit**, by 0.3 ms at most. Both come from a robot that opens one window after the other faster than anyone can.
 
 ## The moments in between
 
@@ -54,7 +54,9 @@ Stories and fixed places don't show everything. A tap on a far spot, a save whil
 |---|--:|--:|--:|--:|--:|
 {moments}
 
-They found the stops that mattered most. All of them are fixed:
+Two of these pictures are over the limit. In one, the test starts a story in the wrong place, so its pictures weren't loaded ahead. In the other, random play had switched the game to Chinese, and its large font had to be opened. Neither happens when you play in English, and the picture in reserve hides both.
+
+These tests found the stops that mattered most. All of them are fixed:
 
 | The slowest picture | Before | Now |
 |---|--:|--:|
@@ -66,7 +68,7 @@ They found the stops that mattered most. All of them are fixed:
 | Opening a window in the street | 45 ms | {wstreet} ms |
 | Opening a window at the hot spring | 36 ms | {wspring} ms |
 
-**One is left.** C# has to tidy up its memory now and then, which takes 42 ms at home and 32 ms elsewhere. The port does it behind loading screens, and while a menu is open and nothing is touched. If neither happens for about 95 minutes at home, it comes in the middle of the game: one picture stays a sixtieth of a second longer.
+**One is left.** C# has to tidy up its memory now and then, which takes 42 ms at home and 32 ms elsewhere. The port does it behind loading screens, and while a menu is open and nothing is touched. If neither happens for about an hour at home, it comes in the middle of the game, and one picture stays a little longer than the others. In the street, the battle and the ride there is hardly anything to tidy up.
 
 **Longer pauses are hidden on purpose.** A change of place needs 0.5 to 1.9 seconds of the processor's time, plus the time of the memory card. The loading screen with the filling heart is there for so long.
 
@@ -78,7 +80,7 @@ A background thread loads pictures before they are needed. It follows lists that
 |---|--:|--:|--:|
 {waits}
 
-With one finished picture in reserve, a single wait of up to about 15 ms does not show on the screen. Only the two long ones on the much slower console might.
+With one finished picture in reserve, a single wait of up to about 15 ms does not show on the screen. Most of these waits are shorter than 2 ms. Only the longest ones on the slower console might show. The longest one in the tests comes from the story that was started in the wrong place.
 
 ## How the times were found
 
@@ -93,7 +95,7 @@ With one finished picture in reserve, a single wait of up to about 15 ms does no
 
 **The graphics chip.** An SGX543MP4+ at 222 MHz does 8 picture reads and 16 instructions in each cycle. The pixels of each layer and each shader are counted. Instructions for each shader are taken high: a plain layer costs 0.88 ms in this count and 0.58 ms on a real console. Stored pictures have at most 1.5 pixels for each pixel of the screen, because pictures that are too large make this chip slow.
 
-**Both together.** The number of drawings of each picture was noted by the simulated console and by the count for the graphics chip. They agree in {agree} % of the pictures, so the two times belong to the same picture.
+**Both together.** The number of drawings of each picture was noted by the simulated console and by the count for the graphics chip, with the same version of the program. In the stories and chats they agree in {agree} % of the pictures, and in 95.9 % they differ by two drawings at most. So the two times belong to the same picture. In the rooms, the weather is drawn by lot in each run, and rain makes the console paint more.
 
 **The background thread.** 100 MB/s for unpacking comes from the same model, which gives 110. Sony's memory cards read [6.3 to 7.6 MB/s](https://gameranx.com/updates/id/5352/article/just-how-fast-are-the-vita-s-memory-cards-anywar/). About 95 MB of the packed pictures wait in main memory, and everything the stories and places need is among them.
 
@@ -103,23 +105,24 @@ Processor, milliseconds on average, heaviest in brackets. *Before* is the new ve
 
 {before}
 
-Graphics chip, the 117 stories and replays:
+Graphics chip, all stories and replays:
 
 | | Before | Now |
 |---|--:|--:|
-| Pictures over 16.7 ms, of 205,701 | 5,883 | 0 |
+| Pictures over 16.7 ms | 5,883 of 205,701 | 0 of 178,701 |
 | Heaviest picture | 31.6 ms | 16.0 ms |
 | Average | 8.8 ms | 3.8 ms |
 
 The largest steps:
 
-- **The finished picture is kept.** Only the rectangle that changed is painted again. A text that is being read costs almost nothing.
+- **The finished picture is kept.** Only the rectangle that changed is painted again. A text that is being read costs almost nothing. The weather rests while a page of the phone is open, and new letters no longer count as a change, so the room stays as it is behind the page (19.2 to 12.2 ms during a storm at home).
 - **What is hidden is not drawn:** rooms behind a story picture, empty parts of large drawings, parts of a figure that lie behind others.
 - **Figures** are worked out in one pass, only as far as they are seen, and their parts are sent as few large drawings instead of many small ones. Everything a new figure needs is prepared in small steps before it appears.
 - **Interface:** only visible texts and shapes are prepared, and unchanged ones are kept. A new window is built in portions that fit into a picture, so its last parts may appear a few pictures after the first.
 - **Collisions** in the battle look closely only at the parts of two figures that can touch. 52,000 of them gave exactly the same result as before.
 - **Less rubbish for C#:** its lists made an object for each comparison. The translator leaves that out now, and the memory fills almost four times more slowly at home.
 - **A division of its own.** The Vita's processor has no instruction for it, and C# checks each one.
+- **The painted surroundings** are requested square by square, at most 48 ahead for each picture. When the view jumps at the baths, the slowest picture now takes 15 instead of 20 ms.
 - **All letters** are drawn beforehand and come with the app.
 - **A picture memory of its own.** vitaGL cleared and searched memory for each new picture, which was a 38 ms hitch when zooming at home. Now it is {zhome} ms.
 - **Pictures are unpacked in small pieces** straight into graphics memory, 2.3 times faster than before.
@@ -130,7 +133,8 @@ The largest steps:
 
 - How the real system divides its time between the game and its own tasks.
 - What happens when processor and graphics chip want the memory at the same moment.
-- Loading times of a real card in a real Vita. The first start and changes of place may take longer than here.
+- Whether a card in a real Vita is slower than the 7 MB/s used here.
+- Loading times on a real Vita. The first start and changes of place may take longer than here.
 
 If a place does dip on your Vita, the log below says which one, and *Settings > Display > Pictures per second* has a steady 30.
 

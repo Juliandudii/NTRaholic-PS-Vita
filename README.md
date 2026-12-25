@@ -218,6 +218,7 @@ The port writes `ux0:data/ntraholic/log.txt` and keeps the log of the start befo
 | `ntraholic.vpk` | The app |
 | `ntraholic.elf` | The same program with function names, only for reading crash files |
 | `converter/` | Makes the data folder from the PC game, and checks that everything is in it |
+| `CHANGES.md` | Every change, up to version 3.1 |
 | `SPEED.md` | Why the port reaches 60 pictures per second: how it was measured, and the results |
 | `BUILDING.md` | How the port works, how to build and test it |
 | `ANALYSIS.md` | What the PC game consists of |

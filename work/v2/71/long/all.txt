@@ -1,0 +1,470 @@
+20 load 2
+440 mem
+450 bot speed 6
+460 bot replay replay_10
+873 mem
+876 bot replay replay_1_2
+1233 mem
+1236 bot replay replay_3
+1705 mem
+1708 bot replay replay_4
+2121 mem
+2124 bot replay replay_6
+3055 mem
+3058 bot replay replay_7
+3674 mem
+3677 bot replay replay_8
+4447 mem
+4450 bot replay replay_9
+5150 mem
+5153 bot replay replay_hs3_a
+5692 mem
+5695 bot replay replay_hs3_b
+6199 mem
+6202 bot replay replay_hs4
+6678 mem
+6681 bot replay replay_hs5
+7038 mem
+7041 bot replay replay_hs6_a
+7615 mem
+7618 bot replay replay_hs6_b
+8892 mem
+8895 bot story after_story_1_real
+10267 mem
+10270 bot story after_story_2_real
+11537 mem
+11540 bot story after_story_3_real
+12387 mem
+12390 bot story after_story_4_real
+13230 mem
+13233 bot story back_from_hot_spring_lilith
+13590 mem
+13593 bot story chiho_extra_sex1_end
+13950 mem
+13953 bot story chiho_extra_sex1_start
+14310 mem
+14313 bot story chiho_extra_sex2_end
+14670 mem
+14673 bot story chiho_extra_sex2_start
+15030 mem
+15033 bot story hot_spring_story_prologue
+16020 mem
+16023 bot story lilith_alice
+16520 mem
+16523 bot story lilith_back_home
+16880 mem
+16883 bot story lilith_back_home2
+17240 mem
+17243 bot story lilith_day31
+17866 mem
+17869 bot story lilith_fun_1
+18226 mem
+18229 bot story lilith_fun_2
+18586 mem
+18589 bot story lilith_fun_3
+18988 mem
+18991 bot story lilith_greeting1
+19348 mem
+19351 bot story lilith_greeting2
+19708 mem
+19711 bot story lilith_greeting3
+20068 mem
+20071 bot story lilith_reward
+21744 mem
+21747 bot story shota_dinner_talk1
+22104 mem
+22107 bot story shota_dinner_talk2
+22464 mem
+22467 bot story shota_dinner_talk3
+22824 mem
+22827 bot story shota_dinner_talk4
+23184 mem
+23187 bot story sm_end_conversation
+23544 mem
+23547 bot story story0
+24585 mem
+24588 bot story story10
+26163 mem
+26166 bot story story1_2
+26782 mem
+26785 bot story story3
+27667 mem
+27670 bot story story4
+28734 mem
+28737 bot story story5
+29094 mem
+29097 bot story story7
+30336 mem
+30339 bot story story8
+31704 mem
+31707 bot story story9
+33142 mem
+33145 bot story test
+33502 mem
+33505 scene 1
+33900 mem
+33905 bot story after_story_1_real
+35277 mem
+35280 bot story after_story_2_real
+36547 mem
+36550 bot story after_story_3_real
+37397 mem
+37400 bot story after_story_4_real
+38240 mem
+38243 bot story alice_story1
+38754 mem
+38757 bot story alice_story1_end
+39156 mem
+39159 bot story alice_story2
+39712 mem
+39715 bot story alice_story2_end
+40184 mem
+40187 bot story alice_story3
+40740 mem
+40743 bot story alice_story3_end
+41282 mem
+41285 bot story night_market_story1
+41824 mem
+41827 bot story night_market_story2
+42366 mem
+42369 bot story night_market_story3
+42880 mem
+42883 bot story night_market_story4
+43373 mem
+43376 bot story night_market_story5
+43922 mem
+43925 bot story nightmarket_extra_sex1_end
+44282 mem
+44285 bot story nightmarket_extra_sex1_start
+44684 mem
+44687 bot story nightmarket_extra_sex2_end
+45044 mem
+45047 bot story nightmarket_extra_sex2_start
+45411 mem
+45414 bot story passenger1
+45771 mem
+45774 bot story passenger2
+46131 mem
+46134 bot story passenger3
+46491 mem
+46494 bot story passenger3_drug
+46851 mem
+46854 bot story passenger3_later
+47211 mem
+47214 bot story passenger4
+47571 mem
+47574 bot story passenger5
+47931 mem
+47934 bot story passenger5_ex
+48291 mem
+48294 bot story passenger6
+48651 mem
+48654 bot story passenger6_ex
+49011 mem
+49014 bot story test
+49371 mem
+49374 scene 7
+49769 mem
+49774 bot story after_story1
+50208 mem
+50211 bot story after_story_1_real
+51583 mem
+51586 bot story after_story_2_real
+52853 mem
+52856 bot story after_story_3_real
+53703 mem
+53706 bot story after_story_4_real
+54546 mem
+54549 bot story black_hair_girl1
+54906 mem
+54909 bot story blue_hair_mohawk1
+55266 mem
+55269 bot story blue_hair_mohawk2
+55626 mem
+55629 bot story blue_hair_mohawk3
+55986 mem
+55989 bot story blue_shota
+56346 mem
+56349 bot story damn
+56706 mem
+56709 bot story guy_girl1
+57066 mem
+57069 bot story guy_girl2
+57426 mem
+57429 bot story hot_spring_story2
+58458 mem
+58461 bot story hot_spring_story3
+59707 mem
+59710 bot story hot_spring_story4
+60998 mem
+61001 bot story hot_spring_story5
+61855 mem
+61858 bot story hot_spring_story6
+62782 mem
+62785 bot story male_onsen_uncle1
+63142 mem
+63145 bot story male_onsen_uncle2
+63502 mem
+63505 bot story male_onsen_uncle3
+63862 mem
+63865 bot story male_onsen_uncle4
+64222 mem
+64225 bot story male_onsen_uncle5
+64582 mem
+64585 bot story mohawk_chiho
+64942 mem
+64945 bot story mohawk_guy_corridor1
+65302 mem
+65305 bot story mohawk_guy_corridor2
+65662 mem
+65665 bot story mohawk_guy_corridor3
+66022 mem
+66025 bot story shota_in_corridor1
+66382 mem
+66385 bot story shota_mohawk1
+66742 mem
+66745 bot story shota_pov_corridor1
+67186 mem
+67189 bot story shota_pov_corridor2
+67616 mem
+67619 bot story shota_pov_onsen1
+67976 mem
+67979 bot story shota_pov_onsen2
+68350 mem
+68353 bot story test
+68710 mem
+68713 scene 2
+69108 mem
+69113 bot replay replay_10
+69526 mem
+69529 bot replay replay_1_2
+69886 mem
+69889 bot replay replay_3
+70358 mem
+70361 bot replay replay_4
+70774 mem
+70777 bot replay replay_6
+71708 mem
+71711 bot replay replay_7
+72327 mem
+72330 bot replay replay_8
+73100 mem
+73103 bot replay replay_9
+73803 mem
+73806 bot replay replay_hs3_a
+74345 mem
+74348 bot replay replay_hs3_b
+74852 mem
+74855 bot replay replay_hs4
+75331 mem
+75334 bot replay replay_hs5
+75691 mem
+75694 bot replay replay_hs6_a
+76268 mem
+76271 bot replay replay_hs6_b
+77545 mem
+77548 bot story after_story_1_real
+78920 mem
+78923 bot story after_story_2_real
+80190 mem
+80193 bot story after_story_3_real
+81040 mem
+81043 bot story after_story_4_real
+81883 mem
+81886 bot story back_from_hot_spring_lilith
+82243 mem
+82246 bot story chiho_extra_sex1_end
+82603 mem
+82606 bot story chiho_extra_sex1_start
+82963 mem
+82966 bot story chiho_extra_sex2_end
+83323 mem
+83326 bot story chiho_extra_sex2_start
+83683 mem
+83686 bot story hot_spring_story_prologue
+84673 mem
+84676 bot story lilith_alice
+85173 mem
+85176 bot story lilith_back_home
+85533 mem
+85536 bot story lilith_back_home2
+85893 mem
+85896 bot story lilith_day31
+86519 mem
+86522 bot story lilith_fun_1
+86879 mem
+86882 bot story lilith_fun_2
+87239 mem
+87242 bot story lilith_fun_3
+87641 mem
+87644 bot story lilith_greeting1
+88001 mem
+88004 bot story lilith_greeting2
+88361 mem
+88364 bot story lilith_greeting3
+88721 mem
+88724 bot story lilith_reward
+90397 mem
+90400 bot story shota_dinner_talk1
+90757 mem
+90760 bot story shota_dinner_talk2
+91117 mem
+91120 bot story shota_dinner_talk3
+91477 mem
+91480 bot story shota_dinner_talk4
+91837 mem
+91840 bot story sm_end_conversation
+92197 mem
+92200 bot story story0
+93238 mem
+93241 bot story story10
+94816 mem
+94819 bot story story1_2
+95435 mem
+95438 bot story story3
+96320 mem
+96323 bot story story4
+97387 mem
+97390 bot story story5
+97747 mem
+97750 bot story story7
+98989 mem
+98992 bot story story8
+100357 mem
+100360 bot story story9
+101795 mem
+101798 bot story test
+102155 mem
+102158 scene 1
+102553 mem
+102558 bot story after_story_1_real
+103930 mem
+103933 bot story after_story_2_real
+105200 mem
+105203 bot story after_story_3_real
+106050 mem
+106053 bot story after_story_4_real
+106893 mem
+106896 bot story alice_story1
+107407 mem
+107410 bot story alice_story1_end
+107809 mem
+107812 bot story alice_story2
+108365 mem
+108368 bot story alice_story2_end
+108837 mem
+108840 bot story alice_story3
+109393 mem
+109396 bot story alice_story3_end
+109935 mem
+109938 bot story night_market_story1
+110477 mem
+110480 bot story night_market_story2
+111019 mem
+111022 bot story night_market_story3
+111533 mem
+111536 bot story night_market_story4
+112026 mem
+112029 bot story night_market_story5
+112575 mem
+112578 bot story nightmarket_extra_sex1_end
+112935 mem
+112938 bot story nightmarket_extra_sex1_start
+113337 mem
+113340 bot story nightmarket_extra_sex2_end
+113697 mem
+113700 bot story nightmarket_extra_sex2_start
+114064 mem
+114067 bot story passenger1
+114424 mem
+114427 bot story passenger2
+114784 mem
+114787 bot story passenger3
+115144 mem
+115147 bot story passenger3_drug
+115504 mem
+115507 bot story passenger3_later
+115864 mem
+115867 bot story passenger4
+116224 mem
+116227 bot story passenger5
+116584 mem
+116587 bot story passenger5_ex
+116944 mem
+116947 bot story passenger6
+117304 mem
+117307 bot story passenger6_ex
+117664 mem
+117667 bot story test
+118024 mem
+118027 scene 7
+118422 mem
+118427 bot story after_story1
+118861 mem
+118864 bot story after_story_1_real
+120236 mem
+120239 bot story after_story_2_real
+121506 mem
+121509 bot story after_story_3_real
+122356 mem
+122359 bot story after_story_4_real
+123199 mem
+123202 bot story black_hair_girl1
+123559 mem
+123562 bot story blue_hair_mohawk1
+123919 mem
+123922 bot story blue_hair_mohawk2
+124279 mem
+124282 bot story blue_hair_mohawk3
+124639 mem
+124642 bot story blue_shota
+124999 mem
+125002 bot story damn
+125359 mem
+125362 bot story guy_girl1
+125719 mem
+125722 bot story guy_girl2
+126079 mem
+126082 bot story hot_spring_story2
+127111 mem
+127114 bot story hot_spring_story3
+128360 mem
+128363 bot story hot_spring_story4
+129651 mem
+129654 bot story hot_spring_story5
+130508 mem
+130511 bot story hot_spring_story6
+131435 mem
+131438 bot story male_onsen_uncle1
+131795 mem
+131798 bot story male_onsen_uncle2
+132155 mem
+132158 bot story male_onsen_uncle3
+132515 mem
+132518 bot story male_onsen_uncle4
+132875 mem
+132878 bot story male_onsen_uncle5
+133235 mem
+133238 bot story mohawk_chiho
+133595 mem
+133598 bot story mohawk_guy_corridor1
+133955 mem
+133958 bot story mohawk_guy_corridor2
+134315 mem
+134318 bot story mohawk_guy_corridor3
+134675 mem
+134678 bot story shota_in_corridor1
+135035 mem
+135038 bot story shota_mohawk1
+135395 mem
+135398 bot story shota_pov_corridor1
+135839 mem
+135842 bot story shota_pov_corridor2
+136269 mem
+136272 bot story shota_pov_onsen1
+136629 mem
+136632 bot story shota_pov_onsen2
+137003 mem
+137006 bot story test
+137363 mem
+137386 quit

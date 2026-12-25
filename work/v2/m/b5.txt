@@ -1,0 +1,18 @@
+20 load 2
+460 show sprite/real_sprite/events/chiho_home_bathroom_sex
+500 game
+510 pad ok
+530 game
+560 finger 1 300 500
+562 game
+564 finger 1 up
+600 game
+610 finger 1 1700 500
+612 game
+614 finger 1 up
+640 game
+650 pad l
+652 game
+680 game
+690 pad r
+692 game

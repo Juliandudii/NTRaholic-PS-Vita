@@ -1,0 +1,7 @@
+20 load 2
+460 show All UI/UI/dinner_sex
+500 game
+510 pad ok
+530 game
+540 pad back
+560 game

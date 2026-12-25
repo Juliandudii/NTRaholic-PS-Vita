@@ -1,0 +1,9 @@
+20 load 2
+460 show All UI/UI/dinner_sex
+500 finger 1 1000 400
+503 finger 1 up
+540 game
+550 shot z6a
+560 finger 1 236 504
+563 shot z6b
+566 finger 1 up

@@ -1,0 +1,31 @@
+20 load 2
+450 bot speed 6
+460 scene 1
+790 bot story nightmarket_extra_sex2_end
+1150 bot story passenger1
+1510 scene 7
+1840 bot story blue_hair_mohawk1
+2200 bot story blue_hair_mohawk2
+2560 scene 2
+2890 bot story chiho_extra_sex1_end
+3250 bot story chiho_extra_sex1_start
+3610 pad triangle
+3680 pad back
+3750 pad start
+3820 pad back
+3890 scene 3
+4220 scene 1
+4550 bot story nightmarket_extra_sex2_end
+4910 bot story passenger1
+5270 scene 7
+5600 bot story blue_hair_mohawk1
+5960 bot story blue_hair_mohawk2
+6320 scene 2
+6650 bot story chiho_extra_sex1_end
+7010 bot story chiho_extra_sex1_start
+7370 pad triangle
+7440 pad back
+7510 pad start
+7580 pad back
+7650 scene 3
+7980 quit

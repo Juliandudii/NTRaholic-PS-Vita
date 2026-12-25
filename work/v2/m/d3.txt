@@ -1,0 +1,13 @@
+20 load 2
+460 show All UI/UI/dinner_sex
+500 game
+510 pad ok
+530 game
+540 pad down
+545 pad up
+550 pad left
+555 pad right
+560 game
+570 finger 1 1000 400
+575 finger 1 up
+580 game

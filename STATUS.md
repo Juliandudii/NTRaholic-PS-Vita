@@ -1,45 +1,96 @@
-# Ntraholic for PS Vita: where the work stands
+# Where the work stands, and how to go on
 
-As of 25 December 2026. This folder holds all of my work: source, art, converter, documents, tests, notes and the newest installable version.
+As of 25 December 2026, version 3.1 (the Vita shows 03.01).
 
-## Ready to use
+## What is here
 
-- `ntraholic.vpk` is version 3.1 (the Vita shows 03.01), built on 25 December at 08:16 UTC, 27,562,431 bytes, SHA-256 starting with `ab7da2dbb1dbc205`.
-- Install it over any older version. If you already have the data folder of version 2 or 3, keep it: only the VPK is new. Coming from version 1, replace the data folder but keep its `save` folder.
+| Folder or file | What is in it |
+|---|---|
+| `port/` | The port: engine, runtime, translator, Vita part, art scripts and finished art, PC test program, simulated console |
+| `converter/` | Makes the data folder from the PC game |
+| `data/` | Lists of the game's pictures, sounds, shaders and characters |
+| `game/` | What belongs to the PC game, packed with a password: the converted data, the finished VPK, the generated and the decompiled code |
+| `work/` | Test scripts, measuring scripts, test saves and notes. `work/NOTES.md` explains them |
+| `README.md` | Installing and playing |
+| `BUILDING.md` | How everything works, what to edit for what, all tests with their results |
+| `DOCS.md`, `ANALYSIS.md` | Sources; what the PC game consists of |
+
+Only the PC game itself isn't here (5.3 GB). You need it only to convert its pictures and sounds again, or for `port/build.sh`, which does everything from the PC game to the VPK in one go.
+
+## Go on developing
+
+You need Linux (or WSL). For the PC test program: `sudo apt install g++ make cmake python3 unzip 7zip libegl-dev libgles-dev libfreetype-dev libvorbis-dev`. For the VPK: VitaSDK with the packages that `BUILDING.md` lists. For changes to the translator's rules: the .NET SDK, version 8 or newer.
+
+**1. Unpack the game's part.** It asks for the password and fills the folder `unpacked`.
+
+```
+git clone https://github.com/Juliandudii/NTRaholic-PS-Vita
+cd NTRaholic-PS-Vita
+game/unpack.sh
+```
+
+**2. Build the VPK.** The result is `build/vita/ntraholic.vpk`. After a change in `port/engine`, `port/runtime` or `port/vita`, only the last line is needed.
+
+```
+export VITASDK=/usr/local/vitasdk PATH=/usr/local/vitasdk/bin:$PATH
+cmake -S port/vita -B build/vita -DGEN=$PWD/unpacked/gen/cpp
+cmake --build build/vita -j4
+```
+
+**3. Run it on the PC.** Much faster for trying something out. `BUILDING.md` lists all commands and settings.
+
+```
+unzip unpacked/ntraholic-data.zip -d unpacked
+make -C port/host -j4 GEN=$PWD/unpacked/gen/cpp OUT=$PWD/build/host
+mkdir -p save shots; printf '300 shot title\n' > list.txt
+cd port && ../build/host/ntraholic ../unpacked/ntraholic --save ../save --scene 0 --frames 310 --script ../list.txt --shots ../shots
+```
+
+**4. After a change in `il2c/rules.txt` or `il2c/exports.txt`**, make the C++ code again:
+
+```
+dotnet build port/il2c -c Release -o build/il2c
+u=unpacked/translator-input
+dotnet build/il2c/il2c.dll $u/Managed $u/scripts.json $u/named $u/RuntimeInitializeOnLoads.json port/il2c/rules.txt port/il2c/exports.txt unpacked/gen
+```
+
+**5. My test tools.** `work/setup.sh <new folder>` makes a folder in which they run on your machine.
+
+If you go on with Claude, start the session with this repository. `CLAUDE.md` tells it the rules of the project.
+
+## The finished version
+
+- `game/ntraholic-vpk.7z` holds `ntraholic.vpk`: built on 25 December at 08:16 UTC, 27,562,431 bytes, SHA-256 starting with `ab7da2dbb1dbc205`.
+- Install it over any older version. The data folder of version 2 or 3 stays. Coming from version 1, replace the data folder but keep its `save` folder.
 - Don't stay on version 3.0 (03.00). It could crash when a second delivery ride began, and its memory filled up over hours of play.
-- `ntraholic.elf` is the same program with function names, for reading crash files.
-- `README.md` explains installation, controls, new features and the trophy plugin.
-
-## Not in this folder
-
-- **The VPK and its debug file.** This repository is public, and they contain the game's own code in compiled form. You got the VPK in the chat on 25 December. As soon as the repository is private, they can go in here, too.
-- A few test lists with the explicit names of scenes. They are in `ntraholic-backup.zip` from the chat.
-- **The converted game data**, `ntraholic-data.zip`, 364,142,805 bytes. You got it in the chat on 24 December, and it hasn't changed since. It is the game's own content and too large for a single file on GitHub. `converter/convert.py` makes it again from your copy of the game.
-- The C++ code that my translator makes out of the game's DLLs. `port/il2c` makes it again in a few minutes.
-- The progress pictures from the chat.
 
 ## Finished since version 3.0
 
-- Fog, weather and new painted surroundings for balcony, flat, night market and inn.
-- Repairs of the original's faults: trip to the inn, saving there, chat speed, battle, ride, notices, English texts.
-- Running, softer walking, small steps aside at corners.
-- Four crashes or possible crashes, and the memory that filled up over hours.
-- Every picture, cut-out and sound of the original compared by numbers: nothing is missing or cut.
-- The last slow picture that the measurements had shown (a story at the baths): 19.5 ms before, 14.6 ms now. The limit for 60 pictures per second is 16.67 ms.
+- Fog, weather and new painted surroundings for balcony, flat, night market and inn
+- Repairs of the original's faults: trip to the inn, saving there, chat speed, battle, ride, notices, English texts
+- Running, softer walking, small steps aside at corners
+- Four crashes or possible crashes, and the memory that filled up over hours
+- Every picture, cut-out and sound of the original compared by numbers: nothing is missing or cut
+- The last slow picture that the measurements had shown (a story at the baths): 19.5 ms before, 14.6 ms now. The limit for 60 pictures per second is 16.67 ms
 
 ## Tested with exactly this build
 
-- 27 test runs through all places in all weathers with a strict memory checker: no error.
-- Random input on the simulated console, 4 runs of 8,000 steps: nothing refused, at least 14 MB of graphics memory free.
-- Three tours of about 7,980 pictures each compared with the build before: 2 to 4 pictures differ, as many as when the old build is compared with itself.
+| Test | Result |
+|---|---|
+| All 349 stories, replays and chats against version 1 | Same course |
+| Story engine against the original | 4,477 lines and 299,921 numbers, no difference |
+| Walking in three places | 12,000 ways, never into something, never stuck |
+| Saving, overwriting, deleting, loading and photos in awkward moments | All right |
+| Kept picture against a full repaint | 550 pictures, no difference |
+| Strict memory check in all places and all weathers | 27 runs, no error |
+| Random input on the simulated console | 4 runs of 8,000 steps, nothing refused, at least 14 MB of graphics memory free |
 
 ## Still to do
 
-1. Repeat the other function tests with this build: story engine, saving in awkward moments, photos, walking, the 349 comparison runs. The build before passed them, except for three stories that crashed and are repaired since.
-2. The full timing run with this build: all places, 48 chats, 114 stories and replays, all test scripts. A first pass over all places and 43 chats showed no visible picture over the limit apart from the one repaired above.
-3. `SPEED.md` with the results. `README.md` already mentions it, but it doesn't exist yet.
-4. `BUILDING.md`: the new text is `work/v2/new/BUILDING_new.md`. Three numbers are missing in it: `@WINDOWS@`, `@PAIRS@` and `@BUILD@`.
-5. The final package and the complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
+1. The full timing run with this build is going on: all places, 48 chats, 114 stories and replays, all test scripts. A first pass over all places and 43 chats showed no visible picture over the limit, apart from the one repaired above.
+2. `SPEED.md` with its results. `README.md` already mentions it, but it doesn't exist yet.
+3. Three numbers in `BUILDING.md` that say "Being measured".
+4. The complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
 
 ## Never tested
 
@@ -54,10 +105,3 @@ As of 25 December 2026. This folder holds all of my work: source, art, converter
 - Everything new is pixel art on the sprites' grid, in their colours, drawn for the place it stands in, with the game's fonts. Main menu and settings keep their look.
 - The port's own texts are in English only.
 - 60 pictures per second is both the least and the most: the Vita's screen refreshes 60 times a second.
-
-## How to go on
-
-1. Get the game's files from your own copy and make the data with `converter/convert.py`.
-2. `work/v2/new/BUILDING_new.md` lists the tools and every build step.
-3. `work/` holds my scripts and tests, `work/NOTES.md` explains them. They expect the folder `/tmp/claude-0/s/686048721286/scratchpad`. For another folder, replace that path in all of them:
-   `grep -rlF /tmp/claude-0/s/686048721286/scratchpad work | xargs sed -i 's#/tmp/claude-0/s/686048721286/scratchpad#/your/folder#g'`

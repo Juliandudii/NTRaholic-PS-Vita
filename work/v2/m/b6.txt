@@ -1,0 +1,24 @@
+20 load 2
+460 show sprite/real_sprite/events/chiho_home_bathroom_sex
+470 show All UI/UI/bath_sex
+475 hide All UI/UI/idle_ui
+500 pad ok
+520 game
+525 where 300 500
+526 where 1700 500
+560 finger 1 300 500
+564 finger 1 up
+600 game
+610 finger 1 1700 500
+614 finger 1 up
+640 game
+650 finger 1 300 500
+654 finger 1 up
+690 game
+700 finger 1 1752 912
+704 finger 1 up
+740 game
+750 finger 1 168 912
+754 finger 1 up
+790 game
+795 treeall bath_sex 4

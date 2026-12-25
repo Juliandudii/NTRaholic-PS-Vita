@@ -1,0 +1,11 @@
+20 load 2
+460 show sprite/real_sprite/events/chiho_home_bathroom_sex
+470 show All UI/UI/bath_sex
+475 hide All UI/UI/idle_ui
+500 pad ok
+560 game
+570 shot z5a
+580 finger 1 1752 912
+582 shot z5b
+586 finger 1 up
+600 shot z5c

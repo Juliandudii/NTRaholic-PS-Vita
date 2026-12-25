@@ -1,0 +1,34 @@
+20 load 2
+450 bot speed 6
+460 scene 1
+860 bot story after_story_1_real
+2235 bot story after_story_2_real
+3505 bot story after_story_3_real
+4355 bot story after_story_4_real
+5198 bot story alice_story1
+5712 bot story alice_story1_end
+6114 bot story alice_story2
+6670 bot story alice_story2_end
+7142 bot story alice_story3
+7698 bot story alice_story3_end
+8240 bot story night_market_story1
+8782 bot story night_market_story2
+9324 bot story night_market_story3
+9838 bot story night_market_story4
+10331 bot story night_market_story5
+10880 bot story nightmarket_extra_sex1_end
+11240 bot story nightmarket_extra_sex1_start
+11642 bot story nightmarket_extra_sex2_end
+12002 bot story nightmarket_extra_sex2_start
+12369 bot story passenger1
+12729 bot story passenger2
+13089 bot story passenger3
+13449 bot story passenger3_drug
+13809 bot story passenger3_later
+14169 bot story passenger4
+14529 bot story passenger5
+14889 bot story passenger5_ex
+15249 bot story passenger6
+15609 bot story passenger6_ex
+15969 bot story test
+16349 quit

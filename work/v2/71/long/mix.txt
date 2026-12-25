@@ -1,0 +1,92 @@
+20 load 2
+450 bot speed 6
+460 bot story lilith_back_home
+820 scene 1
+1220 bot story nightmarket_extra_sex1_end
+1580 scene 7
+1980 bot story hot_spring_story6
+2907 scene 2
+3307 bot story lilith_alice
+3807 scene 1
+4207 bot story night_market_story5
+4756 scene 7
+5156 bot story hot_spring_story5
+6013 scene 2
+6413 bot story lilith_back_home2
+6773 scene 1
+7173 bot story nightmarket_extra_sex1_start
+7575 scene 7
+7975 bot story male_onsen_uncle1
+8335 scene 2
+8735 bot story hot_spring_story_prologue
+9725 scene 1
+10125 bot story night_market_story4
+10618 scene 7
+11018 bot story hot_spring_story4
+12309 scene 2
+12709 bot story lilith_day31
+13335 scene 1
+13735 bot story nightmarket_extra_sex2_end
+14095 scene 7
+14495 bot story male_onsen_uncle2
+14855 scene 2
+15255 bot story chiho_extra_sex2_start
+15615 scene 1
+16015 bot story night_market_story3
+16529 scene 7
+16929 bot story hot_spring_story3
+18178 scene 2
+18578 bot story lilith_fun_1
+18938 scene 1
+19338 bot story nightmarket_extra_sex2_start
+19705 scene 7
+20105 bot story male_onsen_uncle3
+20465 scene 2
+20865 bot story chiho_extra_sex2_end
+21225 scene 1
+21625 bot story night_market_story2
+22167 scene 7
+22567 bot story hot_spring_story2
+23599 scene 2
+23999 bot story lilith_fun_2
+24359 scene 1
+24759 bot story passenger1
+25119 scene 7
+25519 bot story male_onsen_uncle4
+25879 scene 2
+26279 bot story chiho_extra_sex1_start
+26639 scene 1
+27039 bot story night_market_story1
+27581 scene 7
+27981 bot story guy_girl2
+28341 scene 2
+28741 bot story lilith_fun_3
+29143 scene 1
+29543 bot story passenger2
+29903 scene 7
+30303 bot story male_onsen_uncle5
+30663 scene 2
+31063 bot story chiho_extra_sex1_end
+31423 scene 1
+31823 bot story alice_story3_end
+32365 scene 7
+32765 bot story guy_girl1
+33125 scene 2
+33525 bot story lilith_greeting1
+33885 scene 1
+34285 bot story passenger3
+34645 scene 7
+35045 bot story mohawk_chiho
+35405 scene 2
+35805 bot story back_from_hot_spring_lilith
+36165 scene 1
+36565 bot story alice_story3
+37121 scene 7
+37521 bot story damn
+37881 scene 2
+38281 bot story lilith_greeting2
+38641 scene 1
+39041 bot story passenger3_drug
+39401 scene 7
+39801 bot story mohawk_guy_corridor1
+40181 quit

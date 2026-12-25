@@ -1,0 +1,100 @@
+20 load 2
+450 bot speed 6
+457 mem
+460 bot story back_from_hot_spring_lilith
+817 mem
+820 bot story chiho_extra_sex1_end
+1177 mem
+1180 bot story chiho_extra_sex1_start
+1537 mem
+1540 bot story chiho_extra_sex2_end
+1897 mem
+1900 bot story chiho_extra_sex2_start
+2257 mem
+2260 bot story lilith_back_home
+2617 mem
+2620 bot story lilith_back_home2
+2977 mem
+2980 bot story lilith_fun_1
+3337 mem
+3340 bot story lilith_fun_2
+3697 mem
+3700 bot story lilith_greeting1
+4057 mem
+4060 bot story lilith_greeting2
+4417 mem
+4420 bot story lilith_greeting3
+4777 mem
+4780 bot story shota_dinner_talk1
+5137 mem
+5140 bot story shota_dinner_talk2
+5497 mem
+5500 bot story shota_dinner_talk3
+5857 mem
+5860 bot story shota_dinner_talk4
+6217 mem
+6220 bot story sm_end_conversation
+6577 mem
+6580 bot story story5
+6937 mem
+6940 bot story test
+7297 mem
+7300 bot replay replay_1_2
+7657 mem
+7660 bot replay replay_hs5
+8017 mem
+8020 bot story lilith_fun_3
+8419 mem
+8422 bot replay replay_10
+8835 mem
+8838 bot replay replay_4
+9251 mem
+9254 bot story back_from_hot_spring_lilith
+9611 mem
+9614 bot story chiho_extra_sex1_end
+9971 mem
+9974 bot story chiho_extra_sex1_start
+10331 mem
+10334 bot story chiho_extra_sex2_end
+10691 mem
+10694 bot story chiho_extra_sex2_start
+11051 mem
+11054 bot story lilith_back_home
+11411 mem
+11414 bot story lilith_back_home2
+11771 mem
+11774 bot story lilith_fun_1
+12131 mem
+12134 bot story lilith_fun_2
+12491 mem
+12494 bot story lilith_greeting1
+12851 mem
+12854 bot story lilith_greeting2
+13211 mem
+13214 bot story lilith_greeting3
+13571 mem
+13574 bot story shota_dinner_talk1
+13931 mem
+13934 bot story shota_dinner_talk2
+14291 mem
+14294 bot story shota_dinner_talk3
+14651 mem
+14654 bot story shota_dinner_talk4
+15011 mem
+15014 bot story sm_end_conversation
+15371 mem
+15374 bot story story5
+15731 mem
+15734 bot story test
+16091 mem
+16094 bot replay replay_1_2
+16451 mem
+16454 bot replay replay_hs5
+16811 mem
+16814 bot story lilith_fun_3
+17213 mem
+17216 bot replay replay_10
+17629 mem
+17632 bot replay replay_4
+18045 mem
+18053 quit

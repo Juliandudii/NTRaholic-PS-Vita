@@ -1,0 +1,32 @@
+20 load 2
+460 show All UI/UI/dinner_sex
+500 game
+505 treeall guide 1
+510 pad ok
+530 game
+560 finger 1 100 640
+562 finger 1 up
+570 game
+580 finger 1 236 504
+582 finger 1 up
+590 game
+600 finger 1 236 776
+602 finger 1 up
+610 game
+620 finger 1 372 640
+622 finger 1 up
+630 game
+640 pad triangle
+650 game
+660 pad square
+670 game
+680 pad ok
+690 game
+700 pad back
+710 game
+720 stick l -1 0
+724 stick l 0 0
+730 game
+740 stick l 0 1
+744 stick l 0 0
+750 game

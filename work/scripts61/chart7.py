@@ -2,7 +2,7 @@
 import sys; sys.path.insert(0, '/tmp/claude-0/s/686048721286/scratchpad/scripts61')
 import evid
 PLACES = [('phone', 'Phone'), ('story0', 'Story'), ('home', 'Home'), ('walk', 'Walking at home'), ('night', 'Home, evening'), ('midnight', 'Home, midnight'), ('spring', 'Hot spring'), ('switch', 'Going out'), ('street', 'Night street'), ('settings', 'Settings'), ('title', 'Title'), ('battle', 'Battle'), ('ride', 'Delivery ride'), ('chat', 'Chat'), ('balcony', 'Balcony')]
-rows = [(label, evid.row(n, '.z')) for n, label in PLACES]; rows.sort(key=lambda r: -max(r[1]['slowmax'], r[1]['fullmax']))
+rows = [(label, evid.row(n, '.x')) for n, label in PLACES]; rows.sort(key=lambda r: -max(r[1]['slowmax'], r[1]['fullmax']))
 W, X0, X1, top, step = 1592, 250, 1500, 40, 58; H = top + step * len(rows) + 44; k = (X1 - X0) / 18
 o = []
 for v in range(0, 19, 3): x = X0 + v * k; o.append('<line class="grid" x1="%.1f" x2="%.1f" y1="%d" y2="%d"/><text class="tick" x="%.1f" y="%d" text-anchor="middle">%d%s</text>' % (x, x, top - 6, H - 40, x, H - 14, v, ' ms' if v in (0, 18) else ''))

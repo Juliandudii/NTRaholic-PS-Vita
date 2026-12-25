@@ -70,7 +70,7 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 
 ## The finished version
 
-- `game/ntraholic-vpk.7z` holds `ntraholic.vpk`: built on 25 December at 08:16 UTC, 27,562,431 bytes, SHA-256 starting with `ab7da2dbb1dbc205`.
+- `game/ntraholic-vpk.7z` holds `ntraholic.vpk`: built on 25 December at 10:06 UTC, 27,562,320 bytes, SHA-256 starting with `b86d6fed12926915`.
 - Install it over any older version. The data folder of version 2 or 3 stays. Coming from version 1, replace the data folder but keep its `save` folder.
 - Don't stay on version 3.0 (03.00). It could crash when a second delivery ride began, and its memory filled up over hours of play.
 

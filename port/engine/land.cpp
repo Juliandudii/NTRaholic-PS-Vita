@@ -45,13 +45,13 @@ static bool pieces(int size, int look, const V4& a, std::vector<LandPiece>* out,
   return all; }
 bool land_pieces(V2 lo, V2 hi, float px, std::vector<LandPiece>& out) {
   out.clear(); if (!land) return false; const float u = land->unit, d = px * u; const int n = (int)land->sizes.size(), l = look(); int i = 0; while (i + 1 < n && d <= land->sizes[(size_t)i + 1].k * 1.04f) i++; const V4 a{(lo.x - land->ax) / u, (land->ay - hi.y) / u, (hi.x - land->ax) / u, (land->ay - lo.y) / u}; // the smallest one that is large enough
-  const bool wait = tex_dark(), all = pieces(i, l, a, nullptr, wait, true); const float ring = STEP * .8f / land->sizes[(size_t)i].k, go = before > 0 ? d / before : 1; before = d; const V4 round{a.x - ring, a.y - ring, a.z + ring, a.w + ring};
+  const int asked = g_texAsked; const bool wait = tex_dark(), all = pieces(i, l, a, nullptr, wait, true); const float ring = STEP * .8f / land->sizes[(size_t)i].k, go = before > 0 ? d / before : 1; before = d; const V4 round{a.x - ring, a.y - ring, a.z + ring, a.w + ring};
 #ifdef __vita__
   const int few = 48;
 #else
   static const int few = getenv("BESIDE") ? atoi(getenv("BESIDE")) : 48;
 #endif
-  beside = wait ? INT_MAX : g_texAsked + few; if (!all) g_landCoarse++;
+  beside = wait ? INT_MAX : asked + few; /* when a view jumps, those in view use it up, and the neighbours follow in the next pictures */ if (!all) g_landCoarse++;
   if (i && go > 1.0005f) pieces(i - 1, l, a, nullptr, false, true, false); if (i + 1 < n && go < .9995f) pieces(i + 1, l, round, nullptr, false, true, false); // the next size on the way comes first
   pieces(i, l, round, nullptr, false, true, false); /* the neighbours are there when the view moves */ if (i + 1 < n && go >= .9995f && go <= 1.0005f) pieces(i + 1, l, round, nullptr, false, true, false);
   if (all) { shown.size = i; shown.look = l; return pieces(i, l, a, &out, wait, false); }

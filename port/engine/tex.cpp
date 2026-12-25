@@ -236,8 +236,8 @@ void l2d_expect(int slot); static void ahead_tick() {
   asked = fitted; fitted = 0; fits = 0; if (g_frame < restTill) return; for (int k = 0; k < 4 && next_ < cur.n && ahead < most() && (space.total ? waiting < 3 << 20 : asked < 1 << 20); k++) { int s = seq[cur.at + next_]; if (story && passed[next_] == DONE) { next_++; k--; continue; } if (Texture* t = held[s]) t->used = (uint32_t)g_frame; else { const uint32_t end = next_; if (!ask(s, false)) { restTill = g_frame + 15; return; } if (next_ != end) return; /* something of the list had to go for it */ asked += room_for(ent[s]); } if (later[s] == STAND) stand_off(s); ahead += room_for(ent[s]); later[s] = (int)next_++; l2d_expect(s); } }
 
 void tex_letter(Texture* t, int x, int y, int w, int h) { // letters lie where nothing was before, so it doesn't matter that the chip may still be drawing with the rest of the sheet
-  if (t->direct && !t->pixDirty) { t->rev = ++revs; size_t row = (size_t)(t->pw + 7) & ~(size_t)7; for (int i = y; i < y + h; i++) memcpy(t->direct + row * i + x, &t->pix[(size_t)i * t->pw + x], (size_t)w); return; }
-  t->dy0 = t->pixDirty ? std::min(t->dy0, y) : y; t->dy1 = t->pixDirty ? std::max(t->dy1, y + h) : y + h; t->pixDirty = true; }
+  if (t->direct && !t->pixDirty) { size_t row = (size_t)(t->pw + 7) & ~(size_t)7; for (int i = y; i < y + h; i++) memcpy(t->direct + row * i + x, &t->pix[(size_t)i * t->pw + x], (size_t)w); return; }
+  t->dy0 = t->pixDirty ? std::min(t->dy0, y) : y; t->dy1 = t->pixDirty ? std::max(t->dy1, y + h) : y + h; if (!t->pixDirty) t->added = true; t->pixDirty = true; }
 #ifndef __vita__
 void tex_seen(Texture* t) { if (!t || t->rt || t->dyn) return; L(t); if (t->slot < 0) return; static std::unordered_map<int, int> last; auto i = last.find(t->slot); if (i == last.end() || i->second < g_frame - 90) if (FILE* f = order_file()) fprintf(f, "%d %d\n", t->slot, g_frame); last[t->slot] = g_frame; }
 #endif
@@ -296,7 +296,7 @@ void tex_rows(Texture* t, const uint8_t* rgb, int y, int n) { // an opaque pictu
 // the GL name of a picture; 0 when there is nothing to show
 uint32_t tex_gl(Texture* t) {
   if (!t) return 0; L(t); bool back = (int)t->shown < g_frame - 90; t->used = t->shown = (uint32_t)g_frame; if (t->rt) return t->gl; GLuint g = t->gl;
-  if (t->dyn) { if (!t->pixDirty && g) return g; if (t->pix.empty()) return 0; t->pixDirty = false; t->rev = ++revs; if (!g) { glGenTextures(1, &g); t->gl = g; live.push_back(t); } glBindTexture(GL_TEXTURE_2D, g); params(t->filter, t->wrapU, t->wrapV); uint32_t sz = (uint32_t)(t->pw * t->ph * (t->alpha8 ? (int)A8 : 4)); 
+  if (t->dyn) { if (!t->pixDirty && g) return g; if (t->pix.empty()) return 0; t->pixDirty = false; if (!t->added) t->rev = ++revs; t->added = false; if (!g) { glGenTextures(1, &g); t->gl = g; live.push_back(t); } glBindTexture(GL_TEXTURE_2D, g); params(t->filter, t->wrapU, t->wrapV); uint32_t sz = (uint32_t)(t->pw * t->ph * (t->alpha8 ? (int)A8 : 4)); 
 #ifndef __vita__
     if (getenv("TEXLOG")) LOG("[tex] %d: %s %d x %d, rows %d to %d", g_frame, t->name.c_str(), t->pw, t->ph, sz == t->bytes ? t->dy0 : 0, sz == t->bytes ? t->dy1 : t->ph);
 #endif

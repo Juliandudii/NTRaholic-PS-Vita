@@ -6,6 +6,8 @@ This is version 3.1. New since version 1: menus made for the Vita, the game's ph
 
 **It has not run on a real Vita yet.** Everything was tested on a Linux build and on a simulated console, because no Vita was connected while this was made. The app also ran in the emulator Vita3K, with a stand-in for the graphics chip. Your first start is the real test. If something fails, `log.txt` shows where (see [below](#if-something-goes-wrong)).
 
+**In the repository on GitHub,** the finished VPK and the converted data are in the folder `game/`, packed with a password; `game/README.md` explains how to unpack them. `STATUS.md` says where the work stands and how to go on developing.
+
 ## Install
 
 You need:

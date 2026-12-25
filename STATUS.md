@@ -54,7 +54,17 @@ u=unpacked/translator-input
 dotnet build/il2c/il2c.dll $u/Managed $u/scripts.json $u/named $u/RuntimeInitializeOnLoads.json port/il2c/rules.txt port/il2c/exports.txt unpacked/gen
 ```
 
-**5. My test tools.** `work/setup.sh <new folder>` makes a folder in which they run on your machine.
+**5. My test tools.** `work/setup.sh ~/ntr-tools` makes a folder in which they run on your machine. The most useful ones, all started inside it:
+
+```
+bash hb.sh ntraholic 0 30                               # builds the PC program into build/
+bash v2/64/walktest.sh build                            # walking: 12,000 ways in three places
+export ST=own_new                                       # all stories and replays, then compared with version 1:
+xargs -P4 -L1 ./own1.sh < v2/60/reg.lst
+for k in "1story 1" "7story 7" "2story 2" "2replay replay2" "7replay replay7"; do ./cmpown.sh $k; done
+```
+
+No line between the lines "... runs compared" means: no difference.
 
 If you go on with Claude, start the session with this repository. `CLAUDE.md` tells it the rules of the project.
 

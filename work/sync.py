@@ -3,7 +3,7 @@ import os, re, shutil, subprocess, sys, filecmp
 S = '/tmp/claude-0/s/686048721286/scratchpad'; A = '/home/user/ntraholic-vita-port'; R = '/home/user/ntraholic-ps-vita'
 W = os.path.join(S, 'v2/72/work_new'); os.makedirs(W, exist_ok=True)
 subprocess.run([sys.executable, '-I', S + '/v2/72/collect.py', W], check=True)
-for n in ('STATUS.md', 'CLAUDE.md', 'NOTES.md', 'setup.sh', 'backup.sh', 'sync.py', 'collect.py'):
+for n in ('STATUS.md', 'CLAUDE.md', 'NOTES.md', 'setup.sh', 'requirements.txt', 'backup.sh', 'sync.py', 'collect.py'):
     p = os.path.join(S, 'v2/72', n)
     if os.path.exists(p): shutil.copyfile(p, os.path.join(W, n)); shutil.copymode(p, os.path.join(W, n))
 def files(root, skip=()):

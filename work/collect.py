@@ -24,7 +24,7 @@ lists = [r for r in took if r.endswith('.lst')]
 for r in lists: # the test scripts that the lists name
     for line in open(os.path.join(S, r), errors='replace'):
         p = line.strip().split(' ')[0]
-        if p.endswith('.txt') and p.startswith(S + '/'): take(p, 20000)
+        if p.endswith('.txt') and p.startswith(S + '/'): take(p, 120000)
 for g in ('v2/70/tw', 'v2/70/as', 'v2/71/sp', 'v2/71/long', 'v2/71/leak', 'v2/70/hb'):
     b = os.path.join(S, g)
     if os.path.isdir(b):

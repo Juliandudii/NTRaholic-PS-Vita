@@ -82,6 +82,8 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 | Walking in three places | 12,000 ways, never into something, never stuck |
 | Saving, overwriting, deleting, loading and photos in awkward moments | All right |
 | Kept picture against a full repaint | 550 pictures, no difference |
+| 30 pictures on the simulated console against the PC program | The scenes are the same. Only messages and cursors that were just moving differ |
+| Building from a fresh copy of this repository by the steps above | Works, and the program code is identical |
 | Strict memory check in all places and all weathers | 27 runs, no error |
 | Random input on the simulated console | 4 runs of 8,000 steps, nothing refused, at least 14 MB of graphics memory free |
 
@@ -89,8 +91,7 @@ If you go on with Claude, start the session with this repository. `CLAUDE.md` te
 
 1. The full timing run with this build is going on: all places, 48 chats, 114 stories and replays, all test scripts. A first pass over all places and 43 chats showed no visible picture over the limit, apart from the one repaired above.
 2. `SPEED.md` with its results. `README.md` already mentions it, but it doesn't exist yet.
-3. Three numbers in `BUILDING.md` that say "Being measured".
-4. The complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
+3. The complete list of changes. A draft is `work/v2/70/final_reply_31.md`.
 
 ## Never tested
 

@@ -234,10 +234,10 @@ A table of the functions that cost the most follows with `LINES_OF_FUNCTIONS=40`
 |---|---|
 | All 91 main stories (in three places) and 14 replays (in two) from start to end, and all 48 phone chats: 349 runs against the records of version 1 | The same course in every run, with the same messages of the game |
 | Kept picture: painted a second time in full and compared pixel by pixel, in all 117 stories and replays in their real places and in 266 test lists for menus, phone, windows, minigames, places and saves | More than 70,600 pictures, not one pixel different |
-| Interface: every window opened once, 220 in the home, the street and the hot spring. Every picture against a build that lays out texts and shapes the way the original does | @WINDOWS@ |
+| Interface: every window opened once, 220 in the home, the street and the hot spring. Every picture against a build that lays out texts and shapes the way the original does | No difference in version 2. Not repeated since, because the new art looks different from that build on purpose |
 | Collisions in four battles, new against simple calculation | 52,000, all the same to the last bit |
 | Figures: 863 pictures of these stories against a build with the simpler calculation | 753 are the same to the last bit. In 94, pixels at edges differ by 1 or 2 of 255 brightness steps, in 16 at most 14 pixels by up to 5 |
-| 30 pictures of the interface and the places on the simulated console against the Linux build | @PAIRS@ |
+| 30 pictures of the interface and the places on the simulated console against the Linux build | Mean difference 0.1 to 2.4 of 255. In three of them it is 5 to 8, because a message or the cursor was still moving at that moment |
 | Random use of buttons, sticks, both touch pads and tilting | No crash in 60 runs with 1.58 million pictures on the Linux build. No refusal in 12 runs with 96,000 pictures on the simulated console |
 | All 117 stories and replays on the simulated console | Nothing refused, always at least 14 MB of graphics memory and 28 of 72 MB for C++ free |
 | AddressSanitizer: 506 test lists, among them 9 rides, 9 battles, the trip and every place in every weather, then all stories and replays in their places, and 144,000 pictures of random input | No memory error |
@@ -256,7 +256,7 @@ A table of the functions that cost the most follows with `LINES_OF_FUNCTIONS=40`
 | Sharpness: stored pixels for each pixel of the screen, everything in every place at every zoom | 1.0 to 1.5 |
 | Start without data, with missing or shortened files, without `libshacccg.suprx`, with a broken shader | Clear message on the screen |
 | Converter with a wrong folder and with another version of the game | Clear message, nothing is written |
-| `build.sh` from an empty folder | @BUILD@ |
+| `build.sh` from an empty folder | Works. Tested with a fresh copy of the repository and the unpacked code instead of the PC game: 14 min 23 s with three jobs while other tests were running. The program code is identical to the delivered one |
 
 What these tests can't show: anything the real system does differently from its documentation. The game was never compared side by side with the running PC version either, only with its files.
 

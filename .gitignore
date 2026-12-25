@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
 build/
+obj/
+bin/
 unpacked/
 /save/
 /shots/

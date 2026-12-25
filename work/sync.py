@@ -5,11 +5,11 @@ W = os.path.join(S, 'v2/72/work_new'); os.makedirs(W, exist_ok=True)
 subprocess.run([sys.executable, '-I', S + '/v2/72/collect.py', W], check=True)
 for n in ('STATUS.md', 'CLAUDE.md', 'NOTES.md', 'setup.sh', 'backup.sh', 'sync.py', 'collect.py'):
     p = os.path.join(S, 'v2/72', n)
-    if os.path.exists(p): shutil.copyfile(p, os.path.join(W, n))
+    if os.path.exists(p): shutil.copyfile(p, os.path.join(W, n)); shutil.copymode(p, os.path.join(W, n))
 def files(root, skip=()):
     r = {}
     for d, ds, fs in os.walk(root):
-        ds[:] = [x for x in ds if x not in ('__pycache__', 'build', '.git') and os.path.relpath(os.path.join(d, x), root) not in skip]
+        ds[:] = [x for x in ds if x not in ('__pycache__', 'build', '.git', 'obj', 'bin') and os.path.relpath(os.path.join(d, x), root) not in skip]
         for f in fs:
             if not f.endswith('.pyc'): r[os.path.relpath(os.path.join(d, f), root)] = os.path.join(d, f)
     return r
@@ -19,6 +19,7 @@ for k in ('ntraholic.vpk', 'ntraholic.elf'): want.pop(k, None) # they are in gam
 new = 0
 for k, v in want.items():
     q = os.path.join(R, k)
+    if os.path.exists(q): shutil.copymode(v, q)
     if not os.path.exists(q) or not filecmp.cmp(v, q, shallow=False): os.makedirs(os.path.dirname(q), exist_ok=True); shutil.copyfile(v, q); shutil.copymode(v, q); new += 1
 gone = [k for k in files(R) if k not in want and k != '.gitignore']
 for k in gone: os.remove(os.path.join(R, k)) # only copies in the clone

@@ -1,0 +1,12 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+464 more cat 55 2 5 0 3 0 0 0 20 12 1 0 0 0
+470 scene 3
+760 shot x7a
+770 pad square
+800 shot x7b
+840 shot x7c
+841 life

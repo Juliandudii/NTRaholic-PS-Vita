@@ -1,0 +1,23 @@
+<<<<
+namespace { struct Page { PageFn f; int arg, flags; float in = 0; bool closing = false; uint32_t focus = 0; };
+====
+namespace { struct Page { PageFn f; int arg, flags; float in = 0; bool closing = false; uint32_t focus = 0; float age = 0; Area from{0, 0, 0, 0}; };
+>>>>
+<<<<
+int page_arg() { return drawing ? drawing->arg : 0; }
+====
+int page_arg() { return drawing ? drawing->arg : 0; } float page_age() { return drawing ? drawing->age : 9; }
+// The parts of a page come in one after the other, each a little later than the one before; when the page leaves, all go together. "Less motion": everything is there at once
+float come(float i, float each, float dur) { if (!drawing || ui_calm) return 1; return drawing->closing ? drawing->in : clamp01((drawing->age - i * each) / dur); }
+void ui_come(float i, V2 from, V2 pivot, float scale) { const float t = come(i), k = drawing && drawing->closing ? t : out3(t), z = drawing && drawing->closing ? k : out_back(t, 1.4f); ui_push(pivot, scale == 1 ? 1 : scale + (1 - scale) * z, {from.x * (1 - k), from.y * (1 - k)}, std::min(1.f, k * 1.25f)); }
+>>>>
+<<<<
+  for (Page& p : pages) p.in = ui_calm ?
+====
+  for (Page& p : pages) { p.age += std::min(dt, 1 / 30.f); p.in = ui_calm ?
+>>>>
+<<<<
+ (p.closing ? -dt / .12f : dt / .2f))); for (size_t i = pages.size();
+====
+ (p.closing ? -dt / .12f : dt / .2f))); } for (size_t i = pages.size();
+>>>>

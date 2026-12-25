@@ -1,0 +1,11 @@
+20 load 2
+460 state days 13
+462 more tasks 13 0 0 3 0 1 0 6 12 0 0
+470 feat harvest 1
+590 shot f3_s0
+620 shot f3_s1
+660 shot f3_s2
+700 app trophies
+712 shot f3_s3
+740 shot f3_s4
+900 shot f3_tr

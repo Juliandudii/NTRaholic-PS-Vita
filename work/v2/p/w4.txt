@@ -1,0 +1,5 @@
+20 load 2
+460 hide sprite/real_sprite/chiho_home_ppl
+460 hide All UI
+460 cam 4 -1 8
+475 shot w4_a

@@ -1,0 +1,9 @@
+20 load 2
+470 show All UI/UI/idle_ui/help_book
+520 shot w4_a
+524 pad down
+532 pad down
+560 shot w4_b
+564 pad down
+572 pad down
+600 shot w4_c

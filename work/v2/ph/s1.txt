@@ -1,0 +1,6 @@
+20 load 2
+470 show All UI/UI/idle_ui/e_shopping
+471 hide All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo
+472 hide All UI/UI/idle_ui/notice_system
+520 shot s1
+525 bot items off

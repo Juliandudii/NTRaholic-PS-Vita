@@ -1,0 +1,26 @@
+20 load 2
+470 app nothing
+480 pad start
+500 pad down
+506 pad down
+512 pad down
+518 pad down
+524 pad down
+530 pad down
+540 pad ok
+544 shot c7a
+550 shot c7b
+600 shot c7c
+610 pad r
+613 shot c7d
+617 shot c7e
+660 shot c7f
+670 finger 1 1500 600
+672 finger 1 1300 600
+674 finger 1 1000 600
+675 shot c7g
+677 finger 1 800 600
+678 shot c7h
+679 finger 1 up
+684 shot c7i
+730 shot c7j

@@ -1,0 +1,10 @@
+20 load 2
+470 show All UI/UI/idle_ui/choose_hw
+474 shot h0a
+480 shot h0b
+490 shot h0c
+530 shot h0d
+540 pad right
+546 shot h0e
+600 pad back
+604 shot h0f

@@ -1,0 +1,65 @@
+20 load 2
+460 state days 12
+505 shot weather_000
+508 shot weather_001
+511 shot weather_002
+514 shot weather_003
+517 shot weather_004
+520 finger 1 540 172
+520 shot weather_005
+523 finger 1 up
+523 shot weather_006
+526 shot weather_007
+529 shot weather_008
+532 shot weather_009
+535 shot weather_010
+538 shot weather_011
+541 shot weather_012
+544 shot weather_013
+547 shot weather_014
+550 shot weather_015
+553 shot weather_016
+556 shot weather_017
+559 shot weather_018
+562 shot weather_019
+565 shot weather_020
+568 shot weather_021
+571 shot weather_022
+574 shot weather_023
+577 shot weather_024
+580 shot weather_025
+583 shot weather_026
+586 shot weather_027
+589 shot weather_028
+592 shot weather_029
+595 shot weather_030
+598 shot weather_031
+601 shot weather_032
+604 shot weather_033
+607 shot weather_034
+610 shot weather_035
+613 shot weather_036
+616 shot weather_037
+619 shot weather_038
+622 shot weather_039
+625 shot weather_040
+628 shot weather_041
+631 shot weather_042
+634 shot weather_043
+637 shot weather_044
+640 finger 1 1552 940
+640 shot weather_045
+643 finger 1 up
+643 shot weather_046
+646 shot weather_047
+649 shot weather_048
+652 shot weather_049
+655 shot weather_050
+658 shot weather_051
+661 shot weather_052
+664 shot weather_053
+667 shot weather_054
+670 shot weather_055
+673 shot weather_056
+676 shot weather_057
+679 shot weather_058

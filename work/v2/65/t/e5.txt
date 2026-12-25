@@ -1,0 +1,33 @@
+20 load 2
+480 finger 1 600 8
+481 finger 1 600 27
+482 finger 1 600 46
+483 finger 1 600 65
+484 finger 1 600 84
+485 finger 1 600 104
+486 finger 1 600 123
+487 finger 1 600 142
+488 finger 1 600 161
+489 finger 1 600 180
+490 finger 1 600 200
+491 finger 1 up
+520 pad down
+530 pad left
+536 pad left
+542 pad left
+550 shot e5a
+556 pad down
+562 pad down
+570 shot e5b
+576 pad down
+582 shot e5c
+588 pad up
+594 shot e5d
+600 pad left
+606 pad left
+620 pad +left
+660 pad -left
+665 shot e5e
+670 pad right
+676 pad right
+680 shot e5f

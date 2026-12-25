@@ -1,0 +1,16 @@
+20 load 2
+440 state progress 15
+441 state prologue_hot_spring_day 11
+442 state stories 8 1
+443 state days 12
+444 state story10_day 9
+520 now
+521 near
+522 treeall go_to_hot_spring 0
+530 scene 1
+700 state days 13
+701 state time 1
+710 scene 2
+990 now
+991 treeall go_to_hot_spring 0
+1000 quit

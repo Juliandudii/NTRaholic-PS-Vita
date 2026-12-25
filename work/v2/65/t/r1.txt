@@ -1,0 +1,16 @@
+20 load 2
+480 pad triangle
+570 pad down
+580 pad down
+590 pad down
+610 pad ok
+680 finger 1 260 850
+684 finger 1 up
+688 shot r1a
+692 shot r1b
+696 shot r1c
+700 shot r1d
+706 shot r1e
+720 shot r1f
+800 shot r1g
+900 shot r1h

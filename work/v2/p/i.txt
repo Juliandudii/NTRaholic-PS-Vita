@@ -1,0 +1,7 @@
+20 load 2
+460 pad triangle
+485 pad right
+500 pad ok
+570 pad ok
+690 pad ok
+1000 tree mobileBG 9

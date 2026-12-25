@@ -1,0 +1,11 @@
+20 load 2
+430 shot home
+435 pad triangle
+470 shot phone
+480 pad down
+500 pad right
+520 shot phone2
+530 pad back
+560 shot home2
+565 pad square
+600 shot items

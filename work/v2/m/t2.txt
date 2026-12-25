@@ -1,0 +1,9 @@
+20 load 2
+460 treeall All_UI 1
+461 treeall sprite 14
+462 treeall helpers 14
+463 treeall timeline 14
+464 treeall live2d 14
+465 treeall FX 14
+466 treeall idle_ui 1
+467 treeall Storyies 3

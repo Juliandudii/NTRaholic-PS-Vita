@@ -1,0 +1,10 @@
+20 load 2
+470 bot story passenger2
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+520 bot items off
+548 shot k2_a
+550 pad down
+565 shot k2_b

@@ -1,0 +1,5 @@
+#!/bin/bash
+# asan.sh <script file>...: test scripts with the memory-checked program, one line each into v2/71/leak/asan.txt
+S=/tmp/claude-0/s/686048721286/scratchpad; export S; d=$S/v2/71/leak
+one() { f=$1; n=$(basename $(dirname $f))_$(basename $f .txt); w=$(mktemp -d $S/v2/71/leak/as.XXXXXX); cp -r ${SV:-$S/sv_A} $w/sv; N=$(($(grep -oE '^[0-9]+' $f | sort -n | tail -1)+5)); cd /home/user/ntraholic-vita-port/port; ASAN_OPTIONS=detect_leaks=0:detect_stack_use_after_return=0 PLAIN=1 GAME_FAST=1 DRAW_EVERY=${DE:-3} AREA=111 CLOCK=1766430000 GAME_SEED=5 OPTS=morning_report=0 timeout ${T:-1500} $S/buildasan/ntraholic $S/vdata --shots $w --save $w/sv --scene 0 --frames $N --script $f > $w/log 2>&1; e=$?; echo "$n: end $e, $(grep -c "ERROR: AddressSanitizer" $w/log) memory errors, $(grep -ac '^scene ' $w/log) places, $(grep -a 'unused parts' $w/log | grep -o '([0-9]* unused' | tr -d '(' | awk '{s+=$1} END {print s+0}') parts removed" >> $S/v2/71/leak/asan.txt; }; export -f one
+printf '%s\n' "$@" | xargs -P ${PAR:-3} -I{} bash -c 'one {}'

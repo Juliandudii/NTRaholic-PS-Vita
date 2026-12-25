@@ -1,0 +1,17 @@
+20 load 2
+440 state days 3
+470 hide All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo
+472 show All UI/UI/idle_ui/e_shopping
+474 shot c0a
+477 shot c0b
+481 shot c0c
+488 shot c0d
+540 pad right
+544 shot c0e
+600 pad ok
+603 shot c0f
+608 shot c0g
+616 shot c0h
+640 shot c0i
+700 pad back
+704 shot c0j

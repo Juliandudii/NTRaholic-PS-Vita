@@ -1,0 +1,14 @@
+20 load 2
+460 scene 5
+700 finger 1 1624 372
+706 finger 1 up
+1000 shot e4_go
+1010 finger 1 600 700
+1013 finger 1 up
+1030 finger 1 600 700
+1033 finger 1 up
+1050 finger 1 600 700
+1053 finger 1 up
+1070 finger 1 600 700
+1073 finger 1 up
+1076 shot e4_ride

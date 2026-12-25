@@ -1,0 +1,12 @@
+20 load 2
+460 call idle_ui.OnEnable
+470 tree tipbtn 3
+480 finger 1 1500 990
+481 finger 1 1500 990
+482 finger 1 1500 990
+483 finger 1 up
+500 tree help_book 1
+510 shot f1
+520 finger 1 1640 990
+523 finger 1 up
+560 shot f2

@@ -1,0 +1,11 @@
+20 load 2
+30 more seed 1004
+300 scene 3
+480 pad +l
+900 pad -l
+905 stick r 1 0.3
+1050 stick r -1 -0.4
+1200 stick r 0 0
+1210 pad +r
+1500 pad -r
+1520 quit

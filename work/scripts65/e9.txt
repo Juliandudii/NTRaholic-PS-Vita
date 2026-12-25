@@ -1,0 +1,17 @@
+<<<<
+  if (ui_in.touch && ui_in.drag && !ui_dead && !hidden && ui_in.at.y - ui_in.start.y > 90 && fabsf(ui_in.at.x - ui_in.start.x) < 90) { ui_sound(US_OK); page_open(page_log); } else if (all.hit && !chips)
+====
+  const float moved = ui_in.at.y - ui_in.start.y; const bool sweep = !ui_dead && ui_in.axis == 2 && !choosing(v) && ui_in.start.y > 14; pulled = ui_ease(uid("story pull"), sweep && ui_in.touch ? hidden ? std::max(0.f, -moved / 60) : moved / (moved > 0 ? 90.f : 60.f) : 0, sweep && ui_in.touch ? 60 : 16); // down: the log comes; up: the words go away; up again: they are back
+  if (pulled > .02f && !hidden) { const float q = std::min(1.f, pulled), z = q >= 1 ? 1.f : 0.f, r = 26 + 3 * z, cy = -30 + 78 * out3(q); ui_disc(480, cy, r + 3, ink(0x050506, .55f * a)); ui_disc(480, cy, r, fade(blend(ink(0x2A0A16), ink(0xFF9EB8), z), a)); ui_icon(I_LOG, 480, cy, 28, fade(blend(ink(0xFF9EB8), ink(0x2A0A16), z), a)); ui_arc(480, cy, r + 6, 3.5f, 0, q, ink(0xFF9EB8, a)); }
+  if (sweep && ui_in.up && !hidden && (moved > 90 || (moved > 34 && ui_in.vel.y > 700))) { ui_sound(US_OK); page_open(page_log); } else if (sweep && ui_in.up && (moved < -60 || (moved < -26 && ui_in.vel.y < -600))) { ui_sound(US_TICK); hidden = !hidden; } else if (all.hit && !chips)
+>>>>
+<<<<
+static float boxTop = 426; void story_layer(float a) {
+====
+static float boxTop = 426, pulled; void story_layer(float a) {
+>>>>
+<<<<
+ // the game shakes its text box in places
+====
+ /* the game shakes its text box in places */ if (pulled < 0 && !hidden) dy += -40 * pulled;
+>>>>

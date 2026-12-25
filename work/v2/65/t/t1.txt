@@ -1,0 +1,28 @@
+20 load 2
+460 state days 12
+462 more tasks 12 0 1 7 0 5 0 5 11 0 0
+470 feat ride 1
+480 feat water 1
+490 state money 2345
+520 app tasks
+540 shot tk1
+600 shot tk2
+610 finger 1 1560 330
+612 finger 1 up
+616 shot tk3
+622 shot tk4
+650 shot tk5
+700 pad back
+730 app trophies
+760 shot tr1
+800 pad down
+820 pad right
+840 shot tr2
+900 pad back
+940 report
+946 shot rp1
+956 shot rp2
+1010 shot rp3
+1020 pad ok
+1060 life
+1100 shot end

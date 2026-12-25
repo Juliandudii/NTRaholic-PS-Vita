@@ -1,0 +1,9 @@
+20 load 2
+470 show All UI/UI/idle_ui/items_list
+474 shot c1a
+478 shot c1b
+484 shot c1c
+540 shot c1d
+550 pad down
+554 shot c1e
+600 shot c1f

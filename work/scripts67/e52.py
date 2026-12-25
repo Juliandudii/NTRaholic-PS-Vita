@@ -1,0 +1,3 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts67'); from sub import sub
+f='engine/weather.cpp'
+sub(f,'const float W = 960 + z.x; const Area b{960 - roundf((float)fmod(h3(i + 80) * W + t * v[i], W)), at[i], z.x, z.y}; const Ink c = fade(night ? ink(0xB0B8CE) : ~0u, a * power[i] * (night ? .34f : .5f));\n    for (const Cell& q : C)','const float W = z.x + 130 + 45.f * (i * 5 % 6); const Ink c = fade(night ? ink(0xB0B8CE) : ~0u, a * power[i] * (night ? .34f : .5f));\n    for (float x = -roundf((float)fmod(h3(i + 80) * W + t * v[i], W)); x < 960; x += W) for (const Area b{x, at[i], z.x, z.y}; const Cell& q : C)')

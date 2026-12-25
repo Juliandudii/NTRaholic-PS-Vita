@@ -1,0 +1,58 @@
+20 load 2
+470 state progress 1
+530 apps
+535 state progress 3
+595 apps
+600 state progress 4
+600 state stories 1 0
+600 state stories 2 0
+660 apps
+665 state stories 1 1
+725 apps
+730 state stories 2 1
+790 apps
+795 state progress 5
+855 apps
+860 state progress 6
+920 apps
+925 state progress 7
+985 apps
+990 state progress 8
+990 state nm_stories 0 0
+990 state nm_stories 1 0
+990 state nm_stories 2 0
+990 state nm_stories 3 0
+990 state nm_stories 4 0
+1050 apps
+1055 state nm_stories 0 1
+1055 state nm_stories 1 1
+1055 state nm_stories 2 1
+1115 apps
+1120 state progress 10
+1120 state skills 3 0
+1180 apps
+1185 state skills 3 1
+1185 state passenger_consent 0 0
+1185 state passenger_consent 1 0
+1245 apps
+1250 state passenger_consent 0 1
+1310 apps
+1315 state passenger_consent 1 1
+1375 apps
+1380 state progress 12
+1440 apps
+1445 state nm_stories 3 1
+1445 state nm_stories 4 1
+1505 apps
+1510 state progress 13
+1570 apps
+1575 state progress 14
+1635 apps
+1640 state progress 15
+1640 state prologue_hot_spring_day 0
+1640 state hs_stories 0 0
+1700 apps
+1705 state prologue_hot_spring_day 12
+1765 apps
+1770 state hs_stories 0 1
+1830 apps

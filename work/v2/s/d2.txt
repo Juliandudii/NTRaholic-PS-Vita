@@ -1,0 +1,5 @@
+20 load 2
+470 bot story night_market_story1
+530 shot d2_a
+560 shot d2_b
+600 bot items off

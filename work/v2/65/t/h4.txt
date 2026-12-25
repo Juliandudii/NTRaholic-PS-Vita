@@ -1,0 +1,14 @@
+20 load 2
+462 state best_run 100
+466 state days 12
+470 scene 5
+800 pad ok
+1010 pad ok
+1020 ride 12 88.5
+1130 shot h4a
+1145 shot h4b
+1170 shot h4c
+1200 shot h4d
+1250 shot h4e
+1300 pad ok
+1310 shot h4f

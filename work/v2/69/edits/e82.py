@@ -1,0 +1,36 @@
+# e82: running, softer starts and stops, round corners and past people instead of sticking to them, ways without a stop at every bend
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts67'); from sub import sub
+Q='engine/walk.cpp'
+sub(Q,'float phase, gait, turn, breath; std::vector<V2> way; float stuck; double seenAt; } w;','float phase, gait, turn, breath; std::vector<V2> way; float stuck; double seenAt; V2 v; /* steps of the floor per second */ float run, full; /* run: 0 walks, 1 runs; full: how long the stick has been all the way over */ } w;')
+sub(Q,'static float pace() { return 5.4f * (.4f + .6f * room->size); } // steps of the floor per second\n','''static const float RUN = 1.65f; static float pace() { return 5.4f * (.4f + .6f * room->size); } // steps of the floor per second; running is so much faster
+static V2 moved(V2 p, V2 d) { V2 q = fl(p); float left = len2(d); const V2 n = left > 0 ? d * (1 / left) : d; while (left > 0) { float h = std::min(left, .2f); left -= h; q = push_out(q + n * h); } V2 r{q.x, q.y / UP}; return inside(room->floor, r) ? r : p; } // a stretch across the floor as far as things allow: it slides along them
+''')
+sub(Q,'struct Squares { V2 lo;','''static V2 beside(V2 p, V2 n) { // something is right in front: does a small step to one side lead past it? Then to that side, otherwise nowhere
+  const V2 s{-n.y, n.x}, q = fl(p); for (float a : {.15f, .3f, .45f, .6f, .75f, .9f}) for (int k : {1, -1}) { const V2 m = q + s * (a * k), f = m + n * (.8f * room->size), wm{m.x, m.y / UP}, wf{f.x, f.y / UP}; if (clear(p, wm) && clear(wm, wf) && on_floor(wf)) return s * (float)k; } return {0, 0}; }
+struct Squares { V2 lo;''')
+# the leg work: longer steps and more swing when running
+sub(Q,'float g = w.gait, c = cosf(w.phase), n = sinf(w.phase), z = room->size, gz = g * z; V2 d = w.dir; float bob = gz * .075f * fabsf(c), lean = gz * d.x * .11f,','float g = w.gait, c = cosf(w.phase), n = sinf(w.phase), z = room->size, r = w.run, gz = g * z * (1 + .28f * r); V2 d = w.dir; float bob = gz * (.075f + .03f * r) * fabsf(c), lean = gz * d.x * (.11f + .1f * r),')
+# the camera
+sub(Q,'float x = SCREEN_W * (.5f - .13f * lead.x)','const float quick = 1 + (RUN - 1) * w.run; float x = SCREEN_W * (.5f - (.13f + .05f * w.run) * lead.x)')
+sub(Q,'V2 go = w.dir * (w.gait * pace() * px);','V2 go = w.dir * (w.gait * pace() * quick * px);')
+# the walk itself
+a='''  V2 go{0, 0}; if (opt(O_STICK) == ST_WALK && !s.touches) {'''
+import re
+p='/home/user/ntraholic-vita-port/port/'+Q; t=open(p).read(); i=t.index(a); j=t.index('  else { w.gait *= expf(-13 * dt);',i); assert t.count(a)==1
+new='''  V2 go{0, 0}; bool stick = false, fast = false; if (opt(O_STICK) == ST_WALK && !s.touches) { V2 v{s.lx, s.ly}; float l = len2(v), k = std::min(1.f, (l - .22f) / .68f); if (l > .22f) { stick = true; go = v * ((.35f + .65f * k) / l); w.way.clear(); } w.full = stick && k > .96f ? w.full + dt : 0; fast = w.full > .3f; s.lx = s.ly = 0; } else w.full = 0;
+  float l = 0; if (!stick && !w.way.empty()) { if (w.way.size() > 1 && clear(w.p, w.way[1])) w.way.erase(w.way.begin()); /* no stop at a bend: on to the next one as soon as the way there is free */ V2 d = fl(w.way[0]) - fl(w.p); l = len2(d); if (l < .12f) { w.way.erase(w.way.begin()); if (!w.way.empty()) { d = fl(w.way[0]) - fl(w.p); l = len2(d); } }
+    if (!w.way.empty() && l > 1e-4f) { float rest = l; for (size_t i = 1; i < w.way.size(); i++) rest += len2(fl(w.way[i]) - fl(w.way[i - 1])); fast = rest > (w.run > .4f ? 1.4f : 5.f) * room->size; go = d * (std::min(1.f, .3f + rest * .7f) / l); } else l = 0; }
+  const float V = pace(), sp = len2(go); if (!fast || sp > 0) w.run += ((fast ? 1.f : 0.f) - w.run) * (1 - expf(-(fast ? 5.f : 9.f) * dt)); if (w.run < .01f) w.run = 0; const V2 want = go * (V * (1 + (RUN - 1) * w.run)); // where to and how fast
+  if (l > 0) { const float had = len2(w.v), full = len2(want); w.v = want * ((had + (full - had) * (1 - expf(-16 * dt))) / full); } else { w.v = w.v + (want - w.v) * (1 - expf(-(sp > 0 ? 22.f : 17.f) * dt)); if (sp <= 0 && len2(w.v) < .25f * V) w.v = {0, 0}; }
+  V2 step = w.v * dt; float far = len2(step); if (l > 0 && far > l) { step = step * (l / far); far = l; } const V2 was = w.p;
+  if (far > 0) { w.p = moved(w.p, step); V2 real = fl(w.p) - fl(was); float d = len2(real); const V2 n0 = w.v * (1 / len2(w.v)); if (stick && sp > .6f && d < far * .4f) { const V2 to = beside(w.p, n0); if (to.x || to.y) { w.p = moved(w.p, to * (far * .8f)); real = fl(w.p) - fl(was); d = len2(real); } }
+    w.phase = fmodf(w.phase + d * 1.75f / ((.35f + .65f * room->size) * (1 + .3f * w.run)), 6.2831853f); steps += d; if (steps > 1.8f) { tally(TA_STEPS, (int)(steps / 1.8f)); steps = fmodf(steps, 1.8f); } if (!w.way.empty()) { w.stuck = d < V * dt * .15f ? w.stuck + dt : 0; if (w.stuck > .35f) w.way.clear(); }
+    const V2 n = d > far * .3f ? real * (1 / d) : n0; /* it looks where it really goes */ w.dir = w.dir + (n - w.dir) * (1 - expf(-14 * dt)); bool front = w.front, l2 = w.left; if (n.y > .32f) front = false; else if (n.y < -.12f || fabsf(n.x) > .9f) front = true; if (fabsf(n.x) > .25f) l2 = n.x < 0; if (front != w.front || l2 != w.left) { if (!view_of((front ? room->front : room->back).view, f)) front = w.front; w.front = front; w.left = l2; w.turn = opt(O_CALM) ? 1 : .3f; } bool moves = d > far * .08f; if (!moves) w.run *= expf(-9 * dt); w.gait += ((moves ? std::min(1.f, .45f + std::min(1.f, len2(w.v) / V) * .55f) : 0) - w.gait) * (1 - expf(-12 * dt)); }
+'''
+t=t[:i]+new+t[j:]; open(p,'w').write(t)
+# test
+sub(Q,'const float V = pace(); auto step = [&](V2 p, V2 go, float dt) { V2 q = fl(p); float left = V * dt; while (left > 0) { float h = std::min(left, .2f); left -= h; q = push_out(q + go * h); } V2 n{q.x, q.y / UP}; return inside(room->floor, n) ? n : p; };','const float V = pace() * RUN; auto step = [&](V2 p, V2 go, float dt) { return moved(p, go * (V * dt)); }; auto aside = [&](V2 p, V2 go, float dt) { V2 q = moved(p, go * (V * dt)); if (len2(fl(q) - fl(p)) < V * dt * .4f) { V2 to = beside(q, go); if (to.x || to.y) q = moved(q, to * (V * dt * .8f)); } return q; };')
+sub(Q,'if (most < .6f) { stuck++; stuckAt = p; } }\n','''if (most < .6f) { stuck++; stuckAt = p; } }
+  { int into = 0, held[2] = {0, 0}, both = 0; float way_[2] = {0, 0}; for (int t = 0; t < 4000; t++) { const V2 p = at(main_[(size_t)(rnd() * main_.size())]); const float g = rnd() * 6.2832f; const V2 go{cosf(g), sinf(g)}; bool h[2]; for (int m = 0; m < 2; m++) { V2 q = p; float gone = 0; h[m] = false; for (int i = 0; i < 45; i++) { V2 r = m ? aside(q, go, 1 / 60.f) : step(q, go, 1 / 60.f), e = fl(r) - fl(q); float by = e.x * go.x + e.y * go.y; gone += by; if (len2(e) < V / 60 * .1f) h[m] = true; q = r; if (!standable(q, WIDE - .25f)) into++; } way_[m] += gone; held[m] += h[m]; } both += h[0] && !h[1]; } LOG("walk: 4000 stretches of .75 s straight on: %d came to a stop without a step aside, %d with it (%d now get past), %.2f and %.2f steps on average, %d times into something", held[0], held[1], both, way_[0] / 4000, way_[1] / 4000, into); }
+''')
+sub(Q,'if (l < .12f) { k++; continue; } p = step(p, d * (std::min(1.f, .3f + l * .7f) / l), 1 / 30.f);','if (l < .12f) { k++; continue; } p = moved(p, d * (std::min(l, V / 60) / l));')

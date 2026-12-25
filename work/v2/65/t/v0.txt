@@ -1,0 +1,10 @@
+20 load 2
+460 scene 3
+760 shot v0a
+770 stick r 0 1
+800 shot v0b
+830 stick r 0 0
+850 shot v0c
+860 pad +r
+900 pad -r
+910 shot v0d

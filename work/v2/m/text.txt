@@ -1,0 +1,6 @@
+60 tap 960 865
+160 tap 1090 573
+470 click 1700 1000
+560 click 1679 559
+690 shot text
+691 tree message 5

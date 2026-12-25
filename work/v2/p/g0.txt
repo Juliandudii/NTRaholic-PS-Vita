@@ -1,0 +1,5 @@
+20 load 2
+470 tap 1828 300
+520 treeall help_book 0
+520 treeall items_list 0
+520 shot g1

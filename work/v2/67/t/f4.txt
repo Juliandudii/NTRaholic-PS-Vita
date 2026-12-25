@@ -1,0 +1,7 @@
+20 load 2
+455 state days 13
+470 app tasks
+530 pad back
+560 shot f4_a
+600 pad back
+640 shot f4_b

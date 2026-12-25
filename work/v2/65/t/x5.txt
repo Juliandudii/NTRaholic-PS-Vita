@@ -1,0 +1,11 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+463 state money 10
+470 app lucky
+560 shot x5a
+570 pad ok
+600 shot x5b
+601 life

@@ -1,0 +1,5 @@
+<<<<
+void ui_fade(Area b, Ink top, Ink bottom); void ui_side(Area b, Ink left, Ink right);
+====
+void ui_fade(Area b, Ink top, Ink bottom); void ui_side(Area b, Ink left, Ink right); void ui_mesh(const V2* p, const Ink* c, int n, const uint16_t* t, int nt); // mesh: triangles as they are, without soft edges
+>>>>

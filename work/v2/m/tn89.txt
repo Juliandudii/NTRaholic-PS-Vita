@@ -1,0 +1,2 @@
+30 noparts 89
+60 shot tn89

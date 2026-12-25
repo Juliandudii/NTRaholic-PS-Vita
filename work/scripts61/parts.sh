@@ -1,0 +1,6 @@
+#!/bin/bash
+# parts.sh <out dir>: records every figure part in all stories and replays (three seeds, so that other answers come up too), chats and tests
+S=/tmp/claude-0/s/686048721286/scratchpad; export S o=$1; mkdir -p $o
+st() { sc=$1 k=$2 n=$3 sd=$4; go=""; [ $sc != 2 ] && go="300 scene $sc;"; SEED=$sd PARTS=$o/${k}_${n}_$sc.$sd.parts T=600 $S/scripts61/pcpix.sh p_${k}_${n}_$sc.$sd 0 9000 $S/sv_A "20 load 2;${go}450 speed ${STEP:-4};460 $k $n"; }
+ts() { f=$1; n=t_$(basename $(dirname $f))_$(basename $f .txt); d=$S/v2/62/pcpix; rm -rf $d/$n.save; cp -r $S/sv_A $d/$n.save; fr=$(($(grep -oE '^[0-9]+' $f | sort -n | tail -1)+20)); grep -v " shot \| tree\| roots\| items" $f > $d/$n.txt; cd /home/user/ntraholic-vita-port/port; PARTS=$o/$n.parts PIXELS=$d/$n.px PLAIN=1 AREA=111 CLOCK=1766430000 GAME_SEED=5 GAME_FAST=1 DRAW_EVERY=1 timeout 300 $S/buildpix/ntraholic $S/vdata --shots $S/shots --save $d/$n.save --scene 0 --frames $fr --script $d/$n.txt > $d/$n.log 2>&1; echo "$n exit $? lines $(wc -l < $d/$n.px)"; rm -rf $d/$n.save; }
+export -f st ts; [ "$2" = tests ] || for sd in ${SEEDS:-5 6 7}; do sed "s/$/ $sd/" $S/v2/60/reg_real.lst; done | xargs -P ${PAR:-4} -L1 bash -c 'st "$1" "$2" "$3" "$4"' _; [ "$2" = stories ] || xargs -P ${PAR:-4} -I{} bash -c 'ts {}' < $S/v2/61/t3.lst

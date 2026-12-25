@@ -1,0 +1,11 @@
+20 load 2
+470 show All UI/UI/idle_ui/read_book
+472 show All UI/UI/idle_ui/read_book/progress_bar
+500 shot c5_read
+510 pad l
+514 pad r
+518 pad l
+522 pad r
+526 pad l
+560 shot c5_read2
+580 bot items off

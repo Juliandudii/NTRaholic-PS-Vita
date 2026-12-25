@@ -1,0 +1,20 @@
+20 load 2
+455 state days 13
+470 finger 1 600 8
+472 finger 1 600 40
+474 finger 1 600 90
+476 finger 1 600 140
+478 finger 1 600 190
+480 finger 1 600 230
+482 finger 1 up
+530 shot h1_quick
+540 finger 1 700 72
+544 finger 1 600 72
+552 finger 1 520 72
+556 shot h1_drag
+560 finger 1 up
+580 finger 1 1628 136
+584 finger 1 up
+600 finger 1 1628 136
+604 finger 1 up
+630 shot h1_night

@@ -1,0 +1,11 @@
+<<<<
+void ui_sound(int kind) {
+====
+void play_sound(int blip, float pitch, float vol) { const float v = opt(O_EFFECTS) * opt(O_MASTER) * .01f; audio_blip(blip, v * v * 2 * vol, pitch); }
+void ui_sound(int kind) {
+>>>>
+<<<<
+#include "skin.h"
+====
+#include "life.h"
+>>>>

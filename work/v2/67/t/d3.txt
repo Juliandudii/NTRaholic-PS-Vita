@@ -1,0 +1,7 @@
+20 load 2
+455 state days 12
+456 state time 3
+460 more garden 6 24 20 24 60 0 1 4 4 4 80 0 5 13 11 13 70 0 48 7 1 0 0 0
+462 more cat 70 1 3 11 3 0 0 0 -1 11 1 0 0 0
+470 scene 3
+760 shot d3_night

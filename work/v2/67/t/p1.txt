@@ -1,0 +1,7 @@
+20 load 2
+470 pad start
+490 pad right
+500 pad ok
+560 shot p1_photo
+570 pad square
+590 shot p1_photo2

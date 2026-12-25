@@ -1,0 +1,16 @@
+20 load 2
+455 state days 13
+456 more music 0
+470 app music
+520 pad down
+528 pad ok
+560 finger 1 480 400
+566 finger 1 520 440
+572 finger 1 560 420
+578 finger 1 580 380
+580 shot w2_a
+584 finger 1 540 350
+590 finger 1 480 340
+592 shot w2_b
+596 finger 1 up
+640 shot w2_c

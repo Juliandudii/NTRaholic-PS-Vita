@@ -1,0 +1,11 @@
+20 load 2
+455 state days 13
+470 app weather
+530 shot f0_w1
+535 pad back
+560 state time 3
+580 app weather
+640 shot f0_w2
+645 pad back
+670 scene 1
+1000 shot f0_street

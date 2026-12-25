@@ -1,0 +1,15 @@
+20 load 2
+470 pad triangle
+500 pad down
+512 pad down
+524 pad down
+536 pad ok
+580 shot a2_save
+590 pad square
+630 shot a2_ask
+640 pad back
+670 pad back
+700 pad right
+712 pad ok
+760 shot a2_load
+770 bot items off

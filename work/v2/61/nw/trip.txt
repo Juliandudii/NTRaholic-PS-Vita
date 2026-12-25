@@ -1,0 +1,12 @@
+20 load 2
+462 state progress 15
+464 state days 60
+466 scene 7
+900 hide Sprite/people
+901 where
+902 apps
+905 pad triangle
+940 shot i0
+942 items
+950 pad r
+980 shot i1

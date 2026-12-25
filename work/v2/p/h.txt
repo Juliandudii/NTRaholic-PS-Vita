@@ -1,0 +1,3 @@
+20 load 2
+480 tree bedstandbtn 0
+481 call idle_ui.OnEnable

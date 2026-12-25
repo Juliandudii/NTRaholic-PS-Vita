@@ -1,0 +1,33 @@
+20 load 2
+480 pad +l
+640 pad -l
+650 pad +r
+890 pad -r
+900 stick r 1 0
+1050 stick r -1 -1
+1250 stick r 0 1
+1350 stick r 0 0
+1360 pad +l
+1500 pad -l
+1510 stick r 1 0
+1640 stick r -1 0
+1800 stick r 0 0
+1810 pad +r
+2000 pad -r
+2010 scene 3
+2300 pad +l
+2450 pad -l
+2460 stick r 1 0
+2560 stick r -1 0
+2700 stick r 0 0
+2710 pad +r
+2900 pad -r
+2910 scene 1
+3200 pad +l
+3300 stick r 1 0
+3500 stick r -1 0
+3750 stick r 0 0
+3760 pad -l
+3770 pad +r
+3950 pad -r
+3960 quit

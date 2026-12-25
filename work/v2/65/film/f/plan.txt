@@ -1,0 +1,110 @@
+20 load 2
+460 state days 12
+492 shot plan_000
+495 shot plan_001
+498 shot plan_002
+500 show All UI/UI/idle_ui/calendar
+501 shot plan_003
+504 shot plan_004
+507 shot plan_005
+510 shot plan_006
+513 shot plan_007
+516 shot plan_008
+519 shot plan_009
+522 shot plan_010
+525 shot plan_011
+528 shot plan_012
+531 shot plan_013
+534 shot plan_014
+537 shot plan_015
+540 shot plan_016
+543 shot plan_017
+546 shot plan_018
+549 shot plan_019
+552 shot plan_020
+555 shot plan_021
+558 shot plan_022
+561 shot plan_023
+564 shot plan_024
+567 shot plan_025
+570 finger 1 1400 660
+570 shot plan_026
+571 finger 1 1389 660
+572 finger 1 1358 660
+573 finger 1 1311 660
+573 shot plan_027
+574 finger 1 1249 660
+575 finger 1 1177 660
+576 finger 1 1097 660
+576 shot plan_028
+577 finger 1 1013 660
+578 finger 1 927 660
+579 finger 1 843 660
+579 shot plan_029
+580 finger 1 763 660
+581 finger 1 691 660
+582 finger 1 629 660
+582 shot plan_030
+583 finger 1 582 660
+584 finger 1 551 660
+585 finger 1 540 660
+585 shot plan_031
+586 finger 1 up
+588 shot plan_032
+591 shot plan_033
+594 shot plan_034
+597 shot plan_035
+600 shot plan_036
+603 shot plan_037
+606 shot plan_038
+609 shot plan_039
+612 shot plan_040
+615 shot plan_041
+618 shot plan_042
+621 shot plan_043
+624 shot plan_044
+627 shot plan_045
+630 shot plan_046
+633 shot plan_047
+636 shot plan_048
+639 shot plan_049
+640 finger 1 600 660
+641 finger 1 611 660
+642 finger 1 642 660
+642 shot plan_050
+643 finger 1 689 660
+644 finger 1 751 660
+645 finger 1 823 660
+645 shot plan_051
+646 finger 1 903 660
+647 finger 1 987 660
+648 finger 1 1073 660
+648 shot plan_052
+649 finger 1 1157 660
+650 finger 1 1237 660
+651 finger 1 1309 660
+651 shot plan_053
+652 finger 1 1371 660
+653 finger 1 1418 660
+654 finger 1 1449 660
+654 shot plan_054
+655 finger 1 1460 660
+656 finger 1 up
+657 shot plan_055
+660 shot plan_056
+663 shot plan_057
+666 shot plan_058
+669 shot plan_059
+672 shot plan_060
+675 shot plan_061
+678 shot plan_062
+681 shot plan_063
+684 shot plan_064
+687 shot plan_065
+690 shot plan_066
+693 shot plan_067
+696 shot plan_068
+699 shot plan_069
+702 shot plan_070
+705 shot plan_071
+708 shot plan_072

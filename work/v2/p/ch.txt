@@ -1,0 +1,5 @@
+20 load 2
+460 bot speed 20
+460 bot chat 0
+820 shot chat_a
+1000 shot chat_b

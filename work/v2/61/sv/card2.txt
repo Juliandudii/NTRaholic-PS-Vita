@@ -1,0 +1,25 @@
+20 load 2
+462 state money 444
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1360 796
+526 finger 1 up
+560 finger 1 1540 368
+566 finger 1 up
+585 card full 100000
+590 finger 1 420 864
+596 finger 1 up
+620 finger 1 656 680
+626 finger 1 up
+680 card back
+690 shot c3
+700 finger 1 1540 512
+706 finger 1 up
+735 card out
+740 finger 1 420 864
+746 finger 1 up
+790 card back
+800 shot c4
+820 finger 1 420 864
+826 finger 1 up
+870 shot c5

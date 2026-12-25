@@ -1,0 +1,6 @@
+20 load 2
+460 scene 4
+740 show Canvas/background/chiho_open_door
+800 shot f2_a
+805 pad down
+825 shot f2_b

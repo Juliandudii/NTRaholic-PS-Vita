@@ -1,0 +1,13 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts61'); from ed import F
+r=F('render.cpp')
+r.r("static void frame_close() {\n  if (ps[0].keep) snap = 2;","int g_drawn; static void frame_close() {\n  g_drawn++; if (ps[0].keep) snap = 2;")
+r.r("full(txMain[1]); shot.at = g_frame; }","full(txMain[1]); shot.at = g_drawn; }")
+r.r("full(txMain[0]); photo.at = g_frame; photo.row = 0; }","full(txMain[0]); photo.at = g_drawn; photo.row = 0; }")
+r.r("if (c.row < 0 || !c.fb || g_frame < c.at + 4) return false;","if (c.row < 0 || !c.fb || g_drawn < c.at + 4) return false;")
+r.w()
+h=F('app.h'); h.r("void snap_fetch(bool on);","extern int g_drawn; /* pictures drawn so far, also those in which the game stands still behind a page */ void snap_fetch(bool on);"); h.w()
+a=F('app.cpp')
+a.r("if (shotOf == n) { seen = g_frame; return shotTex; }","if (shotOf == n) { seen = g_drawn; return shotTex; }")
+a.r("|| g_frame < seen + 4) return smallTex[n];","|| g_drawn < seen + 4) return smallTex[n];")
+a.r("shotOf = n; way = nullptr; seen = g_frame; return shotTex; }","shotOf = n; way = nullptr; seen = g_drawn; return shotTex; }")
+a.w()

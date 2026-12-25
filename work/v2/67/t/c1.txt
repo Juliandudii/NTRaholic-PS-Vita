@@ -1,0 +1,7 @@
+20 load 2
+480 pad triangle
+530 shot c1_p1
+540 pad r
+590 shot c1_p2
+600 pad r
+650 shot c1_p3

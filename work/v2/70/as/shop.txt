@@ -1,0 +1,7 @@
+20 load 2
+470 show All UI/UI/idle_ui/e_shopping
+480 hide All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo
+1400 finger 1 1200 760
+1404 finger 1 up
+1470 shot s1
+1480 quit

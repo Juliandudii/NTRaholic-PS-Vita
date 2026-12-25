@@ -1,0 +1,5 @@
+20 load 2
+470 show All UI/UI/idle_ui/items_list
+472 treeall idle_ui/items_list 3
+520 shot q4
+525 bot items off

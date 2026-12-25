@@ -1,0 +1,15 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts61'); from ed import F
+a=F('app.cpp')
+a.r("static std::vector<Due> due; static void no_shot(int n) { for (size_t i = due.size(); i-- > 0;) if (due[i].slot == n) due.erase(due.begin() + (long)i); } // saves whose picture is still on its way\nstatic void shots() { //",
+    "static std::vector<Due> due; // saves whose picture is still on its way\nstatic void shots(bool now = false) { //")
+a.r("if (snap_shot(b, page_any() ? 24 : 8)) row = 0; return; }","if (snap_shot(b, now ? SHOT_H : page_any() ? 24 : 8)) row = 0; return; }")
+a.r("static void slot_write(int n, const std::string& game,","static void shot_now(int n) { for (const Due& d : due) if (d.slot == n) { snap_hurry(); for (int i = 0; i < 40 && !due.empty(); i++) shots(true); due.clear(); return; } } // the files of this slot are about to be moved\nstatic void slot_write(int n, const std::string& game,")
+a.r("if (!m || !g) return; stamp = clock_now(); disk_keep(game_file(n), game);","if (!m || !g) return; shot_now(n); stamp = clock_now(); disk_keep(game_file(n), game);")
+a.r("slot_read(n, undo); no_shot(n); due.push_back({n, h}); snap_fetch(true); }","slot_read(n, undo); due.push_back({n, h}); snap_fetch(true); }")
+a.r("if (!disk_there(a + \".before\")) return; no_shot(n); disk_move(a, a + \".x\");","if (!disk_there(a + \".before\")) return; shot_now(n); disk_move(a, a + \".x\");")
+a.r("void slot_delete(int n) { no_shot(n); disk_move(","void slot_delete(int n) { shot_now(n); disk_move(")
+a.w()
+r=F('render.cpp')
+r.r("bool snap_shot(uint8_t* rgb, int rows) { return fetch(shot, rgb, rows); }","bool snap_shot(uint8_t* rgb, int rows) { return fetch(shot, rgb, rows); } void snap_hurry() { if (g_drawn >= shot.at + 4) return; glFinish(); shot.at = g_drawn - 4; }")
+r.w()
+h=F('app.h'); h.r("bool snap_shot(uint8_t* rgb, int rows);","bool snap_shot(uint8_t* rgb, int rows); void snap_hurry(); /* waits for the chip, if it may still be drawing it */"); h.w()

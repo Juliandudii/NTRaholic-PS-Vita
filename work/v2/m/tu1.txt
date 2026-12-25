@@ -1,0 +1,2 @@
+30 hide UI
+60 shot tu1

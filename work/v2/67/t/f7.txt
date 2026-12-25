@@ -1,0 +1,10 @@
+20 load 2
+455 state days 13
+456 more bank 6200 13 1500 20 20 440 18 0 0 0 0 0
+470 app bank
+530 shot f7_b1
+540 pad down
+560 pad down
+600 shot f7_b2
+610 pad down
+650 shot f7_b3

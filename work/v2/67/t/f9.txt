@@ -1,0 +1,24 @@
+20 load 2
+455 state days 13
+457 more seed 12345
+470 app lucky
+530 shot f9_a
+540 pad ok
+600 finger 1 330 330
+604 finger 1 420 390
+608 finger 1 520 330
+612 finger 1 600 420
+616 finger 1 700 340
+620 finger 1 780 420
+624 finger 1 860 330
+628 finger 1 930 420
+630 shot f9_b
+632 finger 1 940 520
+636 finger 1 700 600
+640 finger 1 500 540
+644 finger 1 320 620
+648 finger 1 up
+656 shot f9_c
+660 pad square
+720 shot f9_d
+760 shot f9_e

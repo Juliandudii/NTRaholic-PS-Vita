@@ -1,0 +1,41 @@
+20 load 2
+460 state days 12
+500 app arcade
+560 finger 1 1500 480
+563 finger 1 up
+600 shot a3a
+620 finger 1 600 760
+623 finger 1 up
+660 shot a3b
+700 finger 1 600 600
+701 finger 1 600 555
+702 finger 1 600 510
+703 finger 1 600 465
+704 finger 1 600 420
+705 finger 1 up
+706 log up
+780 shot a3c0
+784 shot a3c1
+788 shot a3c2
+792 shot a3c3
+796 shot a3c4
+800 shot a3c5
+804 shot a3c6
+808 shot a3c7
+860 finger 1 600 600
+861 finger 1 650 600
+862 finger 1 700 600
+863 finger 1 750 600
+864 finger 1 800 600
+865 finger 1 up
+900 shot a3d
+901 finger 1 600 600
+902 finger 1 600 650
+903 finger 1 600 700
+904 finger 1 600 750
+905 finger 1 600 800
+906 finger 1 up
+930 shot a3e
+960 finger 1 1500 770
+964 finger 1 up
+990 shot a3f

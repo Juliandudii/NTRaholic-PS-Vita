@@ -1,0 +1,25 @@
+20 load 2
+460 state days 12
+462 state money 1000
+464 more gear 2 1 1 1 0 1 2 0
+466 more order 12 0 8 60 0
+470 scene 5
+800 pad ok
+1010 pad ok
+1020 ride 4 5
+1024 shot r4a
+1030 pad triangle
+1034 shot r4b
+1040 shot r4c
+1050 ride 9 60
+1060 pad ok
+1075 pad ok
+1090 pad ok
+1105 pad ok
+1115 shot r4d
+1300 shot r4e
+1420 shot r4f
+1430 life
+1440 pad ok
+1500 life
+1510 shot r4g

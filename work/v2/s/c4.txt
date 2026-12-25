@@ -1,0 +1,7 @@
+20 load 2
+470 show All UI/UI/idle_ui/choose_hw
+510 shot c4_cards
+520 pad right
+540 pad right
+560 shot c4_cards2
+580 bot items off

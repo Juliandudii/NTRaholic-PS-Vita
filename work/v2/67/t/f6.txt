@@ -1,0 +1,20 @@
+20 load 2
+455 state days 13
+460 more gear 1 0 2 0 0 1 1 0
+470 app gear
+530 shot f6_g1
+534 pad down
+542 pad down
+550 pad down
+558 pad down
+566 pad down
+600 shot f6_g2
+610 pad back
+640 app bank
+700 shot f6_b1
+706 pad +right
+760 pad -right
+780 pad ok
+800 shot f6_b2
+860 pad down
+890 shot f6_b3

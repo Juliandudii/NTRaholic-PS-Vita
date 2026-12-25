@@ -1,0 +1,24 @@
+P='/home/user/ntraholic-vita-port/port/engine/'
+s=open(P+'render.cpp').read()
+def sub(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:160]); s=s.replace(a,b)
+i=s.index("static void mask_cut(const MaskAt& t, const MaskPt* tri, int over, MaskEdge& e) {"); j=s.index("static void lay_masks() {")
+s=s[:i]+'''static void mask_cut(const MaskAt& t, const MaskPt* tri, unsigned over, Vtx*& v, uint16_t*& x, unsigned& v0) { // one triangle without what lies outside of the mask: at most seven points and fifteen corners, added at v and x. over: the sides it crosses, as in fast_side
+  MaskPt a[9], b[9], *out = a; const MaskPt* in = tri; int n = 3; for (int side = 0; side < 4; side++) { if (!(over >> side & 1)) continue; const float at = t.lim[side]; float d[9]; for (int i = 0; i < n; i++) { const float c = side & 1 ? in[i].y : in[i].x; d[i] = side < 2 ? c - at : at - c; } int m = 0; for (int i = 0; i < n; i++) { const int j = i + 1 < n ? i + 1 : 0; const MaskPt &p = in[i], &q = in[j]; const bool ip = d[i] >= 0, iq = d[j] >= 0; if (ip) out[m++] = p; if (ip != iq) { const float k = d[i] / (d[i] - d[j]); out[m++] = {p.x + (q.x - p.x) * k, p.y + (q.y - p.y) * k, p.u + (q.u - p.u) * k, p.v + (q.v - p.v) * k}; } } in = out; out = out == a ? b : a; n = m; if (n < 3) return; }
+  for (int i = 0; i < n; i++) *v++ = {in[i].x * t.ax + t.bx, in[i].y * t.ay + t.by, in[i].u, 1 - in[i].v, ~0u}; for (int i = 2; i < n; i++) { x[0] = (uint16_t)v0; x[1] = (uint16_t)(v0 + i - 1); x[2] = (uint16_t)(v0 + i); x += 3; } v0 += (unsigned)n; }
+'''+s[j:]
+sub("static std::vector<uint8_t, Raw<uint8_t>> side; static std::vector<uint16_t, Raw<uint16_t>> full;","static std::vector<uint8_t, Raw<uint8_t>> side; static std::vector<uint16_t, Raw<uint16_t>> full; static std::vector<uint32_t, Raw<uint32_t>> crossing;")
+i=s.index("      side.resize((size_t)vn[d]); fast_side((const FP2*)p, vn[d], lim, side.data());"); j=s.index("      if (ib.size() > at) maskParts.push_back({(int)k, d, at,",i)
+s=s[:i]+'''      side.resize((size_t)vn[d]); fast_side((const FP2*)p, vn[d], lim, side.data()); full.resize((size_t)count + 3); crossing.resize((size_t)count / 3 + 1); uint16_t* o = full.data(); uint32_t* c_ = crossing.data(); const uint8_t* s_ = side.data();
+      for (int i = 0; i + 2 < count; i += 3) { const unsigned A = ix[i], B = ix[i + 1], C = ix[i + 2], sa = s_[A], sb = s_[B], sc = s_[C], any = sa | sb | sc; o[0] = (uint16_t)(v0 + A); o[1] = (uint16_t)(v0 + B); o[2] = (uint16_t)(v0 + C); o += any ? 0 : 3; *c_ = (uint32_t)i | any << 24; c_ += (any != 0) & !(sa & sb & sc); } // inside, outside and in between follow each other without any order: every triangle is written down, and only the place for the next one depends on it
+      const size_t whole_ = (size_t)(o - full.data()); if (whole_) { auto& to = small ? e.i : ib; const size_t n0 = to.size(); to.resize(n0 + whole_); memcpy(&to[n0], full.data(), whole_ * 2); }
+      if (const size_t cuts = (size_t)(c_ - crossing.data())) { const size_t v1 = e.v.size(), i1 = e.i.size(); e.v.resize(v1 + cuts * 7); e.i.resize(i1 + cuts * 15); Vtx* v_ = &e.v[v1]; uint16_t* x_ = &e.i[i1]; unsigned no = (unsigned)v1; for (const uint32_t* q = crossing.data(); q < c_; q++) { const uint16_t *i = ix + (*q & 0xffffff), A = i[0], B = i[1], C = i[2]; const MaskPt t3[3] = {{p[A].x, p[A].y, u[A].x, u[A].y}, {p[B].x, p[B].y, u[B].x, u[B].y}, {p[C].x, p[C].y, u[C].x, u[C].y}}; mask_cut(a, t3, *q >> 24, v_, x_, no); } e.v.resize((size_t)(v_ - e.v.data())); e.i.resize((size_t)(x_ - e.i.data())); }
+'''+s[j:]
+i=s.index("static void cut_grid(const FigCut& c, const MV2* p, bool flip, MV2* o) {"); j=s.index("static const std::vector<uint16_t>& l2d_list(",i)
+s=s[:i]+'''static void cut_grid(const FigCut& c, const MV2* p, bool flip, MV2* o) { // the points of the squares, from the four of the part; flip: the other way up, for places in the picture
+  MV2 A = p[c.a], B = p[c.b], C = p[c.c], D = p[c.d]; if (flip) for (MV2* q : {&A, &B, &C, &D}) q->y = 1 - q->y; const float k = 1.f / (float)c.n; const MV2 r{(B.x - A.x) * k, (B.y - A.y) * k}, u{(C.x - B.x) * k, (C.y - B.y) * k}, f{(D.x - A.x) * k, (D.y - A.y) * k}, g{(C.x - D.x) * k, (C.y - D.y) * k};
+  static std::vector<MV2> col; const int w = c.n + 1; col.resize((size_t)w * 2); MV2 *low = col.data(), *high = low + w; for (int i = 0; i < w; i++) { low[i] = {A.x + (float)i * r.x, A.y + (float)i * r.y}; high[i] = {(float)i * g.x, (float)i * g.y}; } // by column: a row only moves them
+  int row = 0, end = w; MV2 dl{0, 0}, dh = A; for (size_t e = 0, n = c.at.size(); e < n; e++) { if (c.at[e] >= end) { do { end += w; row++; } while (c.at[e] >= end); const float j = (float)row; dl = {j * u.x, j * u.y}; dh = {A.x + j * f.x, A.y + j * f.y}; } const int i = c.at[e] - (end - w); const bool under = row <= i; const MV2 &a = under ? low[i] : high[i], &b = under ? dl : dh; o[e] = {a.x + b.x, a.y + b.y}; } }
+'''+s[j:]
+open(P+'render.cpp','w').write(s)

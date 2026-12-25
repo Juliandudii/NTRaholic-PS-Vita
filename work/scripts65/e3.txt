@@ -1,0 +1,15 @@
+<<<<
+ if ((s.buttons & both) == both) s.buttons &= ~(uint32_t)PB_SELECT; } ui_input(s, dt);
+====
+ if ((s.buttons & both) == both) s.buttons &= ~(uint32_t)PB_SELECT; } { const Page* p = covered() ? nullptr : front(); ui_page = p; ui_edge = p && p->f != page_title && p->f != page_choice && p->f != page_reading; } ui_input(s, dt);
+>>>>
+<<<<
+static bool mine; if (!s.touches && !ui_in.up) mine = false; if (page) mine = true; else if (ui_in.down) mine = ui_takes(ui_in.at); if (!page) {
+====
+static int mine; /* 1: a page has all fingers until they are lifted, 2: this one is on something of the port */ if ((!s.touches || (mine == 2 && !ui_in.touch)) && !ui_in.up) mine = 0; if (page) mine = 1; else if (ui_in.down) mine = ui_takes(ui_in.at) ? 2 : 0; if (!page) {
+>>>>
+<<<<
+ if (mine) s.touches = 0; if (lens)
+====
+ if (mine == 1) s.touches = 0; else if (mine) ui_own(s); if (lens)
+>>>>

@@ -1,0 +1,5 @@
+20 load 2
+460 scene 5
+720 shot e1_ride
+725 pad down
+745 shot e1_ride2

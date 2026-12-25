@@ -1,0 +1,5 @@
+#!/bin/bash
+# pcwin.sh <build> <out dir> <scene>...: opens every closed window of a place on the PC (without pictures); keeps the log and the letters needed
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; export S B=$1 o=$2; shift 2; mkdir -p $o
+one() { c=$1; w=$(mktemp -d $S/v2/64/pcw.XXXXXX); cp -r $S/sv_A $w/sv; { [ $c != 0 ] && echo "20 load 2"; [ $c != 0 ] && [ $c != 2 ] && echo "460 scene $c"; echo "$([ $c = 0 ] && echo 100 || echo 700) bot windows 5"; } > $w/s.txt; rm -f $o/l_$c.txt; (cd /home/user/ntraholic-vita-port/port; OBJECTS=1 LETTERS=$o/l_$c.txt GAME_FAST=1 DRAW_EVERY=1 LP_NUM_THREADS=1 SIZE=4 LOADER=100000,100000 SPARE=95 timeout 900 $S/$B/ntraholic $S/vnew --save $w/sv --scene 0 --frames ${T:-6000} --fps 60 --script $w/s.txt > $o/w_$c.log 2>&1); echo "$c: $? $(grep -a '^\[bot\] windows' $o/w_$c.log | tr '\n' ' ') letters $(sort -u $o/l_$c.txt 2>/dev/null | wc -l) last picture $(grep -a '^\[window\]' $o/w_$c.log | tail -1 | cut -d' ' -f2)"; }; export -f one
+printf "%s\n" "$@" | xargs -P 3 -I{} bash -c 'one {}'

@@ -1,0 +1,9 @@
+20 load 2
+460 scene 4
+700 shot o1a
+702 pad ok
+730 shot o1b
+760 pad right
+790 shot o1c
+800 pad ok
+830 shot o1d

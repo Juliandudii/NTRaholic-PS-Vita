@@ -1,0 +1,56 @@
+20 load 2
+470 finger 1 1812 948
+476 finger 1 up
+520 shot t0
+524 finger 1 1720 400
+526 finger 1 1653 401
+528 finger 1 1586 403
+530 finger 1 1520 405
+532 finger 1 1453 406
+534 finger 1 1386 408
+536 finger 1 1320 410
+538 finger 1 up
+570 shot t1
+572 finger 1 1360 196
+578 finger 1 up
+630 shot t2
+634 finger 1 1540 450
+640 finger 1 up
+720 shot t3
+722 finger 1 1540 450
+728 finger 1 up
+810 shot t4
+812 finger 1 800 600
+814 finger 1 800 643
+816 finger 1 801 686
+818 finger 1 802 730
+820 finger 1 802 773
+822 finger 1 803 816
+824 finger 1 804 860
+826 finger 1 up
+850 shot t5
+852 finger 1 1540 600
+858 finger 1 up
+880 shot t6
+882 finger 1 1360 312
+888 finger 1 up
+1000 shot t7
+1002 finger 1 1736 744
+1008 finger 1 up
+1030 shot t8
+1032 finger 1 536 114
+1038 finger 1 up
+1080 shot t9
+1082 finger 1 1320 400
+1084 finger 1 1386 401
+1086 finger 1 1453 403
+1088 finger 1 1520 405
+1090 finger 1 1586 406
+1092 finger 1 1653 408
+1094 finger 1 1720 410
+1096 finger 1 up
+1130 shot t10
+1130 apps
+1132 finger 1 600 600
+1138 finger 1 up
+1170 shot t11

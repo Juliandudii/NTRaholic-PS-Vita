@@ -1,0 +1,3 @@
+20 load 2
+760 walktest
+800 quit

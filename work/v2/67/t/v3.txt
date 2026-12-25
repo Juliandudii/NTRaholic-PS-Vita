@@ -1,0 +1,8 @@
+20 load 2
+462 feat parcel 6
+640 app trophies
+690 pad down
+696 pad down
+702 pad left
+760 shot v3_tr
+765 pad back

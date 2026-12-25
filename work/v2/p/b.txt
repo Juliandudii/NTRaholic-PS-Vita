@@ -1,0 +1,11 @@
+20 load 2
+460 pad triangle
+480 shot phone
+485 pad right
+500 pad ok
+570 pad ok
+680 shot msg2
+690 pad ok
+760 shot msg3
+1000 shot msg4
+1300 shot msg5

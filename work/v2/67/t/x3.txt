@@ -1,0 +1,11 @@
+20 load 2
+455 state items 4 0
+460 show All UI/UI/idle_ui/help_book
+500 pad down
+506 pad down
+512 pad down
+518 pad down
+524 pad down
+530 pad down
+536 pad down
+560 shot x3_a

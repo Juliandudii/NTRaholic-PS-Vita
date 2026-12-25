@@ -1,0 +1,5 @@
+20 load 2
+470 treeall expand_phone 5
+475 show All UI/UI/idle_ui/expand_phone
+520 shot ph0
+525 bot items off

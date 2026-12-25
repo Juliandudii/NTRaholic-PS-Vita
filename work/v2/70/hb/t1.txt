@@ -1,0 +1,19 @@
+20 load 2
+470 pad select
+600 pad down
+640 pad down
+680 pad down
+720 pad down
+760 pad down
+800 pad down
+840 pad down
+880 pad down
+920 pad back
+960 show All UI/UI/idle_ui/e_shopping
+1100 pad right
+1130 pad right
+1160 pad down
+1190 pad down
+1220 pad down
+1250 pad back
+1300 quit

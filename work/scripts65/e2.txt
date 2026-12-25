@@ -1,0 +1,5 @@
+<<<<
+bool ui_takes(V2 p); void ui_no_touch(); // dead: what is described now only shows; finger: it reacts to touch only, the buttons don't reach it; takes: a finger here meets something of the port
+====
+bool ui_takes(V2 p); void ui_no_touch(); void ui_own(PadState& s); // dead: what is described now only shows; finger: it reacts to touch only, the buttons don't reach it; takes: a finger here meets something of the port; no_touch: this finger belongs to the game; own: takes the finger that leads out of what the game gets
+>>>>

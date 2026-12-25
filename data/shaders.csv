@@ -1,0 +1,21 @@
+shader,materials,renderers,screen_grab,keywords,"in the port (engine/shaders.h, render.cpp)"
+Live2D Cubism/Unlit,18,8844,no,CUBISM_INVERT_ON / CUBISM_MASK_ON,"own shader: plain, masked, inverted mask"
+builtin:unity_builtin_extra:10753,1,1265,no,,Sprites/Default: own shader
+Spine/Skeleton,7,6,no,_STRAIGHT_ALPHA_INPUT _USE8NEIGHBOURHOOD_ON / _USE8NEIGHBOURHOOD_ON,"own shader, straight and premultiplied alpha"
+Legacy Shaders/Particles/Alpha Blended Premultiply,1,1,no,,own shader
+builtin:unity_builtin_extra:10757,1,1,no,,Sprites/Mask: stencil
+Mobile/Unlit (Supports Lightmap),1,1,no,,own shader
+Legacy Shaders/Particles/Additive,1,1,no,,own shader
+builtin:unity default resources:10101,26,0,no,,GUI/Text Shader: own shader with FreeType glyphs
+TextMeshPro/Mobile/Distance Field,12,0,no,OUTLINE_ON / OUTLINE_ON UNDERLAY_ON / _EMISSION,distance-field text: own shader
+TextMeshPro/Distance Field,5,0,no,BEVEL_ON GLOW_ON OUTLINE_ON UNDERLAY_ON / BEVEL_ON UNDERLAY_ON / GLOW_ON UNDERLAY_ON,distance-field text: own shader
+TextMeshPro/Sprite,3,0,no,UNITY_UI_CLIP_RECT,own shader
+Live2D Cubism/Mask,2,0,no,,"own shader, all masks of a frame in one picture"
+TextMeshPro/Distance Field (Surface),1,0,no,GLOW_ON,distance-field text: own shader
+TextMeshPro/Mobile/Distance Field Overlay,1,0,no,,distance-field text: own shader
+TextMeshPro/Mobile/Distance Field - Masking,1,0,no,,distance-field text: own shader
+TextMeshPro/Mobile/Distance Field (Surface),1,0,no,UNDERLAY_ON,distance-field text: own shader
+PluginMaster/PsBlendModeSimple,created at run time,326,no,,blend modes of the graphics chip
+PluginMaster/PsBlendModeAccurate,created at run time,18,yes,,"overlay, soft light and colour: own shaders that read a copy of the picture drawn so far"
+UI/Default,built-in,all UI images,no,,own shader
+Hidden/PostProcessing/* (22 shaders),created at run time,,no,,vignette and the colours of the home scene: own shaders; bloom and grain are not drawn

@@ -1,0 +1,4 @@
+20 load 2
+470 pad triangle
+530 shot n_phone
+535 bot items off

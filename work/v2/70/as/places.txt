@@ -1,0 +1,31 @@
+20 load 2
+453 state nm_first 1
+470 scene 3
+640 scene 1
+810 scene 7
+980 scene 2
+1150 scene 5
+1320 scene 1
+1490 scene 3
+1660 scene 4
+1830 scene 2
+2000 scene 7
+2170 scene 3
+2340 scene 2
+2510 scene 0
+2680 load 2
+2850 scene 3
+3020 scene 1
+3190 scene 7
+3360 scene 2
+3530 scene 5
+3700 scene 1
+3870 scene 3
+4040 scene 4
+4210 scene 2
+4380 scene 7
+4550 scene 3
+4720 scene 2
+4890 scene 0
+5060 load 2
+5330 quit

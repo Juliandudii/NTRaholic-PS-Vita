@@ -1,0 +1,6 @@
+20 load 2
+460 treeall sprite 14
+461 treeall helpers 14
+462 treeall timeline 14
+463 treeall FX 14
+464 treeall live2d 14

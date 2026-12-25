@@ -1,0 +1,17 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+463 state money 10
+464 more capsule 1 1 1 5 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10 0 0 0 0 0
+470 app capsule
+560 shot x2a
+570 pad ok
+600 shot x2b
+620 pad square
+660 shot x2c
+700 shot x2d
+760 shot x2e
+900 shot x2f
+901 life

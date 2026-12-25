@@ -1,0 +1,5 @@
+<<<<
+void home_layer(int id, float a) { if (a < .02f) return; if (id != L_STORY) { ui_dead = ui_dead || busy();
+====
+void home_layer(int id, float a) { if (a < .02f) return; static int sky; if ((id == L_HUD || id == L_RIDE || id == L_LEAVE) && sky != g_drawn && !story_on()) { sky = g_drawn; sky_draw(a); } /* the weather lies right on the picture, below everything the port shows */ if (id != L_STORY) { ui_dead = ui_dead || busy();
+>>>>

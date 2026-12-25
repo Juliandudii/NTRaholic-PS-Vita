@@ -1,0 +1,20 @@
+Canvas/replay_total/Skip	btnselect	sprite resources.assets:6270	texture resources.assets:1092	288x128
+Canvas/replay_total/Skip	btn	sprite resources.assets:7669	texture resources.assets:2550	280x120
+Canvas/score/Button	UISprite	sprite sharedassets0.assets:271	texture sharedassets0.assets:23	32x32
+Canvas/replay_total/tutorial/page1/Image (3)	game over	sprite resources.assets:7936	texture resources.assets:2825	357x196
+Canvas/score/Image (1)	1	sprite resources.assets:6041	texture resources.assets:855	100x122
+Canvas/basic_status_and_ui/count_coin/Image	5	sprite resources.assets:7963	texture resources.assets:2853	44x44
+Canvas/replay_total/tutorial/page1/2	22	sprite resources.assets:5862	texture resources.assets:667	53x53
+Canvas/replay_total/tutorial/page2/Image	tl	sprite resources.assets:6971	texture resources.assets:1825	110x473
+Canvas/replay_total/tutorial/page2/Image (1)	s	sprite resources.assets:5518	texture resources.assets:300	100x479
+Canvas/replay_total/tutorial/page1/Image (2)	space	sprite resources.assets:6011	texture resources.assets:825	226x72
+Canvas/replay_total/tutorial/page1/1	11	sprite resources.assets:6381	texture resources.assets:1210	53x53
+Canvas/replay_total/tutorial/page2/frame	1	sprite resources.assets:8003	texture resources.assets:2894	1137x834
+Canvas/replay_total/tutorial/page1/Image (1)	l	sprite resources.assets:8026	texture resources.assets:2918	102x112
+Canvas/replay_total/tutorial/page2/1	22	sprite resources.assets:5862	texture resources.assets:667	53x53
+Canvas/replay_total/tutorial/page1/Image	r	sprite resources.assets:6212	texture resources.assets:1029	102x112
+Canvas/replay_total/replay	btnselect	sprite resources.assets:6270	texture resources.assets:1092	288x128
+Canvas/replay_total/replay	btn	sprite resources.assets:7669	texture resources.assets:2550	280x120
+Canvas/replay_total/tutorial/page2/2	11	sprite resources.assets:6381	texture resources.assets:1210	53x53
+Canvas/replay_total/tutorial/page1/frame	1	sprite resources.assets:8003	texture resources.assets:2894	1137x834
+Canvas/score/salary/layout/Image	5	sprite resources.assets:7963	texture resources.assets:2853	44x44

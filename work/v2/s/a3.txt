@@ -1,0 +1,11 @@
+20 load 2
+470 pad triangle
+500 pad right
+520 pad ok
+580 shot a3_contacts
+590 pad ok
+680 shot a3_chat
+700 pad ok
+800 shot a3_chat2
+900 shot a3_chat3
+910 bot items off

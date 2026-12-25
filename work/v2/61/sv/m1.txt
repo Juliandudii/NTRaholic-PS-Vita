@@ -1,0 +1,7 @@
+100 shot m10
+112 finger 1 112 530
+118 finger 1 up
+170 shot m11
+200 load 0
+680 apps
+681 game

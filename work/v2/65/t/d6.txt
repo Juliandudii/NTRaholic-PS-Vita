@@ -1,0 +1,9 @@
+20 load 2
+440 state days 9
+470 shot d6a
+478 shot d6b
+500 shot d6c
+518 shot d6d
+540 finger 1 1444 136
+542 finger 1 up
+560 shot d6e

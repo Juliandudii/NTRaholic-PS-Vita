@@ -1,0 +1,99 @@
+20 load 2
+457 mem
+460 scene 1
+790 scene 7
+1120 scene 2
+1447 mem
+1450 scene 1
+1780 scene 7
+2110 scene 2
+2437 mem
+2440 scene 1
+2770 scene 7
+3100 scene 2
+3427 mem
+3430 scene 1
+3760 scene 7
+4090 scene 2
+4417 mem
+4420 scene 1
+4750 scene 7
+5080 scene 2
+5407 mem
+5410 scene 1
+5740 scene 7
+6070 scene 2
+6397 mem
+6400 scene 1
+6730 scene 7
+7060 scene 2
+7387 mem
+7390 scene 1
+7720 scene 7
+8050 scene 2
+8377 mem
+8380 scene 1
+8710 scene 7
+9040 scene 2
+9367 mem
+9370 scene 1
+9700 scene 7
+10030 scene 2
+10357 mem
+10360 scene 1
+10690 scene 7
+11020 scene 2
+11347 mem
+11350 scene 1
+11680 scene 7
+12010 scene 2
+12337 mem
+12340 scene 1
+12670 scene 7
+13000 scene 2
+13327 mem
+13330 scene 1
+13660 scene 7
+13990 scene 2
+14317 mem
+14320 scene 1
+14650 scene 7
+14980 scene 2
+15307 mem
+15310 scene 1
+15640 scene 7
+15970 scene 2
+16297 mem
+16300 scene 1
+16630 scene 7
+16960 scene 2
+17287 mem
+17290 scene 1
+17620 scene 7
+17950 scene 2
+18277 mem
+18280 scene 1
+18610 scene 7
+18940 scene 2
+19267 mem
+19270 scene 1
+19600 scene 7
+19930 scene 2
+20257 mem
+20260 scene 1
+20590 scene 7
+20920 scene 2
+21247 mem
+21250 scene 1
+21580 scene 7
+21910 scene 2
+22237 mem
+22240 scene 1
+22570 scene 7
+22900 scene 2
+23227 mem
+23230 scene 1
+23560 scene 7
+23890 scene 2
+24217 mem
+24225 quit

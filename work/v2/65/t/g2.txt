@@ -1,0 +1,38 @@
+20 load 2
+460 state days 12
+470 state money 2345
+480 more bank 400 12 0 0 0 0 0 0 0 0 0 0
+500 app bank
+520 shot k1a
+560 shot k1b
+570 pad right
+580 pad right
+590 pad r
+600 shot k1c
+610 pad left
+612 pad left
+620 pad ok
+626 shot k1d
+640 shot k1e
+700 pad square
+712 shot k1f
+760 pad down
+780 shot k1g
+790 finger 1 330 760
+792 finger 1 500 760
+796 finger 1 620 760
+800 shot k1h
+802 finger 1 up
+830 pad ok
+850 shot k1i
+900 shot k1j
+920 pad down
+940 pad down
+960 shot k1k
+970 pad r
+980 pad ok
+1000 shot k1l
+1040 shot k1m
+1050 life
+1060 pad back
+1100 shot k1n

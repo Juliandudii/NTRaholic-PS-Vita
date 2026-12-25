@@ -1,0 +1,4 @@
+20 load 2
+470 show All UI/UI/idle_ui/help_book
+600 treeall help_book 6
+610 quit

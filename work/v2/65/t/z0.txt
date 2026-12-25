@@ -1,0 +1,20 @@
+20 load 2
+460 state days 12
+470 app trophies
+520 finger 1 1440 500
+523 finger 1 up
+530 shot z0a
+534 shot z0b
+560 shot z0c
+580 pad back
+640 finger 1 600 8
+641 finger 1 600 60
+642 finger 1 600 120
+643 finger 1 600 200
+644 finger 1 600 240
+646 finger 1 up
+670 finger 1 520 168
+676 shot z0d
+680 finger 1 420 168
+684 shot z0e
+686 finger 1 up

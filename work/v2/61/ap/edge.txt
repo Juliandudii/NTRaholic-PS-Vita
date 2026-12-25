@@ -1,0 +1,45 @@
+20 load 2
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1400 400
+522 finger 1 1386 400
+524 finger 1 1373 400
+526 finger 1 1360 400
+528 finger 1 up
+550 shot e0
+552 finger 1 1300 400
+554 finger 1 1370 400
+556 finger 1 1440 400
+558 finger 1 1510 400
+560 finger 1 1580 400
+562 finger 1 1650 400
+564 finger 1 1720 400
+566 finger 1 up
+590 shot e1
+592 finger 1 1360 240
+594 finger 1 1361 310
+596 finger 1 1362 380
+598 finger 1 1364 450
+600 finger 1 1365 520
+602 finger 1 1366 590
+604 finger 1 1368 660
+606 finger 1 up
+630 shot e2
+632 finger 1 1720 400
+634 finger 1 1653 400
+636 finger 1 1586 400
+638 finger 1 1520 400
+640 finger 1 1453 400
+642 finger 1 1386 400
+644 finger 1 1320 400
+646 finger 1 up
+670 shot e3
+672 finger 1 1720 400
+674 finger 1 1653 400
+676 finger 1 1586 400
+678 finger 1 1520 400
+680 finger 1 1453 400
+682 finger 1 1386 400
+684 finger 1 1320 400
+686 finger 1 up
+710 shot e4

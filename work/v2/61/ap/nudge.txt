@@ -1,0 +1,11 @@
+20 load 2
+470 apps
+471 state days 15
+540 apps
+540 shot n0
+541 state days 17
+640 apps
+640 shot n1
+1000 state days 18
+1100 apps
+1100 shot n2

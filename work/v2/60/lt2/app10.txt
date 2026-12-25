@@ -1,0 +1,14 @@
+20 load 2
+480 pad triangle
+520 pad down
+538 pad ok
+588 pad down
+608 pad down
+628 pad right
+658 pad r
+688 pad r
+718 pad l
+748 pad back
+778 pad back
+808 pad start
+858 pad back

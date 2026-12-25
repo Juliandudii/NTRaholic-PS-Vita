@@ -1,0 +1,11 @@
+20 load 2
+30 more seed 1007
+300 scene 7
+440 hide Sprite/background/pixel_background_MC
+441 show Sprite/background/onsen1+2/onsen_male
+442 show Sprite/background/onsen1+2/onsen_female
+450 cam 1.578 -13.97 5.588
+600 cam -1.2 -12.31 14
+800 cam 0.5 -11 18
+1000 cam -3 -14 9
+1200 quit

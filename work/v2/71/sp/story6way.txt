@@ -1,0 +1,10 @@
+20 load 2
+430 state progress 5
+431 state stories 2 1
+440 show All UI/UI/idle_ui/choose_hw
+480 pad right
+510 pad right
+540 pad ok
+800 bot speed 20
+801 bot story story6
+5400 quit

@@ -1,0 +1,17 @@
+20 load 2
+470 pad start
+500 pad up
+505 pad up
+515 pad ok
+560 shot c1a
+565 pad r
+600 shot c1b
+605 pad r
+640 shot c1c
+645 pad r
+680 shot c1d
+685 pad r
+720 shot c1e
+725 pad r
+760 shot c1f
+765 bot items off

@@ -1,0 +1,5 @@
+20 load 2
+460 state days 12
+462 state time 2
+470 scene 3
+700 shot bt2

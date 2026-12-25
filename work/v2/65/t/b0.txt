@@ -1,0 +1,6 @@
+20 load 2
+460 state days 12
+470 scene 3
+700 shot b_full
+702 cam
+710 where

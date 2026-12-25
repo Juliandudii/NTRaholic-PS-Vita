@@ -1,0 +1,21 @@
+P='/home/user/ntraholic-vita-port/port/'
+def sub(f,a,b,n=1):
+    s=open(P+f).read(); assert s.count(a)==n,(f,s.count(a),a[:80]); open(P+f,'w').write(s.replace(a,b))
+sub('engine/life.h','int ride_extra(int base); /* more for a ride through the cargo box and the weather */ void money_log();','void money_log();\n// ---- ride.cpp\nint ride_extra(int base, std::string* why = nullptr); /* more for a ride through the bag and the weather */ int dash_price(); void ride_dash(), ride_life(float dt), ride_ribbon(float a), ride_done(int parcels, int metres, bool whole);')
+sub('engine/life.h','enum { G_CARGO, G_DASH, G_TIME, G_MAGNET, G_BUMPER, G_LIGHTS, GARAGE }; int garage(int part);','enum { G_CARGO, G_DASH, G_TIME, G_MAGNET, G_BUMPER, G_LIGHTS, GARAGE }; int garage(int part); /* how far a part of the courier\'s gear has been improved; GARAGE: the ribbon\'s colours */')
+sub('engine/games.cpp','static O_flappybird_manager* ride() {','O_flappybird_manager* ride() {')
+sub('engine/games.cpp','#include "skin.h"\n','#include "life.h"\n')
+sub('engine/games.cpp','a, !r || r->f_coin < 5);','a, !r || r->f_coin < dash_price());')
+sub('engine/pad.cpp','if ((hit | up) & PB_TRI) pad_key("space", b & PB_TRI);','if (hit & PB_TRI) ride_dash(); if ((hit | up) & PB_TRI) pad_key("space", b & PB_TRI);')
+s=open(P+'engine/pad.cpp').read(); i=s.index('#include'); s=s[:i]+'void ride_dash(); // ride.cpp\n'+s[i:]; open(P+'engine/pad.cpp','w').write(s)
+sub('engine/phys2d.cpp','static std::vector<Col*> cols;','GameObject* g_ghost; /* it flies through everything that is solid, except for the ground and the sky */ static bool ghostly(Col* a, Col* b) { return a->body && a->body->go == g_ghost && b->go->tag; }\nstatic std::vector<Col*> cols;')
+sub('engine/phys2d.cpp','if (!trig) hits.push_back({a, b, n, d});','if (!trig && g_ghost && (ghostly(a, b) || ghostly(b, a))) continue; if (!trig) hits.push_back({a, b, n, d});')
+sub('engine/phys2d.cpp','static bool wants(GameObject* g) {','V2* body_speed(GameObject* g) { for (Comp* c : g->comps) if (c->cls == C_Rigidbody2D) return &((Body*)c)->v; return nullptr; }\nstatic bool wants(GameObject* g) {')
+sub('engine/home.cpp','apps_tick(); } life_tick(); }','apps_tick(); ride_life(dt); } life_tick(); }')
+sub('engine/games.cpp','int coin = r->f_coin, pay = (int)std::lround(coin * 20 + r->f_mile / 10); static int had;','ride_ribbon(a); int coin = r->f_coin, pay = (int)std::lround(coin * 20 + r->f_mile / 10); pay += ride_extra(pay); static int had;')
+# the page after the ride: one more line for the gear and the weather
+sub('engine/games.cpp','int sum = base + extra + (met ? order : 0); bool best','std::string why; const int bonus = ride_extra(base, &why); int sum = base + extra + (met ? order : 0) + bonus; bool best')
+sub('engine/games.cpp','bool four = extra && met; float y = (four ? 206 : 218) + o, dy = four ? 42 : 50;','const int more = (extra != 0) + met + (bonus != 0); const bool four = more > 1; float y = (more > 2 ? 200 : four ? 206 : 218) + o, dy = more > 2 ? 35 : four ? 42 : 50;')
+sub('engine/games.cpp','sumOf(money_text(order), K_SUN); } y += extra || met ? 22 : 28;','sumOf(money_text(order), K_SUN); } if (bonus) { y += dy; ui_text(UF_BOLD, 28, l, y, "Bonus:", fade(K_CYAN, in)); ui_text(UF_TEXT, 17, l + ui_width(UF_BOLD, 28, "Bonus:") + 14, y - 2, why, fade(K_WHITE, in), LEFT, 270); sumOf(money_text(bonus), K_CYAN); } y += more > 2 ? 16 : more ? 22 : 28;')
+sub('engine/games.cpp','&& press1(kid_of(t, "Button")) && met && !given) { given = true; later([coin, far] { extra_take(coin, (float)far, rideWhole); }); }','&& press1(kid_of(t, "Button")) && !given) { given = true; const bool order = met; later([coin, far, order, bonus] { ride_done(coin, far, rideWhole); if (order) extra_take(coin, (float)far, rideWhole); if (State* s = game_now()) s->f_money += bonus; }); }')
+sub('il2c/rules.txt','ask play_back_selector::select_story = replay_named','ask play_back_selector::select_story = replay_named\nask flappy_bird_control::OnTriggerEnter2D = ride_hit')

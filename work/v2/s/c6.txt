@@ -1,0 +1,5 @@
+20 load 2
+470 show All UI/UI/idle_ui/read_book
+472 show All UI/UI/idle_ui/read_book/gym
+510 shot c6_result
+530 bot items off

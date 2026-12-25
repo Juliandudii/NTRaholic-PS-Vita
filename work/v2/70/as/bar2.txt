@@ -1,0 +1,18 @@
+20 load 2
+453 state nm_first 1
+454 state time 2
+470 scene 1
+761 hide sprite/out_buildings/ppl
+762 hide sprite/events
+800 cam -8.79 13.77 4
+820 finger 1 960 540
+824 finger 1 up
+826 cam off
+990 hide sprite/izakaya/ppl
+1000 shot b0
+1010 bot speed 20
+1020 bot story night_market_story1
+4400 hide sprite/izakaya/ppl
+4450 shot b1
+4460 where
+4470 quit

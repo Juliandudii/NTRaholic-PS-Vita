@@ -1,0 +1,7 @@
+100 shot n20
+110 finger 1 112 530
+116 finger 1 up
+120 shot n21
+124 shot n22
+130 shot n23
+170 shot n24

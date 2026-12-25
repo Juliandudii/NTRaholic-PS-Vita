@@ -1,0 +1,33 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts67')
+from sub import sub, P
+I='art/inn.py'; M='art/make_land.py'; T='engine/tex.cpp'; G='engine/gfx.h'; L='engine/land.cpp'
+# ---- the drawing: cords for the lanterns at the door, the outline for the fog
+sub(I,'''    for i in range(3): p.lantern(x1 + 92, c - 90 + i * 90, 196, .95, "o" if i != 1 else "r")
+''','''    for i in range(3): p.lines([(x1 + 74, c - 90 + i * 90, 226), (x1 + 74, c - 90 + i * 90, 190)], "iron_d"); p.lantern(x1 + 74, c - 90 + i * 90, 178, .95, "o" if i != 1 else "r")
+''')
+s=open(P+I).read(); a=s.index('if __name__ == "__main__":')
+s=s[:a]+'''def outline(closed):
+    """What the wing hides of the things behind it, in upright strips from left to right (see block.outline), and a point on the foot of its end wall. With the roof on the ground of the baths belongs to it: the
+    game shows its own there."""
+    a = lambda x, y: (x - y) * 1.93; foot = ((0, END, 0), (FRONT, END, 0)); front = ((FRONT, END, 0), (FRONT, 0, 0))
+    if not closed: h = FLOOR - 8; left, back = ((0, END, h), (0, 0, h)), ((0, 0, h), (FRONT, 0, h)); return [(a(0, END), a(FRONT, END), left, foot), (a(FRONT, END), a(0, 0), left, front), (a(0, 0), a(FRONT, 0), back, front)], foot[0]
+    m = FRONT / 2; e, r = FLOOR + 170, FLOOR + 399; y0, y1 = -46, END + 46; x0, x1, b0, b1 = BATH; ridge = ((m, y1, r), (m, y0, r)); low, side = ((x0, b1, 0), (x1, b1, 0)), ((x1, b1, 0), (x1, b0, 0))
+    return [(a(-66, y1), a(m, y1), ((-66, y1, e), (m, y1, r)), foot), (a(m, y1), a(x0, b1), ridge, foot), (a(x0, b1), a(x1, b1), ridge, low), (a(x1, b1), a(m, y0), ridge, side), (a(m, y0), a(x1, b0), ((m, y0, r), (FRONT + 66, y0, e)), side), (a(x1, b0), a(FRONT + 66, y0), ((m, y0, r), (FRONT + 66, y0, e)), front)], foot[0]
+
+
+'''+s[a:]; open(P+I,'w').write(s)
+# ---- the packer
+sub(M,'"""Builds tailor/land.pack: what lies around the rooms, painted in their own perspective (land.py, yard.py, block.py, market.py ...).','"""Builds tailor/land.pack: what lies around the rooms, painted in their own perspective (land.py, yard.py, block.py, market.py, inn.py).')
+sub(M,'morning, afternoon, evening and night around the flat, evening and midnight around the night market. Where','morning, afternoon, evening and night around the flat, evening and midnight around the night market, one for the inn, where it is always night.\nPlaces that share squares (the flat and its balcony, the inn with and without its roof) lie one behind the other: the program keeps only those of the present place in memory. Where')
+sub(M,'mir_a mir_b mir_c mir_w mir_v mir_k mir_n".split())','mir_a mir_b mir_c mir_w mir_v mir_k mir_n terrace terrace_l terrace_j moss_l moss_m moss_d river river_l river_m river_d river_e hot hot_l hot_d hot_e pad".split())')
+sub(M,'    import block, market\n','    import block, inn, market\n    def ryokan(name, closed): return World(name, lambda b, k, t: inn.draw(b, k, t, closed), inn.tones, (-4374, -2430, 2916, 3888), (-2300, -900, 1000, 2750), inn.AT[:2], inn.AT[2], 1.5, 18, (0, 1, 2, 3, 4, 5), looks=1, times=(0, 0, 0, 0), outline=lambda: inn.outline(closed), floor=inn.FLOOR)\n')
+sub(M,'(0, 1, 2, 3, 4), looks=2, times=(1, 1, 0, 1))]','(0, 1, 2, 3, 4), looks=2, times=(1, 1, 0, 1)), ryokan("inn", False), ryokan("bath", True)]')
+# ---- only the squares of the present place in memory
+sub(T,'static std::vector<uint8_t> portMem, landMem; static size_t nPort; /* the port\'s pictures without the squares of land.pack, which come after them */ static DataFile lf, lfBg; static std::atomic<size_t> landHave{0};','static std::vector<uint8_t> portMem, landMem; static size_t nPort; /* the port\'s pictures without the squares of land.pack, which come after them */ static DataFile lf, lfBg; struct LandPart { int64_t from, to; }; static std::vector<LandPart> landParts; /* places that share squares */ static std::atomic<int> landWant{-1}, landNow{-1}; /* whose squares belong in memory: only the main thread changes the first, only the loader the second and the memory itself */ static std::atomic<size_t> landHave{0};')
+s=open(P+T).read(); a=s.index('static bool land_ahead() {'); b=s.index('struct Desk {'); s=s[:a]+'''static bool land_ahead() { const int w = landWant.load(std::memory_order_acquire); if (w < 0) return false; if (w != landNow.load(std::memory_order_relaxed)) { landHave.store(0, std::memory_order_release); landNow.store(w, std::memory_order_release); } const LandPart& p = landParts[(size_t)w]; const size_t at = landHave.load(std::memory_order_relaxed), all = (size_t)(p.to - p.from); if (at >= all) return false; const size_t n = std::min<size_t>(64 << 10, all - at); if (!lfBg.read(p.from + (int64_t)at, landMem.data() + at, n)) return false; landHave.store(at + n, std::memory_order_release); return true; }
+static const uint8_t* land_here(const Entry& e) { const int w = landWant.load(std::memory_order_acquire); if (w < 0 || w != landNow.load(std::memory_order_acquire)) return nullptr; const LandPart& p = landParts[(size_t)w]; const int64_t at = (int64_t)e.off - p.from; return at >= 0 && at + (int64_t)e.csize <= (int64_t)landHave.load(std::memory_order_acquire) ? landMem.data() + at : nullptr; } // nothing that is there already changes before the main thread wants another place
+'''+s[b:]; open(P+T,'w').write(s)
+sub(T,'if (e.off + e.csize <= landHave.load(std::memory_order_acquire)) return landMem.data() + e.off; t.packed.resize(e.csize);','if (const uint8_t* p = land_here(e)) return p; t.packed.resize(e.csize);')
+sub(T,'} else sem.wait(); int s = take(true); if (s >= 0) { work(s, pfBg, t);','} else { sem.wait(); more = landWant.load(std::memory_order_acquire) != landNow.load(std::memory_order_relaxed); } int s = take(true); if (s >= 0) { work(s, pfBg, t);')
+sub(T,'own.insert(own.end(), v.begin() + 1, v.end()); landMem.resize((size_t)lf.size); return true; }','own.insert(own.end(), v.begin() + 1, v.end()); return true; }\nint land_part(int first, int last) { LandPart p{INT64_MAX, 0}; for (size_t i = nPort; i < own.size(); i++) if (own[i].pid >= first * 4 && own[i].pid < last * 4 + 4) { p.from = std::min(p.from, (int64_t)own[i].off); p.to = std::max(p.to, (int64_t)(own[i].off + own[i].csize)); } if (p.to <= p.from) return -1; landParts.push_back(p); if (landMem.size() < (size_t)(p.to - p.from)) landMem.resize((size_t)(p.to - p.from)); return (int)landParts.size() - 1; } // before the loader begins\nvoid land_want(int part) { if (part < 0 || part == landWant.load(std::memory_order_relaxed)) return; landWant.store(part, std::memory_order_release); sem.post(); }')
+s=open(P+G).read(); i=s.index('land_slot('); j=s.index('\n',i); line=s[s.rfind('\n',0,i)+1:j]; print(line[:900])

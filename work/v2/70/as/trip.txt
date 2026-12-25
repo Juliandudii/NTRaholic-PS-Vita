@@ -1,0 +1,8 @@
+20 load 2
+440 state prologue_hot_spring_day 11
+441 state days 12
+442 state time 0
+470 scene 7
+471 bot speed 12
+472 bot trip
+24000 quit

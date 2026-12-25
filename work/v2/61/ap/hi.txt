@@ -1,0 +1,15 @@
+20 load 2
+480 pad triangle
+520 pad r
+550 pad ok
+640 shot hi1
+642 pad ok
+730 shot hi2
+732 pad ok
+820 pad ok
+910 shot hi3
+912 pad down
+920 pad ok
+960 shot hi4
+962 pad ok
+1060 shot hi5

@@ -1,0 +1,6 @@
+<<<<
+void ui_side(Area b, Ink left, Ink right) { if (away(b.x, b.y, b.r(), b.b())) return;
+====
+void ui_mesh(const V2* p, const Ink* c, int n, const uint16_t* t, int nt) { with(sheet); if (V.size() + (size_t)n > 65000) { flush(); now_ = sheet; } const uint16_t at = (uint16_t)V.size(); for (int i = 0; i < n; i++) V.push_back({p[i].x, p[i].y, WU, WV, c[i]}); for (int i = 0; i < nt; i++) X.push_back((uint16_t)(at + t[i])); }
+void ui_side(Area b, Ink left, Ink right) { if (away(b.x, b.y, b.r(), b.b())) return;
+>>>>

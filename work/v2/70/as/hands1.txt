@@ -1,0 +1,4 @@
+20 load 2
+460 scene 1
+700 bot hands 4
+9000 quit

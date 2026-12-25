@@ -1,0 +1,5 @@
+20 load 2
+470 show All UI/UI/idle_ui/e_shopping
+472 treeall idle_ui/e_shopping 6
+520 shot q3
+525 bot items off

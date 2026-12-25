@@ -1,0 +1,24 @@
+20 load 2
+460 state days 12
+470 state money 1345
+480 more gear 1 0 0 1 0 1 0 0
+500 app gear
+520 shot g1a
+560 shot g1b
+570 pad down
+600 shot g1c
+610 pad ok
+614 shot g1d
+622 shot g1e
+640 shot g1f
+700 pad down
+720 pad down
+740 pad down
+760 shot g1g
+770 pad down
+800 shot g1h
+810 pad ok
+830 shot g1i
+860 pad back
+900 life
+910 shot g1j

@@ -1,0 +1,6 @@
+20 load 2
+460 scene 7
+690 hide Sprite/people
+760 shot e3_spa
+765 show All UI/UI/HUD/pregnant_large
+800 shot e3_state

@@ -1,0 +1,11 @@
+<<<<
+  SceCtrlData c{}; sceCtrlPeekBufferPositive(0, &c, 1); SceTouchData t{}; sceTouchPeek(SCE_TOUCH_PORT_FRONT, &t, 1); PadState s;
+====
+  SceCtrlData c{}; sceCtrlPeekBufferPositive(0, &c, 1); PadState s; SceTouchData peek[8] = {}, t{}; { // the panel is asked for its last eight answers: a tap that came and went between two pictures counts too
+    static SceUInt64 seen; static bool was; int n = std::min(8, sceTouchPeek(SCE_TOUCH_PORT_FRONT, peek, 8)), last = 0; for (int i = 1; i < n; i++) if (peek[i].timeStamp > peek[last].timeStamp) last = i; if (n > 0) { t = peek[last]; if (!t.reportNum && !was && seen) { SceUInt64 at = seen; for (int i = 0; i < n; i++) if (peek[i].reportNum && peek[i].timeStamp > at) { at = peek[i].timeStamp; t = peek[i]; } } seen = peek[last].timeStamp; } was = t.reportNum; }
+>>>>
+<<<<
+for (int i = 0; i < s.touches; i++) { s.tx[i] = lim(t.report[i].x
+====
+for (int i = 0; i < s.touches; i++) { s.tid[i] = t.report[i].id + 1; s.tx[i] = lim(t.report[i].x
+>>>>

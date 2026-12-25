@@ -1,0 +1,22 @@
+20 load 2
+460 state days 12
+462 state money 900
+464 more seed 12345
+480 app lucky
+540 pad ok
+600 shot l1a
+620 pad +ok
+640 shot l1b
+664 shot l1c
+680 pad -ok
+690 pad left
+700 pad +ok
+745 pad -ok
+750 shot l1d
+760 pad square
+770 shot l1e
+800 shot l1f
+860 shot l1g
+900 pad back
+940 app lucky
+1000 shot l1h

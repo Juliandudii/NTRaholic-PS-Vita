@@ -1,0 +1,15 @@
+20 load 2
+30 more seed 1004
+290 state nm_first 1
+291 state time 2
+300 scene 1
+480 stick l 1 0
+600 stick l 0 0
+610 pad +l
+850 pad -l
+855 stick r 1 0.3
+1000 stick r -1 -0.4
+1150 stick r 0 0
+1160 pad +r
+1400 pad -r
+1420 quit

@@ -1,0 +1,7 @@
+20 load 2
+470 scene 5
+800 pad ok
+1010 pad ok
+1020 ride 3 10
+1100 shot r4_a
+1160 shot r4_b

@@ -1,0 +1,73 @@
+library,function,in the port
+Live2DCubismCore,csmGetDrawableConstantFlags,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableCount,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableDrawOrders,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableDynamicFlags,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableIds,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableIndexCounts,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableIndices,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableMaskCounts,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableMasks,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableOpacities,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableRenderOrders,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableTextureIndices,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableVertexCounts,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableVertexPositions,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetDrawableVertexUvs,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterCount,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterDefaultValues,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterIds,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterMaximumValues,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterMinimumValues,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetParameterValues,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetPartCount,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetPartIds,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetPartOpacities,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetPartParentPartIndices,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmGetSizeofModel,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmInitializeModelInPlace,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmReadCanvasInfo,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmResetDrawableDynamicFlags,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmReviveMocInPlace,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmSetLogFunction,own code: port/engine/moc3.cpp and live2d.cpp
+Live2DCubismCore,csmUpdateModel,own code: port/engine/moc3.cpp and live2d.cpp
+steam_api64,SteamAPI_GetHSteamPipe,removed; play time is counted on the console
+steam_api64,SteamAPI_GetHSteamUser,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamApps,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamFriends,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamGameSearch,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamHTMLSurface,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamHTTP,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamInput,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamInventory,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamMatchmaking,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamMatchmakingServers,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamMusic,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamMusicRemote,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamNetworking,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamParentalSettings,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamParties,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamRemotePlay,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamRemoteStorage,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamScreenshots,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamUGC,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamUser,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamUserStats,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamUtils,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_GetISteamVideo,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamClient_SetWarningMessageHook,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamUserStats_GetStatInt32,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamUserStats_SetStatInt32,removed; play time is counted on the console
+steam_api64,SteamAPI_ISteamUserStats_StoreStats,removed; play time is counted on the console
+steam_api64,SteamAPI_ManualDispatch_FreeLastCallback,removed; play time is counted on the console
+steam_api64,SteamAPI_ManualDispatch_GetAPICallResult,removed; play time is counted on the console
+steam_api64,SteamAPI_ManualDispatch_GetNextCallback,removed; play time is counted on the console
+steam_api64,SteamAPI_ManualDispatch_Init,removed; play time is counted on the console
+steam_api64,SteamAPI_ManualDispatch_RunFrame,removed; play time is counted on the console
+steam_api64,SteamAPI_RestartAppIfNecessary,removed; play time is counted on the console
+steam_api64,SteamAPI_Shutdown,removed; play time is counted on the console
+steam_api64,SteamGameServer_GetHSteamPipe,removed; play time is counted on the console
+steam_api64,SteamInternal_CreateInterface,removed; play time is counted on the console
+steam_api64,SteamInternal_FindOrCreateGameServerInterface,removed; play time is counted on the console
+steam_api64,SteamInternal_FindOrCreateUserInterface,removed; play time is counted on the console
+steam_api64,SteamInternal_SteamAPI_Init,removed; play time is counted on the console

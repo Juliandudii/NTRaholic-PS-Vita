@@ -1,0 +1,10 @@
+20 load 2
+480 finger 1 540 172
+483 finger 1 up
+484 shot h7a
+487 shot h7b
+490 shot h7c
+520 shot h7d
+540 pad back
+544 shot h7e
+548 shot h7f

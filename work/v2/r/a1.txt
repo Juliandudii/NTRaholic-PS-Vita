@@ -1,0 +1,20 @@
+60 shot t1
+65 pad down
+70 pad down
+90 shot t2
+95 pad ok
+130 shot t3
+135 pad back
+160 pad down
+165 pad down
+170 pad ok
+200 shot s1
+205 pad r
+235 shot s2
+240 pad r
+270 shot s3
+275 pad r
+305 shot s4
+310 pad r
+340 shot s5
+345 bot items off

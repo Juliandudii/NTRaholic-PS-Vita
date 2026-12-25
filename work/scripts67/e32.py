@@ -1,0 +1,4 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts67'); from sub import sub
+f='engine/life.cpp'
+sub(f,'fx_burst(FX_CONFETTI, {phone_apps() && page_any() ? 200.f : 520.f, 60}, 34, 1.2f);','fx_burst(FX_CONFETTI, {page_any() ? 200.f : 520.f, 60}, 34, 1.2f);')
+sub(f,'const bool apps = phone_apps() && page_any(); const Area b{roundf(apps ? 40 : w < 356 ? 362 : 480 - w / 2), roundf(apps ? y - 8 : y), w, 78}; /* beside an app it stands at the left, so the phone stays free; at home beside the energy */','const float to = page_any() ? 40 : w < 356 ? 362 : 480 - w / 2; if (t <= 0) ui_ease_set(uid("sign at"), to); const Area b{roundf(ui_ease(uid("sign at"), to, 14)), roundf(y - (page_any() ? 8 : 0)), w, 78}; /* beside a page it stands at the left, so the phone or the window stays free; at home beside the energy */')

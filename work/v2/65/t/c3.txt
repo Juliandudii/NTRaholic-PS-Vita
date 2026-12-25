@@ -1,0 +1,18 @@
+20 load 2
+470 show All UI/UI/idle_ui/help_book
+474 shot c3a
+478 shot c3b
+484 shot c3c
+540 shot c3d
+550 pad down
+553 shot c3e
+557 shot c3f
+600 shot c3g
+610 finger 1 1500 600
+612 finger 1 1400 600
+614 finger 1 1200 600
+616 finger 1 1100 600
+617 shot c3h
+618 finger 1 up
+621 shot c3i
+660 shot c3j

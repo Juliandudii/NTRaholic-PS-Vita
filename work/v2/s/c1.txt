@@ -1,0 +1,11 @@
+20 load 2
+470 show All UI/UI/idle_ui/e_shopping
+510 shot c1_shop
+520 pad right
+530 pad right
+540 pad right
+560 shot c1_shop2
+570 pad down
+580 pad down
+600 shot c1_shop3
+620 bot items off

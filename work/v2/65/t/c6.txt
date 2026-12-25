@@ -1,0 +1,14 @@
+20 load 2
+470 pad triangle
+540 pad r
+600 pad ok
+604 shot c6a
+610 shot c6b
+640 shot c6c
+720 shot c6d
+760 pad ok
+764 shot c6e
+770 shot c6f
+780 shot c6g
+860 shot c6h
+920 shot c6i

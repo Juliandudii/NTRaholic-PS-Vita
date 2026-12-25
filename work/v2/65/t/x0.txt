@@ -1,0 +1,28 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+464 more garden 1 0 0 0 100 0 3 3 3 3 60 1 5 15 15 15 100 0 48 0 1 0 0 0
+470 life
+480 state days 12
+481 state time 1
+550 life
+560 state days 12
+561 state time 2
+630 life
+640 state days 12
+641 state time 3
+710 life
+720 state days 13
+721 state time 0
+790 life
+800 state days 13
+801 state time 2
+870 life
+880 state days 14
+881 state time 0
+950 life
+960 state days 16
+961 state time 0
+1030 life

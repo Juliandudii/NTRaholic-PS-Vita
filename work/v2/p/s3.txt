@@ -1,0 +1,18 @@
+20 load 2
+460 call story_selecter.select_story story0
+600 pad +r
+1500 pad -r
+1500 hide Storyies/Stories/left
+1500 hide Storyies/Stories/middle
+1500 hide Storyies/Stories/right
+1500 hide Storyies/Stories/items
+1502 shot s3_a
+1504 pad down
+1520 shot s3_b
+1530 pad ok
+1620 hide Storyies/Stories/left
+1620 hide Storyies/Stories/middle
+1620 hide Storyies/Stories/right
+1622 shot s3_c
+1630 pad l
+1660 shot s3_d

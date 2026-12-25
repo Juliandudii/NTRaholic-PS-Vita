@@ -1,0 +1,48 @@
+shader,pass,kind,name,type_or_blend,default_or_keywords
+Spine/Skeleton,,property,_Cutoff,Range,0.1 0 1 0
+Spine/Skeleton,,property,_MainTex,Texture,black
+Spine/Skeleton,,property,_StraightAlphaInput,Float,0 0 0 0
+Spine/Skeleton,,property,_StencilRef,Float,1 0 0 0
+Spine/Skeleton,,property,_StencilComp,Float,8 0 0 0
+Spine/Skeleton,,property,_OutlineWidth,Range,3 0 8 0
+Spine/Skeleton,,property,_OutlineColor,Color,1 1 0 1
+Spine/Skeleton,,property,_OutlineReferenceTexWidth,Float,1024 0 0 0
+Spine/Skeleton,,property,_ThresholdEnd,Range,0.25 0 1 0
+Spine/Skeleton,,property,_OutlineSmoothness,Range,1 0 1 0
+Spine/Skeleton,,property,_Use8Neighbourhood,Float,1 0 0 0
+Spine/Skeleton,,property,_OutlineOpaqueAlpha,Range,1 0 1 0
+Spine/Skeleton,,property,_OutlineMipLevel,Range,0 0 3 0
+Spine/Skeleton,0,state,blend,"One OneMinusSrcAlpha, alpha One OneMinusSrcAlpha","op Add, cull Off, zwrite 0, pass name 'Normal'"
+Spine/Skeleton,1,state,blend,"One OneMinusSrcAlpha, alpha One OneMinusSrcAlpha","op Add, cull Off, zwrite 1, pass name 'Caster'"
+Live2D Cubism/Mask,,property,_Cull,Float,0 0 0 0
+Live2D Cubism/Mask,0,state,blend,"One One, alpha One One","op Add, cull [_Cull], zwrite 0, pass name ''"
+Live2D Cubism/Unlit,,property,_MainTex,Texture,white
+Live2D Cubism/Unlit,,property,cubism_ModelOpacity,Float,1 0 0 0
+Live2D Cubism/Unlit,,property,_SrcColor,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,_DstColor,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,_SrcAlpha,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,_DstAlpha,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,_Cull,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,cubism_MaskOn,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,cubism_InvertOn,Float,0 0 0 0
+Live2D Cubism/Unlit,,property,cubism_MaskTexture,Texture,white
+Live2D Cubism/Unlit,,property,cubism_MaskTile,Vector,0 0 0 0
+Live2D Cubism/Unlit,,property,cubism_MaskTransform,Vector,0 0 0 0
+Live2D Cubism/Unlit,0,state,blend,"[_SrcColor] [_DstColor], alpha [_SrcAlpha] [_DstAlpha]","op Add, cull [_Cull], zwrite 0, pass name ''"
+PluginMaster/PsBlendModeSimple,,property,_MainTex,Texture,white
+PluginMaster/PsBlendModeSimple,,property,_blendMode,Float,0 0 0 0
+PluginMaster/PsBlendModeSimple,,property,_blendOp1,Float,0 0 0 0
+PluginMaster/PsBlendModeSimple,,property,_blendSrc1,Float,1 0 0 0
+PluginMaster/PsBlendModeSimple,,property,_blendDst1,Float,0 0 0 0
+PluginMaster/PsBlendModeSimple,,property,_blendSrcAlpha1,Float,1 0 0 0
+PluginMaster/PsBlendModeSimple,,property,_blendDstAlpha1,Float,0 0 0 0
+PluginMaster/PsBlendModeSimple,0,state,blend,"[_blendSrc1] [_blendDst1], alpha [_blendSrc1] [_blendDst1]","op [_blendOp1], cull Off, zwrite 0, pass name ''"
+Mobile/Unlit (Supports Lightmap),,property,_MainTex,Texture,white
+Mobile/Unlit (Supports Lightmap),0,state,blend,"One Zero, alpha One Zero","op Add, cull Back, zwrite 1, pass name ''"
+Mobile/Unlit (Supports Lightmap),1,state,blend,"One Zero, alpha One Zero","op Add, cull Back, zwrite 1, pass name ''"
+PluginMaster/PsBlendModeAccurate,,property,_MainTex,Texture,white
+PluginMaster/PsBlendModeAccurate,,property,_blendMode,Float,0 0 0 0
+PluginMaster/PsBlendModeAccurate,,property,_visible,Range,1 0 1 0
+PluginMaster/PsBlendModeAccurate,,property,_opacity,Range,1 0 1 0
+PluginMaster/PsBlendModeAccurate,0,pass,GrabPass ,,
+PluginMaster/PsBlendModeAccurate,1,state,blend,"SrcAlpha OneMinusSrcAlpha, alpha SrcAlpha OneMinusSrcAlpha","op Add, cull Off, zwrite 0, pass name ''"

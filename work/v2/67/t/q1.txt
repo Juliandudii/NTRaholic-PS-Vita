@@ -1,0 +1,19 @@
+20 load 2
+460 state days 12
+470 bot story story0
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+520 bot items off
+690 bot rest 4000
+700 shot q1_a
+706 pad triangle
+740 shot q1_b
+746 pad triangle
+760 pad +r
+800 shot q1_c
+804 pad -r
+820 pad square
+860 shot q1_d
+870 pad back

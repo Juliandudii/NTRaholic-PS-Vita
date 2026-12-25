@@ -1,0 +1,20 @@
+100 finger 1 112 424
+106 finger 1 up
+200 pad ok
+300 bot story 2
+2990 bot off
+3000 pad back
+3040 treeall idle_ppl 1
+3050 pad triangle
+3090 shot p0
+3094 pad r
+3130 shot p1
+3140 pad l
+3170 pad back
+3200 apps
+3210 finger 1 1812 948
+3216 finger 1 up
+3260 shot p2
+3270 finger 1 1360 796
+3276 finger 1 up
+3320 shot p3

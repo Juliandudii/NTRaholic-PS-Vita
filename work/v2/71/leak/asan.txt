@@ -1,0 +1,4 @@
+leak_tour1: end 0, 0 memory errors, 10 places, 1588 parts removed
+leak_tour2: end 0, 0 memory errors, 10 places, 1626 parts removed
+leak_tour3: end 0, 0 memory errors, 10 places, 1588 parts removed
+leak_places: end 0, 0 memory errors, 74 places, 13673 parts removed

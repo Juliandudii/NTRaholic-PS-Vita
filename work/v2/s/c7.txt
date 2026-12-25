@@ -1,0 +1,4 @@
+20 load 2
+470 show All UI/UI/idle_ui/choose_lilith
+510 shot c7_lil
+530 bot items off

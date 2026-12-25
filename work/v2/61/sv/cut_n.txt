@@ -1,0 +1,13 @@
+20 load 2
+462 state money 111
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1360 796
+526 finger 1 up
+560 finger 1 1540 368
+566 finger 1 up
+590 finger 1 420 864
+596 finger 1 up
+620 finger 1 656 680
+626 finger 1 up
+700 state money 111

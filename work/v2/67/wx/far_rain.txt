@@ -1,0 +1,16 @@
+20 load 2
+455 state days 12
+456 more seed 1007
+457 more garden 3 9 2 80 50 0 5 9 3 60 50 0 6 9 3 90 40 1 1 2 3 4 5 6
+458 more cat 100 1 3 11 3 0 0 0 12 11 1 0 0 0
+470 scene 1
+760 pad +l
+1000 pad -l
+1080 pad +r
+1330 pad -r
+1400 scene 3
+1700 pad +l
+1950 pad -l
+2030 pad +r
+2350 pad -r
+2360 quit x

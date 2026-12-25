@@ -1,0 +1,20 @@
+20 load 2
+460 scene 7
+700 show All UI/UI/H_UI_dogwalk
+720 game
+730 pad ok
+750 game
+760 finger 1 1600 600
+765 finger 1 1650 600
+770 finger 1 1700 600
+775 game
+780 finger 1 up
+800 game
+810 +r
+830 game
+835 -r
+840 stick l -1 0
+860 game
+865 stick l 0 0
+870 pad ok
+900 game

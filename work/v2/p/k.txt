@@ -1,0 +1,30 @@
+20 load 2
+460 finger 1 180 760
+463 finger 1 up
+525 pad ok
+600 pad l
+604 pad r
+608 pad l
+612 pad r
+616 pad l
+620 pad r
+624 pad l
+628 pad r
+632 pad l
+636 pad r
+640 pad l
+644 pad r
+648 pad l
+652 pad r
+656 pad l
+660 pad r
+664 pad l
+668 pad r
+672 pad l
+676 pad r
+680 pad l
+684 pad r
+688 shot read4
+728 shot read5
+733 pad ok
+828 shot read6

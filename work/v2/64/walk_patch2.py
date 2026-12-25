@@ -1,0 +1,16 @@
+f='/home/user/ntraholic-vita-port/port/engine/walk.cpp'; s=open(f,encoding='utf-8').read()
+a=s.index("  int a = cell(from), b = cell(to); if (a < 0 || b < 0) return false; static std::vector<int> prev;"); b=s.index("bool walk_to(V2 p)")
+s=s[:a]+"""  int a = cell(from), b = cell(to); if (a < 0 || b < 0) return false; static std::vector<int16_t> prev; static std::vector<uint32_t> cost, heap; prev.assign((size_t)nx * ny, -1); cost.assign((size_t)nx * ny, 1u << 17); heap.clear(); const int bx = b % nx, by = b / nx, STEP = 100, ASLANT = 141, BITS = 14; if (nx * ny >= 1 << BITS) return false;
+  auto push = [&](int x, int y, uint32_t c) { int u = abs(x - bx), v = abs(y - by); uint32_t d = (uint32_t)(std::max(u, v) * STEP + std::min(u, v) * (ASLANT - STEP)); heap.push_back((c + d + (d >> 6)) << BITS | (uint32_t)(y * nx + x)); std::push_heap(heap.begin(), heap.end(), std::greater<uint32_t>()); }; // whole numbers, place and length in one: quick to compare. Of ways of the same length the one that is nearly there goes first
+  std::vector<uint8_t>& done = sq.done; done.assign((size_t)nx * ny, 0); cost[(size_t)a] = 0; push(a % nx, a / nx, 0);
+  while (!heap.empty()) { std::pop_heap(heap.begin(), heap.end(), std::greater<uint32_t>()); int i = (int)(heap.back() & ((1u << BITS) - 1)), ix = i % nx, iy = i / nx; heap.pop_back(); if (i == b) break; if (done[(size_t)i]) continue; done[(size_t)i] = 1; uint32_t here = cost[(size_t)i];
+    for (int dy = -1; dy <= 1; dy++) for (int dx = -1; dx <= 1; dx++) { int x = ix + dx, y = iy + dy; if ((!dx && !dy) || x < 0 || y < 0 || x >= nx || y >= ny) continue; int j = y * nx + x; if (!open[(size_t)j] || (dx && dy && (!open[(size_t)(i + dx)] || !open[(size_t)(i + dy * nx)]))) continue; uint32_t c = here + (uint32_t)(dx && dy ? ASLANT : STEP); if (c < cost[(size_t)j]) { cost[(size_t)j] = c; prev[(size_t)j] = (int16_t)i; push(x, y, c); } } }
+  if (a != b && prev[(size_t)b] < 0) return false; static std::vector<V2> r; static std::vector<int> bend; r.clear(); bend.clear(); if (standable(to, WIDE - .06f)) r.push_back(to); for (int i = b; i >= 0; i = i == a ? -1 : prev[(size_t)i]) r.push_back(sq.at(i)); std::reverse(r.begin(), r.end());
+  for (size_t i = 0; i < r.size(); i++) { bool turns = !i || i + 1 == r.size(); if (!turns) { V2 u = r[i] - r[i - 1], v = r[i + 1] - r[i]; turns = fabsf(u.x - v.x) + fabsf(u.y - v.y) > .02f; } if (turns) bend.push_back((int)i); } // where the way changes its direction
+  V2 p = from; int last = (int)r.size() - 1, at = -1; while (at < last) { size_t k = bend.size() - 1; while (k > 0 && bend[k] > at + 1 && bend[k - 1] > at && !clear(p, r[(size_t)bend[k]])) k--; int go = std::max(at + 1, bend[k]); if (k + 1 < bend.size()) { int no = bend[k + 1]; while (no - go > 1) { int m = (go + no) / 2; (clear(p, r[(size_t)m]) ? go : no) = m; } } out.push_back(p = r[(size_t)go]); at = go; } return !out.empty(); } // the farthest bend that can be reached straight on, then a little of the stretch behind it
+"""+s[b:]
+def one(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:90]); s=s.replace(a,b)
+one("std::vector<uint8_t> open; uint64_t key = 0; const Room* of = nullptr;","std::vector<uint8_t> open, done; uint64_t key = 0; const Room* of = nullptr;")
+open(f,'w',encoding='utf-8').write(s)

@@ -1,0 +1,5 @@
+20 load 2
+480 pad triangle
+530 shot ph1
+532 pad r
+575 shot ph2

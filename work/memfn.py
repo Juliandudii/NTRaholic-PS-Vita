@@ -1,0 +1,9 @@
+exec(open('/tmp/claude-0/s/686048721286/scratchpad/rep.py').read())
+P='/home/user/ntraholic-vita-port/port/sim/sim.c'; t=open(P).read(); a=t.index('void* sceClibMemcpy('); b=t.index('\n',a)
+new='''// the console's own copying routines work on 16 bytes at a time; so do these, because the timing model runs them
+void* sceClibMemcpy(void* d, const void* s, SceSize n) { unsigned char* a = d; const unsigned char* b = s; if (n >= 32) { while ((unsigned)a & 15) { *a++ = *b++; n--; } for (; n >= 64; n -= 64, a += 64, b += 64) { __builtin_prefetch(b + 160); uint8x16_t p = vld1q_u8(b), q = vld1q_u8(b + 16), r = vld1q_u8(b + 32), t = vld1q_u8(b + 48); vst1q_u8(a, p); vst1q_u8(a + 16, q); vst1q_u8(a + 32, r); vst1q_u8(a + 48, t); } } for (; n >= 8; n -= 8, a += 8, b += 8) vst1_u8(a, vld1_u8(b)); while (n--) *a++ = *b++; return d; }
+void* sceClibMemset(void* d, int c, SceSize n) { unsigned char* a = d; if (n >= 32) { while ((unsigned)a & 15) { *a++ = (unsigned char)c; n--; } uint8x16_t p = vdupq_n_u8(c); for (; n >= 32; n -= 32, a += 32) { vst1q_u8(a, p); vst1q_u8(a + 16, p); } } uint8x8_t q = vdup_n_u8(c); for (; n >= 8; n -= 8, a += 8) vst1_u8(a, q); while (n--) *a++ = (unsigned char)c; return d; }
+void* sceClibMemmove(void* d, const void* s, SceSize n) { unsigned char* a = d; const unsigned char* b = s; if (a <= b || a >= b + n) { if (b - a >= 64 || a >= b + n) return sceClibMemcpy(d, s, n); for (; n >= 8 && b - a >= 8; n -= 8, a += 8, b += 8) vst1_u8(a, vld1_u8(b)); while (n--) *a++ = *b++; return d; } if (a - b >= 8) for (; n >= 8; n -= 8) vst1_u8(a + n - 8, vld1_u8(b + n - 8)); while (n--) a[n] = b[n]; return d; }'''
+t=t[:a]+new+t[b:]; t=t.replace('#include <stdarg.h>\n','#include <arm_neon.h>\n#include <stdarg.h>\n',1); open(P,'w').write(t)
+Q='/tmp/claude-0/s/686048721286/scratchpad/a9/sym.py'
+edit(Q,[("'thr_run', 'sim_bot'}","'thr_run', 'sim_bot', 'sceClibMemcpy', 'sceClibMemset', 'sceClibMemmove', 'sceClibMemcmp'}")])

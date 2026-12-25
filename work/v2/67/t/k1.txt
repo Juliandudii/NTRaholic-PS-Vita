@@ -1,0 +1,9 @@
+20 load 2
+470 scene 3
+760 shot k1_balc
+764 pad triangle
+830 shot k1_box
+840 pad back
+900 scene 1
+1100 shot k1_street
+1112 shot k1_street2

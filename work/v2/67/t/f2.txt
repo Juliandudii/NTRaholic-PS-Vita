@@ -1,0 +1,18 @@
+20 load 2
+455 state days 13
+460 more tasks 13 0 2 3 1 1 0 3 12 0 0
+462 feat parcel 6
+470 app tasks
+530 shot f2_tasks
+535 pad ok
+575 shot f2_collect
+600 pad back
+640 app trophies
+700 shot f2_tr1
+704 pad right
+712 pad right
+720 pad down
+760 shot f2_tr2
+765 pad back
+800 report
+860 shot f2_report

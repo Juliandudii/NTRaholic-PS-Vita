@@ -1,0 +1,10 @@
+<<<<
+{"hint_messages", 1, 0, 1}};
+====
+{"hint_messages", 1, 0, 1}, {"morning_report", 1, 0, 1}};
+>>>>
+<<<<
+static void tallies_keep() { tallies_read();
+====
+static void tallies_keep() { feats_keep(); tallies_read();
+>>>>

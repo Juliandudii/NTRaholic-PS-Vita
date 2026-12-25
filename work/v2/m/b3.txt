@@ -1,0 +1,9 @@
+20 load 2
+460 scene 4
+700 show Canvas/background/chiho_open_door
+700 show Canvas/background/Get_Pay
+700 show Canvas/background/work_or_not
+700 show Canvas/background/gym_or_not
+700 show Canvas/background/Get_muscle
+700 show Canvas/background/error_msg
+702 treeall background 5

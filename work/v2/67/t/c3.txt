@@ -1,0 +1,15 @@
+20 load 2
+
+470 show All UI/UI/idle_ui/message
+472 show All UI/UI/idle_ui/message/contacts
+520 shot c2_contacts
+525 pad back
+560 show All UI/UI/idle_ui/items_list
+600 shot c2_items
+605 pad back
+640 show All UI/UI/idle_ui/calendar
+690 shot c2_calendar
+695 pad back
+740 show All UI/UI/idle_ui/gotobed
+780 shot c2_bed
+785 pad back

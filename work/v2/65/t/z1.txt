@@ -1,0 +1,17 @@
+20 load 2
+470 scene 5
+800 pad ok
+806 shot z1_806
+808 shot z1_808
+811 shot z1_811
+815 shot z1_815
+822 shot z1_822
+850 shot z1_850
+862 shot z1_862
+868 shot z1_868
+872 shot z1_872
+990 shot z1_990
+992 shot z1_992
+996 shot z1_996
+1004 shot z1_1004
+1008 shot z1_1008

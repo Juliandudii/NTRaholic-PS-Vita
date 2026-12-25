@@ -1,0 +1,14 @@
+200 pad down
+210 pad down
+220 pad down
+226 pad down
+232 pad down
+240 pad ok
+244 shot q2a
+250 shot q2b
+300 pad down
+305 shot q2c
+320 pad ok
+326 shot q2d
+345 shot q2e
+420 shot q2f

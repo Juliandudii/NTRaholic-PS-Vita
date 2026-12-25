@@ -1,0 +1,10 @@
+20 load 2
+455 state days 13
+480 pad triangle
+520 pad r
+570 pad right
+574 pad left
+590 pad ok
+640 shot h3_a
+650 pad ok
+700 shot h3_b

@@ -1,0 +1,12 @@
+100 finger 1 112 424
+106 finger 1 up
+200 pad ok
+300 bot story 2
+2800 mem
+3400 mem
+4010 pad back
+4100 mem
+4700 mem
+5300 mem
+5900 mem
+6500 mem

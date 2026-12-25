@@ -1,0 +1,10 @@
+<<<<
+void page_open(PageFn f, int arg = 0, int flags = P_SOLID); void page_close();
+====
+void page_open(PageFn f, int arg = 0, int flags = P_SOLID); bool page_leaving(); /* the page being drawn is closing */ void page_close();
+>>>>
+<<<<
+enum { P_SOLID = 1, P_LIVE = 2 }; // in: 0 to 1 while it opens; solid: covers everything below; live: the game goes on behind it
+====
+enum { P_SOLID = 1, P_LIVE = 2, P_PHONE = 4 }; // in: 0 to 1 while it opens; solid: covers everything below; live: the game goes on behind it; phone: it lies exactly on the phone, which needn't be drawn then
+>>>>

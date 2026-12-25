@@ -1,0 +1,5 @@
+20 load 2
+470 show All UI/UI/idle_ui/gotobed
+474 treeall idle_ui/gotobed 4
+520 shot q7
+525 bot items off

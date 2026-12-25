@@ -1,0 +1,8 @@
+20 load 2
+460 scene 4
+700 shot o2a
+705 finger 1 1900 1000
+708 finger 1 up
+715 finger 1 1540 500
+718 finger 1 up
+760 shot o2b

@@ -1,0 +1,8 @@
+20 load 2
+480 pad triangle
+510 pad r
+540 shot q0
+542 pad l
+560 items
+570 pad back
+600 where

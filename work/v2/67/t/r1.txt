@@ -1,0 +1,16 @@
+20 load 2
+455 state days 13
+458 more gear 1 2 1 2 1 1 1 0
+470 scene 5
+800 pad ok
+1010 pad ok
+1012 ride 9 20
+1020 pad ok
+1036 pad ok
+1052 pad ok
+1068 pad ok
+1080 shot r1_a
+1090 pad ok
+1110 pad ok
+1118 pad triangle
+1124 shot r1_b

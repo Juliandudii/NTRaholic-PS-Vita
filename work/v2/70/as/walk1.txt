@@ -1,0 +1,4 @@
+20 load 2
+460 scene 1
+760 walktest
+800 quit

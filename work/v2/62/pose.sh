@@ -1,0 +1,3 @@
+#!/bin/bash
+# pose.sh <build> <frame> "<scene kind name>" [VAR=..]: the figures' parameters at one moment
+S=/tmp/claude-0/s/686048721286/scratchpad; read -r sc k n <<< "$3"; d=$(mktemp -d $S/v2/62/po.XXXX); cp -r $S/sv_A $d/sv; ( echo "20 load 2"; [ $sc != 2 ] && echo "300 scene $sc"; echo "450 bot speed 20"; echo "460 bot $k $n"; echo "$2 params *"; echo "$2 mem"; echo "$2 shot x" ) > $d/t; cd /home/user/ntraholic-vita-port/port; export $4 X_=1; AREA=111 GAME_FAST=1 CLOCK=1766430000 BOT_QUIT=1 GAME_SEED=5 $S/$1/ntraholic $S/vnew --shots $d --save $d/sv --scene 0 --frames $(($2+3)) --script $d/t > $d/log 2>&1; grep "params of" $d/log | cut -c1-${W:-300}; rm -rf "$d"

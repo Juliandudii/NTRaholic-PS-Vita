@@ -1,0 +1,7 @@
+20 load 2
+600 state lilith_energy 215
+603 shot f0a
+607 shot f0b
+620 shot f0c
+700 shot f0d
+720 log

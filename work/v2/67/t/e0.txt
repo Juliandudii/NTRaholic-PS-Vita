@@ -1,0 +1,4 @@
+20 load 2
+455 state days 12
+470 scene 3
+760 shot e0

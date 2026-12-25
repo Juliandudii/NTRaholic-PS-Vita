@@ -1,0 +1,97 @@
+All UI/UI/idle_ui/help_book/pages/page4/time (1)	arrow	sprite resources.assets:8361	texture resources.assets:3269	65x46
+All UI/UI/idle_ui/help_book/pages/page2/Stamina	stamina_money	sprite resources.assets:6733	texture resources.assets:1573	311x62
+All UI/UI/idle_ui/e_shopping/quit	close_1	sprite resources.assets:7679	texture resources.assets:2560	73x73
+All UI/UI/idle_ui/e_shopping/quit	close_2	sprite resources.assets:8320	texture resources.assets:3227	73x73
+All UI/UI/idle_ui/help_book/pages/page4/time	bedstand	sprite resources.assets:7171	texture resources.assets:2031	86x87
+All UI/UI/idle_ui/e_shopping/Scroll View/Scrollbar Vertical/Sliding Area/Handle	strip_2	sprite resources.assets:7601	texture resources.assets:2480	17x261
+All UI/UI/idle_ui/choose_hw/right/bg/item/cost/Image	coin	sprite resources.assets:8392	texture resources.assets:3301	48x51
+All UI/UI/idle_ui/help_book/pages/page4.5/time	little_rani	sprite resources.assets:6146	texture resources.assets:962	288x218
+All UI/UI/idle_ui/help_book/pages/page4.5/Stamina	autosave	sprite resources.assets:5339	texture resources.assets:114	354x584
+All UI/UI/idle_ui/read_book/progress_bar/bar/3	3	sprite resources.assets:6810	texture resources.assets:1657	2048x463
+All UI/UI/idle_ui/choose_hw/right/bg/item	choose_hw_2	sprite resources.assets:5782	texture resources.assets:582	354x143
+All UI/UI/idle_ui/read_book/progress_bar/bar/2	2	sprite resources.assets:7945	texture resources.assets:2834	2048x463
+All UI/UI/idle_ui/read_book/progress_bar/bar/1	1	sprite resources.assets:5514	texture resources.assets:296	2048x463
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used	Daily used_e	sprite resources.assets:6462	texture resources.assets:1293	337x96
+All UI/UI/idle_ui/read_book/progress_bar/mouse	mouse	sprite resources.assets:6002	texture resources.assets:815	1100x1100
+All UI/UI/idle_ui/help_book/pages/page6-1/time (2)	status_bar	sprite resources.assets:6112	texture resources.assets:927	227x185
+All UI/UI/idle_ui/help_book/pages/page6-1/time	buttons	sprite resources.assets:7479	texture resources.assets:2354	464x89
+All UI/UI/idle_ui/read_book/progress_bar/profile_icon	1	sprite resources.assets:6443	texture resources.assets:1273	100x100
+All UI/UI/idle_ui/help_book/pages/page6/time	go_out	sprite resources.assets:7474	texture resources.assets:2349	891x500
+All UI/UI/idle_ui/e_shopping/Scroll View	Background	sprite sharedassets0.assets:272	texture sharedassets0.assets:24	32x32
+All UI/UI/idle_ui/e_shopping/money/Image	coin	sprite resources.assets:8392	texture resources.assets:3301	48x51
+All UI/UI/idle_ui/help_book/pages/page3/time	mobile	sprite resources.assets:8304	texture resources.assets:3211	169x251
+All UI/UI/idle_ui/help_book/pages/page2/time	time	sprite resources.assets:8291	texture resources.assets:3198	131x130
+All UI/UI/idle_ui/choose_hw/exit	exit_choice	sprite resources.assets:7583	texture resources.assets:2462	106x106
+All UI/UI/idle_ui/help_book/pages/page3/Stamina	bookshelf	sprite resources.assets:7090	texture resources.assets:1946	166x228
+All UI/UI/idle_ui/help_book/pages/page6.5/time/Image	right_click	sprite resources.assets:8335	texture resources.assets:3243	77x88
+All UI/UI/idle_ui/e_shopping/Scroll View/Scrollbar Vertical	strip_1	sprite resources.assets:6278	texture resources.assets:1100	30x612
+All UI/UI/idle_ui/read_book/progress_bar	1	sprite resources.assets:6443	texture resources.assets:1273	100x100
+All UI/UI/idle_ui/read_book/progress_bar	3	sprite resources.assets:7874	texture resources.assets:2762	100x100
+All UI/UI/idle_ui/read_book/progress_bar	mouse2	sprite resources.assets:5660	texture resources.assets:452	1100x1100
+All UI/UI/idle_ui/read_book/progress_bar	mouse3	sprite resources.assets:7174	texture resources.assets:2034	1100x1100
+All UI/UI/idle_ui/help_book/pages/page4/Stamina	bed	sprite resources.assets:5818	texture resources.assets:620	284x144
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport	UIMask	sprite sharedassets0.assets:274	texture sharedassets0.assets:26	32x32
+All UI/UI/idle_ui/help_book/pages/page6.5/time/Image (1)	right_click	sprite resources.assets:8335	texture resources.assets:3243	77x88
+All UI/UI/idle_ui/help_book/pages/page5/time	Lilith_panel	sprite resources.assets:7202	texture resources.assets:2064	883x493
+All UI/UI/idle_ui/help_book/pages/page6-1/time (1)	mobile_hw	sprite resources.assets:5516	texture resources.assets:298	224x311
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo	weirdo toys_e	sprite resources.assets:5902	texture resources.assets:708	337x96
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower4/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower3/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper2/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower1/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper5/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower4/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper3/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper4/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower2/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower1/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower3/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower5/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower5/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower2/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper1/content	07	sprite resources.assets:7616	texture resources.assets:2495	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower2/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower5/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower1/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower3/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower5/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper4/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower2/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper5/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower4/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper3/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower3/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper2/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower1/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower4/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper1/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper1/pop_up	annotation_0	sprite resources.assets:7322	texture resources.assets:2191	303x120
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower2/content	2	sprite resources.assets:6761	texture resources.assets:1604	124x124
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper4/content	02	sprite resources.assets:7589	texture resources.assets:2468	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower3/content	2	sprite resources.assets:6761	texture resources.assets:1604	124x124
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower5/content	4	sprite resources.assets:5712	texture resources.assets:506	124x124
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower1/content	2	sprite resources.assets:6761	texture resources.assets:1604	124x124
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower5/content	05	sprite resources.assets:6246	texture resources.assets:1067	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower2/content	03	sprite resources.assets:7748	texture resources.assets:2632	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower4/content	05	sprite resources.assets:6246	texture resources.assets:1067	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower3/content	06	sprite resources.assets:7659	texture resources.assets:2541	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper2/content	04	sprite resources.assets:8142	texture resources.assets:3042	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower1/content	01	sprite resources.assets:7777	texture resources.assets:2662	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower4/content	10	sprite resources.assets:7756	texture resources.assets:2640	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper3/content	soup	sprite resources.assets:7103	texture resources.assets:1961	125x125
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper5/content	3	sprite resources.assets:5833	texture resources.assets:637	124x124
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper1/sold_out	sold_out	sprite resources.assets:7027	texture resources.assets:1883	178x178
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower2/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper4/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower3/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower5/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower1/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower5/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower2/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower (1)/lower4/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper2/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower1/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower3/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper3/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo/weirdo_panel/lower/lower4/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129
+All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/daily_used/daily_used_panel/upper/upper5/background	item_frame	sprite resources.assets:7993	texture resources.assets:2883	129x129

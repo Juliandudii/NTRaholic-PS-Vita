@@ -1,0 +1,13 @@
+20 load 2
+460 state days 12
+464 more capsule 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 5 1 13 0 3 0
+480 app capsule
+540 pad r
+600 pad ok
+650 pad +ok
+730 pad -ok
+775 shot k3c
+800 pad ok
+806 shot k3d
+812 shot k3e
+840 shot k3f

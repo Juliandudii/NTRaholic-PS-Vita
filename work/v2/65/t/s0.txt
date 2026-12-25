@@ -1,0 +1,20 @@
+20 load 2
+470 bot story story0
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+530 shot s0a
+540 pad ok
+542 shot s0b
+545 shot s0c
+549 shot s0d
+560 shot s0e
+570 pad ok
+573 shot s0f
+577 shot s0g
+600 pad l
+603 shot s0h
+608 shot s0i
+614 shot s0j
+660 shot s0k

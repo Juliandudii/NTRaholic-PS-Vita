@@ -1,0 +1,5 @@
+#!/bin/bash
+# builds the recorder copy of the simulated console from the newest console build
+S=/tmp/claude-0/s/686048721286/scratchpad; D=$S/v2/70/mem; export PATH=$PATH:/usr/local/vitasdk/bin; P=/home/user/ntraholic-vita-port/port; F="-mthumb -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard"; cd $D
+(arm-vita-eabi-g++ -c -std=gnu++20 -O1 -g1 $F -w -o wrap.o wrap.cpp 2>&1 | head -5) & (arm-vita-eabi-g++ -c -std=gnu++20 -O1 -g1 $F -fno-strict-aliasing -fwrapv -w -I$P/runtime -I$P/engine -I$S/gen/cpp -o simbot_mem.o simbot_mem.cpp 2>&1 | head -5) & wait
+cd $S/vbuild && arm-vita-eabi-g++ $F -Wl,--gc-sections -Wl,--wrap=malloc,--wrap=free,--wrap=calloc,--wrap=realloc,--wrap=memalign -Wl,-e,sim_start -Wl,-u,sim_start -o $D/ntraholic $D/wrap.o $S/simg/o/sim.o $S/simg/o/simgxm.o $S/simv/o/bot.o $D/simbot_mem.o $(find CMakeFiles/ntraholic.dir -name "*.obj" | sort) -Wl,--start-group -lvitaGL -lvitashark -lSceShaccCgExt -lmathneon -lvorbisfile -lvorbis -logg -lfreetype -lpng -lbz2 -lz -lm -Wl,--end-group 2>&1 | grep -E "error|undefined|multiple" | cut -c1-250 | sort -u | head

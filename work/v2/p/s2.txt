@@ -1,0 +1,8 @@
+20 load 2
+460 call story_selecter.select_story night_market_story1
+640 shot s2_a
+650 pad ok
+660 pad ok
+760 shot s2_b
+770 pad l
+800 shot s2_c

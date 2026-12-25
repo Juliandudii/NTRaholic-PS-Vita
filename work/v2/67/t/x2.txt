@@ -1,0 +1,10 @@
+20 load 2
+455 state days 12
+458 more capsule 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 9 0 0 3 0 0
+470 pad triangle
+480 shot x2_a
+530 shot x2_b
+540 pad r
+546 shot x2_c
+556 shot x2_d
+590 shot x2_e

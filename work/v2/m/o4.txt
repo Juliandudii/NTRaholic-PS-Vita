@@ -1,0 +1,8 @@
+20 load 2
+460 scene 4
+705 finger 1 960 500
+708 finger 1 up
+715 treeall error_msg 1
+730 treeall error_msg 1
+760 treeall error_msg 1
+800 treeall error_msg 1

@@ -1,0 +1,20 @@
+20 load 2
+470 pad triangle
+510 shot p1
+515 pad down
+520 pad right
+540 shot p2
+545 pad ok
+590 shot p3
+595 pad back
+640 pad start
+680 pad down
+690 pad ok
+730 shot p4
+735 pad back
+770 pad down
+775 pad ok
+810 shot p5
+815 pad back
+850 shot p6
+855 bot items off

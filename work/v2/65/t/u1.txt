@@ -1,0 +1,130 @@
+20 load 2
+460 state days 12
+462 state money 900
+480 app music
+560 finger 1 624 936
+564 finger 1 up
+700 shot u1a
+720 finger 1 636 406
+721 finger 1 636 406
+722 finger 1 636 406
+723 finger 1 636 406
+724 finger 1 636 406
+725 finger 1 636 406
+726 finger 1 636 406
+727 finger 1 636 406
+728 finger 1 636 406
+729 finger 1 636 406
+730 finger 1 636 406
+731 finger 1 636 406
+732 finger 1 636 406
+733 finger 1 636 406
+734 finger 1 636 406
+735 finger 1 636 406
+736 finger 1 636 406
+737 finger 1 636 406
+738 finger 1 636 406
+739 finger 1 636 406
+740 finger 1 636 406
+741 finger 1 636 406
+742 finger 1 636 406
+743 finger 1 636 406
+744 finger 1 636 406
+745 finger 1 636 406
+746 finger 1 636 406
+747 finger 1 636 406
+748 finger 1 636 406
+749 finger 1 636 406
+750 finger 1 636 406
+751 finger 1 636 406
+752 finger 1 636 406
+753 finger 1 636 406
+754 finger 1 636 406
+755 finger 1 636 406
+756 finger 1 636 406
+757 finger 1 636 406
+758 finger 1 636 406
+759 finger 1 636 406
+760 finger 1 636 406
+750 shot u1b
+760 life
+761 finger 1 636 406
+762 finger 1 631 447
+763 finger 1 617 486
+764 finger 1 594 520
+765 finger 1 564 549
+766 finger 1 529 570
+767 finger 1 489 582
+768 finger 1 448 585
+769 finger 1 407 579
+770 finger 1 369 563
+771 finger 1 335 539
+772 finger 1 308 508
+773 finger 1 288 472
+774 finger 1 277 432
+775 finger 1 276 390
+776 finger 1 284 350
+777 finger 1 302 312
+778 finger 1 327 280
+779 finger 1 359 254
+780 finger 1 396 236
+781 finger 1 437 226
+782 finger 1 478 227
+783 finger 1 518 237
+784 finger 1 555 256
+785 finger 1 587 282
+786 finger 1 611 316
+787 finger 1 628 353
+788 finger 1 635 394
+789 finger 1 633 436
+790 finger 1 621 475
+791 finger 1 601 511
+792 finger 1 573 542
+793 finger 1 539 565
+794 finger 1 500 580
+795 finger 1 459 585
+796 finger 1 418 582
+797 finger 1 379 568
+798 finger 1 344 547
+799 finger 1 314 517
+800 finger 1 293 482
+801 finger 1 279 443
+802 finger 1 276 402
+803 finger 1 281 361
+804 finger 1 296 322
+805 finger 1 319 288
+806 finger 1 350 260
+807 finger 1 386 240
+808 finger 1 425 228
+809 finger 1 467 226
+810 finger 1 508 233
+811 finger 1 546 250
+812 finger 1 579 274
+813 finger 1 605 306
+814 finger 1 624 343
+815 finger 1 634 383
+816 finger 1 635 424
+817 finger 1 625 465
+818 finger 1 607 502
+819 finger 1 581 534
+820 finger 1 549 559
+821 finger 1 511 577
+800 life
+810 shot u1c
+822 finger 1 up
+860 life
+900 finger 1 1500 760
+901 finger 1 1500 738
+902 finger 1 1500 716
+903 finger 1 1500 694
+904 finger 1 1500 672
+905 finger 1 1500 650
+906 finger 1 1500 628
+907 finger 1 1500 606
+908 finger 1 1500 584
+909 finger 1 1500 562
+910 finger 1 1500 540
+911 finger 1 1500 518
+912 finger 1 up
+940 shot u1d
+1000 shot u1e

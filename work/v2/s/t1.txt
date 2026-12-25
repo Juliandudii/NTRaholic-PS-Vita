@@ -1,0 +1,10 @@
+20 load 2
+470 treeall shota_status 4
+475 treeall lilith_energy 5
+480 treeall data_display 4
+485 treeall tipbtn 3
+486 treeall bedstandbtn 3
+487 treeall small_phone 3
+488 treeall backhome 3
+489 treeall countdown 3
+500 bot items off

@@ -1,0 +1,190 @@
+20 load 2
+460 state days 12
+462 state money 900
+464 more seed 12345
+470 life
+480 app lucky
+540 shot l0a
+560 finger 1 624 600
+563 finger 1 up
+572 shot l0b
+600 shot l0c
+620 finger 1 260 292
+621 finger 1 316 294
+622 finger 1 372 296
+623 finger 1 428 298
+624 finger 1 484 301
+625 finger 1 540 303
+626 finger 1 596 305
+627 finger 1 652 307
+628 finger 1 708 310
+629 finger 1 764 312
+630 finger 1 820 314
+631 finger 1 876 316
+632 finger 1 932 319
+633 finger 1 988 321
+634 finger 1 988 334
+635 finger 1 932 336
+636 finger 1 876 338
+637 finger 1 820 340
+638 finger 1 764 343
+639 finger 1 708 345
+640 finger 1 652 347
+641 finger 1 596 349
+642 finger 1 540 352
+643 finger 1 484 354
+644 finger 1 428 356
+645 finger 1 372 358
+646 finger 1 316 361
+647 finger 1 260 363
+648 finger 1 260 376
+649 finger 1 316 378
+650 finger 1 372 380
+651 finger 1 428 382
+652 finger 1 484 385
+653 finger 1 540 387
+654 finger 1 596 389
+655 finger 1 652 391
+656 finger 1 708 394
+657 finger 1 764 396
+658 finger 1 820 398
+659 finger 1 876 400
+660 finger 1 932 403
+661 finger 1 988 405
+662 finger 1 988 418
+663 finger 1 932 420
+664 finger 1 876 422
+665 finger 1 820 424
+666 finger 1 764 427
+667 finger 1 708 429
+668 finger 1 652 431
+669 finger 1 596 433
+670 finger 1 540 436
+671 finger 1 484 438
+672 finger 1 428 440
+673 finger 1 372 442
+674 finger 1 316 445
+675 finger 1 260 447
+676 finger 1 up
+640 shot l0d
+660 shot l0e
+700 shot l0f
+710 finger 1 260 492
+711 finger 1 316 494
+712 finger 1 372 496
+713 finger 1 428 498
+714 finger 1 484 501
+715 finger 1 540 503
+716 finger 1 596 505
+717 finger 1 652 507
+718 finger 1 708 510
+719 finger 1 764 512
+720 finger 1 820 514
+721 finger 1 876 516
+722 finger 1 932 519
+723 finger 1 988 521
+724 finger 1 988 534
+725 finger 1 932 536
+726 finger 1 876 538
+727 finger 1 820 540
+728 finger 1 764 543
+729 finger 1 708 545
+730 finger 1 652 547
+731 finger 1 596 549
+732 finger 1 540 552
+733 finger 1 484 554
+734 finger 1 428 556
+735 finger 1 372 558
+736 finger 1 316 561
+737 finger 1 260 563
+738 finger 1 260 576
+739 finger 1 316 578
+740 finger 1 372 580
+741 finger 1 428 582
+742 finger 1 484 585
+743 finger 1 540 587
+744 finger 1 596 589
+745 finger 1 652 591
+746 finger 1 708 594
+747 finger 1 764 596
+748 finger 1 820 598
+749 finger 1 876 600
+750 finger 1 932 603
+751 finger 1 988 605
+752 finger 1 988 618
+753 finger 1 932 620
+754 finger 1 876 622
+755 finger 1 820 624
+756 finger 1 764 627
+757 finger 1 708 629
+758 finger 1 652 631
+759 finger 1 596 633
+760 finger 1 540 636
+761 finger 1 484 638
+762 finger 1 428 640
+763 finger 1 372 642
+764 finger 1 316 645
+765 finger 1 260 647
+766 finger 1 up
+740 shot l0g
+780 finger 1 260 692
+781 finger 1 316 694
+782 finger 1 372 696
+783 finger 1 428 698
+784 finger 1 484 701
+785 finger 1 540 703
+786 finger 1 596 705
+787 finger 1 652 707
+788 finger 1 708 710
+789 finger 1 764 712
+790 finger 1 820 714
+791 finger 1 876 716
+792 finger 1 932 719
+793 finger 1 988 721
+794 finger 1 988 734
+795 finger 1 932 736
+796 finger 1 876 738
+797 finger 1 820 740
+798 finger 1 764 743
+799 finger 1 708 745
+800 finger 1 652 747
+801 finger 1 596 749
+802 finger 1 540 752
+803 finger 1 484 754
+804 finger 1 428 756
+805 finger 1 372 758
+806 finger 1 316 761
+807 finger 1 260 763
+808 finger 1 260 776
+809 finger 1 316 778
+810 finger 1 372 780
+811 finger 1 428 782
+812 finger 1 484 785
+813 finger 1 540 787
+814 finger 1 596 789
+815 finger 1 652 791
+816 finger 1 708 794
+817 finger 1 764 796
+818 finger 1 820 798
+819 finger 1 876 800
+820 finger 1 932 803
+821 finger 1 988 805
+822 finger 1 988 818
+823 finger 1 932 820
+824 finger 1 876 822
+825 finger 1 820 824
+826 finger 1 764 827
+827 finger 1 708 829
+828 finger 1 652 831
+829 finger 1 596 833
+830 finger 1 540 836
+831 finger 1 484 838
+832 finger 1 428 840
+833 finger 1 372 842
+834 finger 1 316 845
+835 finger 1 260 847
+836 finger 1 up
+850 shot l0h
+900 shot l0i
+960 shot l0j
+970 life

@@ -1,0 +1,36 @@
+20 load 2
+455 state days 12
+470 pad triangle
+520 finger 1 1552 800
+522 finger 1 up
+560 pad down
+566 pad down
+572 pad down
+590 pad ok
+620 shot x1_ask
+622 pad left
+630 pad ok
+633 shot x1_633
+636 shot x1_636
+639 shot x1_639
+642 shot x1_642
+645 shot x1_645
+648 shot x1_648
+651 shot x1_651
+655 shot x1_655
+660 shot x1_660
+668 shot x1_668
+676 shot x1_676
+684 shot x1_684
+690 shot x1_690
+694 shot x1_694
+698 shot x1_698
+702 shot x1_702
+706 shot x1_706
+710 shot x1_710
+714 shot x1_714
+718 shot x1_718
+722 shot x1_722
+726 shot x1_726
+732 shot x1_732
+740 shot x1_740

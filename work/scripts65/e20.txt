@@ -1,0 +1,12 @@
+<<<<
+  if (corner(uid("dock phone"), 906, 474, 54, "{b_triangle}", -48, -34, a, [&](float z) { ui_sprite(small, {906 - 46 * z, 474 - 60 * z, 92 * z, 120 * z}, fade(~0u, a)); sk_badge(906 + 36, 474 - 40, unread() + tips_news(), a); })) page_open(page_phone, 0, P_LIVE);
+====
+  static bool lift; const int news = unread() + tips_news() + capsule_news() + lucky_news(); const float ring = (float)fmod(ui_in.now, 4.2), wob = news && !ui_calm && ring < .6f ? .02f * sinf(ring * 32) * (1 - ring / .6f) : 0; if (wob) ui_push({906, 520}, 1, {0, 0}, 1, wob);
+  if (corner(uid("dock phone"), 906, 474, 54, "{b_triangle}", -48, -34, a, [&](float z) { ui_sprite(small, {906 - 46 * z, 474 - 60 * z, 92 * z, 120 * z}, fade(~0u, a)); sk_badge(906 + 36, 474 - 40, news, a); })) phone_open(); if (wob) ui_pop();
+  if (!ui_dead && ui_in.touch && ui_in.axis == 2 && ui_in.at.y < ui_in.start.y && hypotf(ui_in.start.x - 906, ui_in.start.y - 474) < 58) lift = true; if (lift) { const float d = std::max(0.f, ui_in.start.y - ui_in.at.y); if (ui_in.touch) { ui_cancel(); phone_up += (70 + d - phone_up) * (1 - expf(-30 * ui_in.dt)); } else { lift = false; if (ui_in.up && (d > 110 || ui_in.vel.y < -500)) { ui_sound(US_OK); const float up = phone_up; phone_up = 0; phone_open(up); } } } else if (phone_up > 0 && (phone_up -= (phone_up + 40) * (1 - expf(-16 * ui_in.dt))) < 1) phone_up = 0; // the phone can be pulled out of its corner
+>>>>
+<<<<
+static bool corner(uint32_t id, float x, float y, float r, const char* glyph, float gx, float gy, float a, const std::function<void(float)>& draw) { Item i = ui_item(id, {x - std::max(r, 32.f), y - std::max(r, 32.f), 2 * std::max(r, 32.f), 2 * std::max(r, 32.f)}); draw(i.held ? .92f : 1);
+====
+static bool corner(uint32_t id, float x, float y, float r, const char* glyph, float gx, float gy, float a, const std::function<void(float)>& draw) { Item i = ui_item(id, {x - std::max(r, 32.f), y - std::max(r, 32.f), 2 * std::max(r, 32.f), 2 * std::max(r, 32.f)}); draw(1 - .1f * i.push);
+>>>>

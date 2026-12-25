@@ -1,0 +1,8 @@
+20 load 2
+455 state days 13
+480 pad triangle
+530 finger 1 1744 580
+532 finger 1 up
+620 shot h4_a
+630 pad ok
+690 shot h4_b

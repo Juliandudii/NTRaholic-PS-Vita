@@ -1,0 +1,8 @@
+20 load 2
+455 state days 13
+457 more seed 12345
+470 app arcade
+540 shot g2_a
+550 pad ok
+1100 shot g2_b
+2000 shot g2_c

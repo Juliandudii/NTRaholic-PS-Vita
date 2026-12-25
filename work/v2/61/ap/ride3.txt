@@ -1,0 +1,15 @@
+20 load 2
+449 state days 13
+450 state best_run 900
+451 state salary 330
+452 state money 1000
+460 scene 5
+590 apps
+600 shot w0
+602 pad ok
+845 ride 9 30
+852 shot w1
+860 ride 21 89.5
+960 shot w2
+962 pad ok
+1210 apps

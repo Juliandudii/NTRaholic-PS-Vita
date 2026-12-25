@@ -1,0 +1,8 @@
+20 load 2
+500 state days 13
+900 where
+901 texts
+2400 game
+2401 where
+2402 texts
+2403 treeall idle_ppl 1

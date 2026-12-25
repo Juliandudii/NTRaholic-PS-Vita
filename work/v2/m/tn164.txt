@@ -1,0 +1,2 @@
+30 noparts 164
+60 shot tn164

@@ -1,0 +1,159 @@
+20 load 2
+460 state days 12
+462 state money 900
+464 more capsule 1 0 3 0 1 0 0 2 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 5 1 0 0 0 0 0
+480 app capsule
+560 finger 1 896 918
+563 finger 1 up
+600 shot k1a
+620 finger 1 289 630
+621 finger 1 294 630
+622 finger 1 298 630
+623 finger 1 303 631
+624 finger 1 308 632
+625 finger 1 312 633
+626 finger 1 317 634
+627 finger 1 321 636
+628 finger 1 326 638
+629 finger 1 330 640
+630 finger 1 334 642
+631 finger 1 338 645
+632 finger 1 342 647
+633 finger 1 346 650
+634 finger 1 349 653
+635 finger 1 353 657
+636 finger 1 356 660
+637 finger 1 359 664
+638 finger 1 361 668
+639 finger 1 364 672
+640 finger 1 366 676
+641 finger 1 369 680
+642 finger 1 370 684
+643 finger 1 372 689
+644 finger 1 374 693
+645 finger 1 375 698
+646 finger 1 376 703
+647 finger 1 376 707
+648 finger 1 377 712
+649 finger 1 377 717
+650 finger 1 377 722
+651 finger 1 376 726
+652 finger 1 376 731
+653 finger 1 375 736
+654 finger 1 374 740
+655 finger 1 373 745
+656 finger 1 371 749
+657 finger 1 369 754
+658 finger 1 367 758
+659 finger 1 365 762
+660 finger 1 362 766
+661 finger 1 360 770
+662 finger 1 357 774
+663 finger 1 354 777
+664 finger 1 350 781
+665 finger 1 347 784
+666 finger 1 343 787
+667 finger 1 339 790
+668 finger 1 335 792
+669 finger 1 331 795
+670 finger 1 327 797
+671 finger 1 323 799
+672 finger 1 318 800
+673 finger 1 314 802
+674 finger 1 309 803
+675 finger 1 305 804
+676 finger 1 300 805
+677 finger 1 295 805
+678 finger 1 290 805
+679 finger 1 286 805
+680 finger 1 281 805
+681 finger 1 276 805
+682 finger 1 272 804
+683 finger 1 267 803
+684 finger 1 262 801
+685 finger 1 258 800
+686 finger 1 254 798
+687 finger 1 249 796
+688 finger 1 245 794
+689 finger 1 241 791
+690 finger 1 237 789
+691 finger 1 up
+660 shot k1b
+700 shot k1c
+720 finger 1 289 630
+721 finger 1 295 630
+722 finger 1 302 630
+723 finger 1 308 632
+724 finger 1 314 633
+725 finger 1 321 635
+726 finger 1 326 638
+727 finger 1 332 641
+728 finger 1 338 644
+729 finger 1 343 648
+730 finger 1 348 652
+731 finger 1 352 657
+732 finger 1 357 661
+733 finger 1 361 667
+734 finger 1 364 672
+735 finger 1 367 678
+736 finger 1 370 683
+737 finger 1 372 689
+738 finger 1 374 696
+739 finger 1 376 702
+740 finger 1 376 708
+741 finger 1 377 715
+742 finger 1 377 721
+743 finger 1 376 728
+744 finger 1 375 734
+745 finger 1 374 740
+746 finger 1 372 747
+747 finger 1 370 753
+748 finger 1 367 758
+749 finger 1 364 764
+750 finger 1 360 769
+751 finger 1 356 774
+752 finger 1 352 779
+753 finger 1 347 784
+754 finger 1 342 788
+755 finger 1 337 791
+756 finger 1 331 795
+757 finger 1 325 798
+758 finger 1 320 800
+759 finger 1 313 802
+760 finger 1 307 804
+761 finger 1 301 805
+762 finger 1 294 805
+763 finger 1 288 805
+764 finger 1 281 805
+765 finger 1 275 804
+766 finger 1 269 803
+767 finger 1 263 801
+768 finger 1 256 799
+769 finger 1 251 797
+770 finger 1 245 794
+771 finger 1 239 790
+772 finger 1 234 786
+773 finger 1 229 782
+774 finger 1 225 778
+775 finger 1 220 773
+776 finger 1 217 768
+777 finger 1 213 762
+778 finger 1 210 757
+779 finger 1 207 751
+780 finger 1 205 745
+781 finger 1 up
+760 shot k1d
+770 shot k1e
+785 shot k1f
+800 shot k1g
+860 finger 1 896 412
+863 finger 1 up
+872 shot k1h
+885 shot k1i
+960 shot k1j
+1000 finger 1 1700 500
+1006 finger 1 1500 500
+1012 finger 1 1300 500
+1016 finger 1 up
+1022 shot k1k
+1060 shot k1l

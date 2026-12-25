@@ -1,0 +1,5 @@
+20 load 2
+460 scene 4
+760 shot e2_out
+765 pad right
+785 shot e2_out2

@@ -1,0 +1,21 @@
+<<<<
+static void ring_new(V2 p) { rings[ringN & 3] = {p, ui_in.now, -9, false}; ringN++; ringOn = true; }
+====
+static void ring_new(V2 p) { if (ringOn && ringN && rings[(ringN - 1) & 3].born == ui_in.now) return; rings[ringN & 3] = {p, ui_in.now, -9, false}; ringN++; ringOn = true; }
+>>>>
+<<<<
+  if (!ui_in.down || !ui_page || (pressed_ && !pressWide)) return; for (List* l = nullptr; Reg& r : regs) { (void)l; if (r.list) if (auto q = lists.find((uint32_t)r.list); q != lists.end() && q->second.caught) return; } const Reg* best
+====
+  for (auto& l : lists) if (l.second.seen == turn_ && l.second.caught) return; if (ui_in.down && !pressed_ && aim_) for (const Reg& r : regs) if (holds(r, ui_in.at)) take(r.id, r.b, r.finger); /* what was there in the picture before is gone */ if (!ui_in.down || !ui_page || (pressed_ && !pressWide)) return; const Reg* best
+>>>>
+<<<<
+ if (ui_in.down && !pressed_ && aim_) for (const Reg& r : regs) if (holds(r, ui_in.at)) take(r.id, r.b, r.finger); /* what was there in the picture before is gone */ aim(); touches();
+====
+ aim(); touches();
+>>>>
+<<<<
+static bool holds(const Reg& r, V2 p) { if
+====
+void ui_own(PadState& s) { int n = 0; for (int i = 0; i < s.touches; i++) if (s.tid[i] != lead) { s.tid[n] = s.tid[i]; s.tx[n] = s.tx[i]; s.ty[n] = s.ty[i]; n++; } s.touches = n; }
+static bool holds(const Reg& r, V2 p) { if
+>>>>

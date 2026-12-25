@@ -1,0 +1,133 @@
+20 load 2
+460 state days 12
+462 more garden 1 5 1 0 0 0 2 6 1 0 0 0 4 4 1 0 0 0 1 2 4 0 0 0
+464 more cat 6 1 11 12 3 4 2 1 0 0 0 0 1 0
+470 scene 3
+705 shot panel_000
+708 shot panel_001
+711 shot panel_002
+714 shot panel_003
+717 shot panel_004
+720 finger 1 960 8
+720 shot panel_005
+721 finger 1 960 12
+722 finger 1 960 23
+723 finger 1 960 40
+723 shot panel_006
+724 finger 1 960 63
+725 finger 1 960 90
+726 finger 1 960 119
+726 shot panel_007
+727 finger 1 960 151
+728 finger 1 960 184
+729 finger 1 960 217
+729 shot panel_008
+730 finger 1 960 249
+731 finger 1 960 278
+732 finger 1 960 305
+732 shot panel_009
+733 finger 1 960 328
+734 finger 1 960 345
+735 finger 1 960 356
+735 shot panel_010
+736 finger 1 960 360
+737 finger 1 up
+738 shot panel_011
+741 shot panel_012
+744 shot panel_013
+747 shot panel_014
+750 shot panel_015
+753 shot panel_016
+756 shot panel_017
+759 shot panel_018
+762 shot panel_019
+765 shot panel_020
+768 shot panel_021
+771 shot panel_022
+774 shot panel_023
+777 shot panel_024
+780 finger 1 800 168
+780 shot panel_025
+781 finger 1 798 168
+782 finger 1 794 168
+783 finger 1 787 168
+783 shot panel_026
+784 finger 1 778 168
+785 finger 1 766 168
+786 finger 1 753 168
+786 shot panel_027
+787 finger 1 738 168
+788 finger 1 722 168
+789 finger 1 705 168
+789 shot panel_028
+790 finger 1 687 168
+791 finger 1 669 168
+792 finger 1 650 168
+792 shot panel_029
+793 finger 1 631 168
+794 finger 1 613 168
+795 finger 1 595 168
+795 shot panel_030
+796 finger 1 578 168
+797 finger 1 562 168
+798 finger 1 547 168
+798 shot panel_031
+799 finger 1 534 168
+800 finger 1 522 168
+801 finger 1 513 168
+801 shot panel_032
+802 finger 1 506 168
+803 finger 1 502 168
+804 finger 1 500 168
+804 shot panel_033
+805 finger 1 up
+807 shot panel_034
+810 shot panel_035
+813 shot panel_036
+816 shot panel_037
+819 shot panel_038
+822 shot panel_039
+825 shot panel_040
+828 shot panel_041
+830 finger 1 1628 136
+831 shot panel_042
+833 finger 1 up
+834 shot panel_043
+837 shot panel_044
+840 shot panel_045
+843 shot panel_046
+846 shot panel_047
+849 shot panel_048
+852 shot panel_049
+855 shot panel_050
+858 shot panel_051
+861 shot panel_052
+864 shot panel_053
+867 shot panel_054
+870 finger 1 960 300
+870 shot panel_055
+871 finger 1 960 293
+872 finger 1 960 276
+873 finger 1 960 249
+873 shot panel_056
+874 finger 1 960 216
+875 finger 1 960 179
+876 finger 1 960 141
+876 shot panel_057
+877 finger 1 960 104
+878 finger 1 960 71
+879 finger 1 960 44
+879 shot panel_058
+880 finger 1 960 27
+881 finger 1 960 20
+882 finger 1 up
+882 shot panel_059
+885 shot panel_060
+888 shot panel_061
+891 shot panel_062
+894 shot panel_063
+897 shot panel_064
+900 shot panel_065
+903 shot panel_066
+906 shot panel_067
+909 shot panel_068

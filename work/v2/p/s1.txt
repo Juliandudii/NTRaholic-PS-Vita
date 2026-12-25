@@ -1,0 +1,7 @@
+20 load 2
+460 call story_selecter.select_story story0
+640 shot s1_a
+700 pad ok
+720 shot s1_b
+760 pad ok
+860 shot s1_c

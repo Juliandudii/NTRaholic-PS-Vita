@@ -1,0 +1,8 @@
+20 load 2
+460 scene 1
+760 hide UI
+900 cam -14 12 12
+910 shot w2_a
+911 cam -14 12 12
+930 cam 4 6 9
+940 shot w2_b

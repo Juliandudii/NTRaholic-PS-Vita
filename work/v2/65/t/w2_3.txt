@@ -1,0 +1,11 @@
+20 load 2
+460 state days 12
+470 scene 1
+700 shot s3_street
+720 scene 3
+1000 shot s3_balcony
+1020 scene 5
+1300 pad ok
+1420 pad ok
+1460 pad ok
+1470 shot s3_ride

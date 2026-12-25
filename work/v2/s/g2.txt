@@ -1,0 +1,4 @@
+20 load 2
+470 bot story story0
+556 bot items off
+560 shot g2_small

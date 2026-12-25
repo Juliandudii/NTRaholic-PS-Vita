@@ -1,0 +1,15 @@
+20 load 2
+470 scene 5
+760 finger 1 600 8
+761 finger 1 600 27
+762 finger 1 600 46
+763 finger 1 600 65
+764 finger 1 600 84
+765 finger 1 600 104
+766 finger 1 600 123
+767 finger 1 600 142
+768 finger 1 600 161
+769 finger 1 600 180
+770 finger 1 600 200
+771 finger 1 up
+790 shot e6a

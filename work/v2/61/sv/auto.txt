@@ -1,0 +1,7 @@
+20 load 2
+500 state money 1000
+1900 state money 2000
+3300 state days 13
+4700 state money 3000
+6100 state days 14
+7500 game

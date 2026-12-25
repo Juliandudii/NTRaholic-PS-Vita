@@ -1,0 +1,12 @@
+20 load 2
+470 pad triangle
+520 shot a1_phone
+525 pad down
+540 pad down
+560 shot a1_focus
+570 pad back
+600 pad triangle
+630 finger 1 1720 860
+633 finger 1 up
+670 shot a1_x
+680 bot items off

@@ -1,0 +1,5 @@
+<<<<
+else { windows_tick(); story_tick(dt); apps_tick(); } }
+====
+else { windows_tick(); story_tick(dt); apps_tick(); } life_tick(); }
+>>>>

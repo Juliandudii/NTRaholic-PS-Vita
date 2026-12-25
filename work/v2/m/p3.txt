@@ -1,0 +1,13 @@
+20 load 2
+460 pad start
+490 shot p3a
+500 pad back
+530 scene 5
+700 pad ok
+890 pad ok
+910 pad ok
+922 pad start
+945 shot p3b
+950 pad ok
+980 shot p3c
+1100 shot p3d

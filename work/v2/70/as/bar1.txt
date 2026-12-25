@@ -1,0 +1,42 @@
+20 load 2
+453 state nm_first 1
+454 state time 2
+470 scene 1
+761 hide sprite/out_buildings/ppl
+762 hide sprite/events
+800 cam -8.79 13.77 4
+820 finger 1 960 540
+824 finger 1 up
+826 cam off
+990 hide sprite/izakaya/ppl
+1000 shot a0
+1100 cam -8.233 13.21 3.4
+1110 finger 1 960 540
+1114 finger 1 up
+1116 cam off
+1290 shot a1
+1300 cam -8.79 13.77 4
+1320 finger 1 960 540
+1324 finger 1 up
+1326 cam off
+1490 hide sprite/izakaya/ppl
+1500 shot a2
+1510 scene 2
+1700 hide sprite/real_sprite/chiho_home_ppl
+1720 shot a3
+1730 scene 3
+1900 shot a4
+1910 scene 1
+2100 hide sprite/out_buildings/ppl
+2101 hide sprite/events
+2120 shot a5
+2130 scene 7
+2330 hide Sprite/people
+2331 hide live2d
+2332 hide Storyies
+2333 hide timeline
+2350 shot a6
+2360 scene 2
+2362 scene 3
+2540 shot a7
+2560 quit

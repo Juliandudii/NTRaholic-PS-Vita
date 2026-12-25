@@ -1,0 +1,6 @@
+<<<<
+ // page_front: the page being drawn has the controls; page_has: it is open, in front or below
+====
+ // page_front: the page being drawn has the controls; page_has: it is open, in front or below
+float page_age(); /* seconds since the page being drawn was opened */ float come(float i, float each = .032f, float dur = .3f); void ui_come(float i, V2 from, V2 pivot = {480, 270}, float scale = 1); // come: 0 to 1, how far its i-th part has come in; ui_come: ui_push for that part, from: where it comes from; ends with ui_pop
+>>>>

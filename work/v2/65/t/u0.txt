@@ -1,0 +1,28 @@
+20 load 2
+460 state days 12
+462 state money 900
+480 app music
+540 shot u0a
+560 pad down
+570 pad down
+580 pad down
+600 pad ok
+620 shot u0b
+700 shot u0c
+900 shot u0d
+901 life
+910 pad r
+1000 shot u0e
+1010 pad square
+1040 shot u0f
+1060 pad down
+1066 pad down
+1080 pad ok
+1100 shot u0g
+1110 pad triangle
+1160 shot u0h
+1170 pad triangle
+1190 pad back
+1220 pad back
+1300 life
+1301 music

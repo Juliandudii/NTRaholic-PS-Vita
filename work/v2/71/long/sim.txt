@@ -1,0 +1,5 @@
+only1: exit 0 ticks 16349, refused 0, errors 0, 
+only7: exit 0 ticks 19819, refused 0, errors 1, 
+mix: exit 0 ticks 40181, refused 0, errors 5, 
+only2: exit 0 ticks 33525, refused 0, errors 2, 
+end

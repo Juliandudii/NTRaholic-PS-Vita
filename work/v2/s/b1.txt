@@ -1,0 +1,8 @@
+20 load 2
+470 shot b1_home
+475 pad left
+478 pad -left
+520 finger 1 1200 760
+523 finger 1 up
+640 shot b1_walk
+650 bot items off

@@ -1,0 +1,19 @@
+20 load 2
+470 bot story passenger2
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+520 bot items off
+530 shot s1a
+533 shot s1b
+538 shot s1c
+548 shot s1d
+560 pad down
+566 shot s1e
+570 pad ok
+573 shot s1f
+577 shot s1g
+582 shot s1h
+590 shot s1i
+630 shot s1j

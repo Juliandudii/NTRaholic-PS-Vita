@@ -1,0 +1,11 @@
+20 load 2
+480 state days 13
+540 state days 14
+600 state days 15
+660 state days 16
+720 state days 17
+780 state days 18
+840 state days 19
+1000 apps
+1001 texts
+1400 texts

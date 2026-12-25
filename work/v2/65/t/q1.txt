@@ -1,0 +1,44 @@
+200 pad down
+210 pad down
+220 pad down
+226 pad down
+232 pad ok
+236 shot q1a
+242 shot q1b
+290 shot q1c
+300 pad r
+304 shot q1d
+309 shot q1e
+350 shot q1f
+360 finger 1 1120 600
+361 finger 1 1068 600
+362 finger 1 1016 600
+363 finger 1 964 600
+364 finger 1 912 600
+365 finger 1 860 600
+366 finger 1 808 600
+367 finger 1 756 600
+368 finger 1 704 600
+369 finger 1 652 600
+370 finger 1 600 600
+371 shot q1g
+372 finger 1 up
+376 shot q1h
+410 shot q1i
+420 finger 1 1600 300
+421 finger 1 1575 300
+422 finger 1 1550 300
+423 finger 1 1525 300
+424 finger 1 1500 300
+425 finger 1 1475 300
+426 finger 1 1450 300
+427 finger 1 1425 300
+428 finger 1 1400 300
+429 finger 1 up
+450 shot q1j
+460 finger 1 230 760
+463 finger 1 up
+470 shot q1k
+520 shot q1l
+530 pad r
+600 shot q1m

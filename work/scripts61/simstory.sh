@@ -1,0 +1,4 @@
+#!/bin/bash
+# simstory.sh "<scene> <kind> <name>": one story from start to end on the simulated console with the real vitaGL; one line: finished?, complaints, memory
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; set -- $1; sv=A; [ $2 = replay ] && sv=B; go=""; [ $1 != 2 ] && go="300 scene $1;"; r=zs_$2_$3_$1; T=${T:-500} ./sg.sh $r ${FR:-12000} $S/sv_$sv "20 load 2;${go}450 speed ${SPEED:-6};460 $2 $3;470 quit x" > /dev/null 2>&1; l=simg/$r/log
+echo "$1 $2 $3: $(grep -a "\[bot\] story\|\[bot\] replay" $l | cut -c7-80); refused $(grep -ac REFUSED $l), $(grep -a "exit code\|uncaught" $l | tr '\n' ' ')no place $(grep -ac "\[pictures\]" $l), least graphics memory free $(grep -ao "vitaGL free [0-9]* + [0-9]*" $l | awk '{v=$3+$5; if (!m||v<m) m=v} END {print m+0}') KB, most C++ $(grep -ao "C++ [0-9]* of [0-9]*" $l | awk '{if ($4>m) m=$4} END {print m+0}') KB"; rm -rf simg/$r/ux0

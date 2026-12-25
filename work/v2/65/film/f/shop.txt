@@ -1,0 +1,75 @@
+20 load 2
+440 state days 12
+462 state money 2300
+470 hide All UI/UI/idle_ui/e_shopping/Scroll View/Viewport/Content/weirdo
+492 shot shop_000
+495 shot shop_001
+498 shot shop_002
+500 show All UI/UI/idle_ui/e_shopping
+501 shot shop_003
+504 shot shop_004
+507 shot shop_005
+510 shot shop_006
+513 shot shop_007
+516 shot shop_008
+519 shot shop_009
+522 shot shop_010
+525 shot shop_011
+528 shot shop_012
+531 shot shop_013
+534 shot shop_014
+537 shot shop_015
+540 shot shop_016
+543 shot shop_017
+546 shot shop_018
+549 shot shop_019
+552 shot shop_020
+555 shot shop_021
+558 shot shop_022
+560 finger 1 408 300
+561 shot shop_023
+563 finger 1 up
+564 shot shop_024
+567 shot shop_025
+570 shot shop_026
+573 shot shop_027
+576 shot shop_028
+579 shot shop_029
+582 shot shop_030
+585 shot shop_031
+588 shot shop_032
+591 shot shop_033
+594 shot shop_034
+597 shot shop_035
+600 finger 1 1552 912
+600 shot shop_036
+603 finger 1 up
+603 shot shop_037
+606 shot shop_038
+609 shot shop_039
+612 shot shop_040
+615 shot shop_041
+618 shot shop_042
+621 shot shop_043
+624 shot shop_044
+627 shot shop_045
+630 shot shop_046
+633 shot shop_047
+636 shot shop_048
+639 shot shop_049
+642 shot shop_050
+645 shot shop_051
+648 shot shop_052
+651 shot shop_053
+654 shot shop_054
+657 shot shop_055
+660 shot shop_056
+663 shot shop_057
+666 shot shop_058
+669 shot shop_059
+672 shot shop_060
+675 shot shop_061
+678 shot shop_062
+681 shot shop_063
+684 shot shop_064
+687 shot shop_065

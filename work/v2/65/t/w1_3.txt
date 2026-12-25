@@ -1,0 +1,11 @@
+20 load 2
+460 state days 12
+480 pad triangle
+520 pad r
+560 finger 1 1812 200
+562 finger 1 up
+566 shot s3_grow
+572 shot s3_grow2
+640 shot s3_page
+700 pad back
+740 pad back

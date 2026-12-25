@@ -1,0 +1,4 @@
+#!/bin/bash
+# the engine, the runtime and the test program with the checks for wrong memory use (AddressSanitizer), without graphics; the generated code is taken from the normal build.
+# The memory manager itself is built without them (it writes into memory that is free); with GC_POISON it locks what it collects, and GC_EVERY=<pictures> and GC_ALLOC=<objects> make it collect often
+S=/tmp/claude-0/s/686048721286/scratchpad; cd /home/user/ntraholic-vita-port/port/host && make GEN=$S/gen/cpp OUT=$S/buildasan OPT="-O1 -DGC_POISON" $S/buildasan/r/gc.o 2>&1 | grep -E "error|Error" | cut -c1-260 | sort -u | head; make -j4 GEN=$S/gen/cpp OUT=$S/buildasan NOGL=1 LINK="g++ -fsanitize=address" OPT="-O1 -fsanitize=address -fsanitize-address-use-after-scope" $S/buildasan/ntraholic 2>&1 | grep -E "error|Error|undefined|cannot find" | cut -c1-260 | sort -u | head -30

@@ -1,0 +1,13 @@
+20 load 2
+455 state days 12
+460 more garden 3 12 12 12 80 0 2 3 3 3 30 0 6 24 20 24 60 0 48 7 1 0 0 0
+462 more cat 45 1 3 11 3 0 0 0 0 11 1 0 0 0
+470 scene 3
+760 shot d0_far
+765 finger 1 300 420
+768 finger 1 up
+840 shot d0_box1
+845 pad right
+900 shot d0_box2
+905 pad right
+960 shot d0_box3

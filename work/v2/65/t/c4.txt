@@ -1,0 +1,10 @@
+20 load 2
+470 show All UI/UI/idle_ui/read_book/progress_bar
+480 show All UI/UI/idle_ui/read_book
+500 shot c4a
+510 pad l
+512 shot c4b
+514 shot c4c
+520 pad r
+522 shot c4d
+560 shot c4e

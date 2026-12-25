@@ -1,0 +1,10 @@
+20 load 2
+500 pad start
+504 shot q3a
+508 shot q3b
+514 shot q3c
+560 shot q3d
+570 pad down
+573 shot q3e
+577 shot q3f
+600 shot q3g

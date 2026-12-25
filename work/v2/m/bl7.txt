@@ -1,0 +1,4 @@
+20 load 2
+460 scene 7
+700 treeall pure_black 0
+701 treeall blackmask 0

@@ -1,0 +1,12 @@
+20 load 2
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1360 796
+526 finger 1 up
+580 shot a0
+582 pad down
+600 shot a1
+602 pad ok
+640 shot a2
+642 pad back
+680 shot a3

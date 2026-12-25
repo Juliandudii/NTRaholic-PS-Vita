@@ -1,0 +1,3 @@
+20 load 2
+700 bot hands 3
+9000 quit

@@ -1,0 +1,5 @@
+20 load 2
+470 bot story story0
+530 shot d1_a
+560 shot d1_b
+600 bot items off

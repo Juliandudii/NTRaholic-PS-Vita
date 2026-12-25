@@ -1,0 +1,4 @@
+20 load 2
+440 more seed 12345
+450 fighter .25 .3 4 3 0 1
+60000 quit

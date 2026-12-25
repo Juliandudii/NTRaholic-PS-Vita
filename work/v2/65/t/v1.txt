@@ -1,0 +1,13 @@
+20 load 2
+460 scene 3
+760 life
+770 stick r 0 1
+800 life
+830 stick r 0 0
+850 life
+860 pad +r
+900 pad -r
+910 life
+920 stick r 1 0
+960 stick r 0 0
+990 life

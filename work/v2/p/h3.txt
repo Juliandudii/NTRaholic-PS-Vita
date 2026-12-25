@@ -1,0 +1,22 @@
+20 load 2
+470 pad start
+505 pad up
+515 pad right
+526 pad ok
+535 pad +r
+560 pad -r
+570 pad ok
+573 shot h3a
+640 shot h3b
+760 pad back
+780 power 14
+900 shot h3c
+1050 shot h3d
+1200 shot h3e
+1350 shot h3f
+1360 power 4
+1500 shot h3g
+1650 shot h3h
+1800 shot h3i
+1950 shot h3j
+1960 bot items off

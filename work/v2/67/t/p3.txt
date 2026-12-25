@@ -1,0 +1,13 @@
+20 load 2
+455 state days 12
+456 more garden 3 9 2 80 50 0 5 9 3 60 50 0 6 9 3 90 40 1 1 2 3 4 5 6
+458 more cat 45 1 3 11 3 0 0 0 12 11 1 0 0 0
+470 scene 1
+800 pad +l
+818 pad -l
+900 shot p3_street
+920 scene 3
+1500 shot p3_bal
+1510 pad +l
+1534 pad -l
+1600 shot p3_far

@@ -1,0 +1,16 @@
+20 load 2
+470 show All UI/UI/idle_ui/help_book
+510 shot c3_guide1
+520 pad down
+550 shot c3_guide2
+560 pad down
+590 shot c3_guide3
+600 pad down
+630 shot c3_guide4
+640 pad down
+670 shot c3_guide5
+680 pad down
+690 pad down
+700 pad down
+720 shot c3_guide6
+740 bot items off

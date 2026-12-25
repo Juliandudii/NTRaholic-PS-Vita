@@ -1,0 +1,4 @@
+20 load 2
+450 speed 20
+460 story after_story_2_real
+3000 quit

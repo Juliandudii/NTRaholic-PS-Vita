@@ -1,0 +1,189 @@
+# What the translator leaves to the native runtime ("cut"/"native"), redirects ("alias"), empties ("drop") or lets the native runtime decide about, call by call ("ask").
+# --- parts of the game that the port does not use
+cut Fungus.*
+cut MoonSharp.*
+cut Steamworks.*
+cut SteamManager
+cut SteamRunner
+cut Newtonsoft.*
+cut Unity.Services.*
+cut UnityEngine.Purchasing.*
+cut UnityEngine.Advertisements.*
+cut UnityEngine.Monetization.*
+cut UnityEngine.Analytics.*
+cut UnityEngine.Networking.*
+cut UnityEngine.UIElements.*
+cut UnityEngine.AndroidJ*
+cut UnityEngine.AndroidReflection
+cut UnityEngine.Rendering.UI.*
+cut UnityEngine.Rendering.PostProcessing.*
+# ... except the data of the two effects that are drawn (engine/post.cpp)
+keep UnityEngine.Rendering.PostProcessing.PostProcessProfile
+keep UnityEngine.Rendering.PostProcessing.PostProcessEffectSettings
+keep UnityEngine.Rendering.PostProcessing.Vignette
+keep UnityEngine.Rendering.PostProcessing.ColorGrading
+keep UnityEngine.Rendering.PostProcessing.ParameterOverride
+keep UnityEngine.Rendering.PostProcessing.ParameterOverride`1
+keep UnityEngine.Rendering.PostProcessing.FloatParameter
+keep UnityEngine.Rendering.PostProcessing.IntParameter
+keep UnityEngine.Rendering.PostProcessing.BoolParameter
+keep UnityEngine.Rendering.PostProcessing.ColorParameter
+keep UnityEngine.Rendering.PostProcessing.Vector2Parameter
+keep UnityEngine.Rendering.PostProcessing.Vector4Parameter
+keep UnityEngine.Rendering.PostProcessing.SplineParameter
+keep UnityEngine.Rendering.PostProcessing.TextureParameter
+keep UnityEngine.Rendering.PostProcessing.VignetteModeParameter
+keep UnityEngine.Rendering.PostProcessing.GradingModeParameter
+keep UnityEngine.Rendering.PostProcessing.TonemapperParameter
+keep UnityEngine.Rendering.PostProcessing.Spline
+drop UnityEngine.Rendering.PostProcessing.PostProcessEffectSettings::OnEnable
+drop UnityEngine.Rendering.PostProcessing.PostProcessEffectSettings::OnDisable
+cut UnityEngine.GUI*
+cut UnityEngine.EditorGUI*
+cut UnityEngine.WWW
+cut UnityEngine.Experimental.*
+# --- .NET areas replaced by a small native version
+cut System.RuntimeType
+cut System.Reflection.*
+cut System.Resources.*
+cut System.Diagnostics.*
+cut System.Security.*
+cut System.Threading.*
+cut System.Runtime.Remoting.*
+cut System.Runtime.Serialization.*
+cut System.Runtime.InteropServices.*
+cut System.Net.*
+cut System.Xml.*
+cut System.Data.*
+cut System.Configuration.*
+cut System.ComponentModel.*
+cut System.Linq.Expressions.*
+cut System.Dynamic.*
+cut System.Numerics.*
+cut Mono.*
+cut Microsoft.*
+cut System.AppDomain
+cut System.Environment
+cut System.Console
+cut System.TimeZoneInfo
+cut System.TimeZone
+cut System.GC
+cut System.NumberFormatter
+cut System.IO.File
+cut System.IO.FileStream
+cut System.IO.Directory
+cut System.IO.MonoIO*
+cut System.DateTimeParse
+cut System.DateTimeFormat
+native System.Double::ToString
+native System.Single::ToString
+native System.Buffer::Memcpy
+native System.Buffer::Memmove
+native System.String::wstrcpy
+native System.Array::Clear
+native System.Text.EncodingHelper::GetDefaultEncoding
+alias System.Globalization.CultureInfo::get_CurrentCulture = System.Globalization.CultureInfo::get_InvariantCulture
+alias System.Globalization.CultureInfo::get_CurrentUICulture = System.Globalization.CultureInfo::get_InvariantCulture
+native System.Globalization.CultureInfo::CreateSpecificCulture
+native System.Globalization.CultureInfo::GetCultureInfo
+drop System.Globalization.CultureInfo::set_CurrentCulture
+drop System.Globalization.CultureInfo::set_CurrentUICulture
+cut System.Globalization.CompareInfo
+native System.Environment::GetResourceString
+# --- saves: same content as the PC game, written by a small native serializer
+native save_system::Save
+native save_system::Load
+native save_system::Save_user_settings
+native save_system::Load_user_settings
+drop save_system::.cctor
+# --- never go online
+drop login_button::click
+drop I2.Loc.LanguageSourceData::Import_Google
+drop I2.Loc.LanguageSourceData::Import_Google_FromCache
+drop I2.Loc.LanguageSourceData::Import_Google_Result
+drop I2.Loc.LocalizationManager::AutoLoadGlobalParamManagers
+drop I2.Loc.I2BasePersistentStorage::LoadFile
+drop I2.Loc.I2BasePersistentStorage::SaveFile
+drop I2.Loc.I2BasePersistentStorage::HasFile
+drop I2.Loc.I2BasePersistentStorage::DeleteFile
+drop I2.Loc.LocalizeTarget_UnityStandard_TextMesh::AutoRegister
+drop I2.Loc.LocalizeTarget_UnityStandard_VideoPlayer::AutoRegister
+drop I2.Loc.LocalizeTarget_UnityStandard_MeshRenderer::AutoRegister
+drop I2.Loc.LocalizeTarget_UnityStandard_GUIText::AutoRegister
+drop I2.Loc.LocalizeTarget_UnityStandard_GUITexture::AutoRegister
+drop UnityEngine.Application::OpenURL
+cut Ua2CoreInitializeCallback
+native UnityEngine.TextAsset::get_text
+# --- editor or debug helpers
+drop Cinemachine.CinemachineBrain::OnGuiHandler
+drop Live2D.Cubism.Core.CubismModel::RegisterCallbackFunction
+cut UnityEngine.Debug
+cut UnityEngine.DebugLogHandler
+cut UnityEngine.Rendering.*
+keep UnityEngine.Rendering.RenderTargetIdentifier
+keep UnityEngine.Rendering.SphericalHarmonicsL2
+# --- UnityEvents: listeners stored in scenes are looked up in the translator's method table instead of through reflection
+native UnityEngine.Events.UnityEventBase::FindMethod
+native UnityEngine.Events.PersistentCall::GetObjectCall
+native System.Delegate::CreateDelegate
+native System.Delegate::get_Method
+# --- Live2D: the engine evaluates and draws the parts of a model itself; parameters, physics and fades stay in C#
+drop Live2D.Cubism.Rendering.CubismRenderController::TryInitializeRenderers
+drop Live2D.Cubism.Rendering.CubismRenderController::OnDynamicDrawableData
+drop Live2D.Cubism.Core.CubismDynamicDrawableData::CreateData
+drop Live2D.Cubism.Core.ArrayExtensionMethods::ReadFrom(Live2D.Cubism.Core.CubismDynamicDrawableData[],Live2D.Cubism.Core.Unmanaged.CubismUnmanagedModel)
+drop Live2D.Cubism.Core.Unmanaged.CubismUnmanagedDrawables::.ctor
+# a model is read where its file already is in memory, instead of from a second copy (live2d.cpp)
+native Live2D.Cubism.Core.Unmanaged.CubismUnmanagedMoc::.ctor
+# a figure can already be made ready when it is switched on (live2d.cpp)
+native Live2D.Cubism.Core.Unmanaged.CubismUnmanagedMemory::Allocate
+native Live2D.Cubism.Core.Unmanaged.CubismUnmanagedMemory::Deallocate
+# the original compares a new copy of every name
+native Live2D.Cubism.Core.ArrayExtensionMethods::FindById
+# --- figures whose shape is a JSON text: its numbers are read in place (runtime/fmt.cpp)
+native SharpJson.Lexer::ParseFloatNumber
+# --- DOTween looks for its path helper by name in all assemblies; the game has no path tweens
+drop DG.Tweening.Core.DOTweenUtils::GetLooseScriptType
+# --- the settings row for the window size sets the speed of the pointer instead (tailor.cpp)
+# play time: counted by the port itself, there is no Steam (engine/app.cpp)
+native SteamHelper::GetTotalPlayTimeMinutes
+native SteamHelper::IncrementTotalPlayTime
+native resolution::Update
+native resolution::left
+native resolution::right
+native resolution::change
+# shapes and letters of the interface are made when they are about to be drawn, not for parts that nobody can see (engine/ui.cpp)
+ask UnityEngine.UI.Graphic::UpdateGeometry = ui_shape_wanted
+ask UnityEngine.UI.Graphic::UpdateMaterial = ui_material_wanted
+ask UnityEngine.UI.Graphic::SetVerticesDirty = ui_shape_later
+ask UnityEngine.UI.Graphic::SetMaterialDirty = ui_material_later
+ask TMPro.TextMeshProUGUI::Rebuild = ui_text_later
+# searches that every part of a menu makes when it is switched on: the usual answer comes without lists (engine/ui.cpp)
+native UnityEngine.UI.Graphic::CacheCanvas
+native UnityEngine.UI.MaskUtilities::FindRootSortOverrideCanvas
+# shapes with an outline or a shadow, and handing a finished shape over: the same corners without copying each of them ten times (ui.cpp)
+native UnityEngine.UI.Shadow::ModifyMesh
+native UnityEngine.UI.Outline::ModifyMesh
+native UnityEngine.UI.VertexHelper::FillMesh
+native UnityEngine.UI.Text::OnPopulateMesh
+native UnityEngine.UI.Text::get_cachedTextGenerator
+native UnityEngine.UI.Text::get_cachedTextGeneratorForLayout
+ask UnityEngine.UI.MaskUtilities::GetStencilDepth = ui_mask_above
+ask UnityEngine.UI.LayoutRebuilder::MarkLayoutForRebuild = ui_layout_wanted
+ask UnityEngine.UI.MaskUtilities::GetRectMaskForClippable = ui_clip_above
+native story_scripter::FindObject
+native play_back_controller::FindObject
+# a story or a replay begins: its pictures are brought to memory before the black screen opens (engine/tailor.cpp)
+# what the port keeps in a save besides the game's state follows the game: loaded and forgotten together with it (engine/app.cpp)
+ask CharacterStats::load = more_load
+ask CharacterStats::reset = more_reset
+ask story_selecter::select_story = story_named
+ask play_back_selector::select_story = replay_named
+# a story's text is taken apart before the story opens, see story_ahead in engine/tailor.cpp
+native Ink.Runtime.SimpleJson::TextToDictionary
+ask flappy_bird_control::OnTriggerEnter2D = ride_hit
+# faults of the original that players ran into (engine/fixes.cpp)
+ask scene_manager::auto_save = day_saved
+ask ryoukan_story_trigger::Update = trip_event
+ask enemy_ai::Update = foe_moves
+ask enemy_shoot::CreateEnemeyBullet = foe_shoots

@@ -1,0 +1,5 @@
+<<<<
+  const bool pops = in < 1 || page_age() < 1.2f; const float tick
+====
+  const bool pops = phone_from > 559 && !page_leaving() && (in < 1 || page_age() < 1.2f); /* one that a finger has pulled up shows them already */ const float tick
+>>>>

@@ -1,0 +1,15 @@
+20 load 2
+460 state days 12
+500 app arcade
+900 pad down
+910 pad down
+940 pad ok
+1300 shot p2_1300
+1900 shot p2_1900
+2500 shot p2_2500
+3100 shot p2_3100
+4000 shot p2_4000
+5000 shot p2_5000
+6000 shot p2_6000
+7000 shot p2_7000
+9000 shot p2_9000

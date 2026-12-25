@@ -1,0 +1,31 @@
+20 load 2
+450 bot speed 6
+460 scene 1
+790 bot story passenger6_ex
+1150 bot story test
+1510 scene 7
+1840 bot story male_onsen_uncle4
+2200 bot story male_onsen_uncle5
+2560 scene 2
+2890 bot story lilith_greeting3
+3250 bot story shota_dinner_talk1
+3610 pad triangle
+3680 pad back
+3750 pad start
+3820 pad back
+3890 scene 3
+4220 scene 1
+4550 bot story passenger6_ex
+4910 bot story test
+5270 scene 7
+5600 bot story male_onsen_uncle4
+5960 bot story male_onsen_uncle5
+6320 scene 2
+6650 bot story lilith_greeting3
+7010 bot story shota_dinner_talk1
+7370 pad triangle
+7440 pad back
+7510 pad start
+7580 pad back
+7650 scene 3
+7980 quit

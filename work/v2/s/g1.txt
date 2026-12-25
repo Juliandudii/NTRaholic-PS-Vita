@@ -1,0 +1,5 @@
+20 load 2
+470 bot story story0
+530 pad l
+550 shot g1_log
+555 pad back

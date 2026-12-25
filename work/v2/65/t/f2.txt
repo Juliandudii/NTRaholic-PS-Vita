@@ -1,0 +1,7 @@
+20 load 2
+470 scene 7
+760 hide Sprite/people
+800 shot f2a
+820 state sperm 40
+824 shot f2b
+880 shot f2c

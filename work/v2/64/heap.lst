@@ -1,0 +1,8 @@
+home|20 load 2
+walk|20 load 2;400 walktest
+phone|20 load 2;480 pad triangle
+street|20 load 2;460 scene 1
+spring|20 load 2;460 scene 7
+battle|20 load 2;460 scene 6
+handsA|20 load 2;400 hands 7
+handsS|20 load 2;460 scene 7;700 hands 8

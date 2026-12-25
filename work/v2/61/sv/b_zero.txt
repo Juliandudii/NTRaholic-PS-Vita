@@ -1,0 +1,9 @@
+100 shot b_zero0
+110 finger 1 112 530
+116 finger 1 up
+170 shot b_zero2
+180 finger 1 1400 620
+186 finger 1 up
+210 shot b_zero1
+220 load 2
+700 game

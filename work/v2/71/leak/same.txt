@@ -1,0 +1,52 @@
+20 load 2
+450 bot speed 6
+457 mem
+460 bot replay replay_hs4
+936 mem
+939 bot replay replay_hs4
+1415 mem
+1418 bot replay replay_hs4
+1894 mem
+1897 bot replay replay_hs4
+2373 mem
+2376 bot replay replay_hs4
+2852 mem
+2855 bot replay replay_hs4
+3331 mem
+3334 bot replay replay_hs4
+3810 mem
+3813 bot replay replay_hs4
+4289 mem
+4292 bot replay replay_hs4
+4768 mem
+4771 bot replay replay_hs4
+5247 mem
+5250 bot replay replay_hs4
+5726 mem
+5729 bot replay replay_hs4
+6205 mem
+6208 bot replay replay_hs4
+6684 mem
+6687 bot replay replay_hs4
+7163 mem
+7166 bot replay replay_hs4
+7642 mem
+7645 bot replay replay_hs4
+8121 mem
+8124 bot replay replay_hs4
+8600 mem
+8603 bot replay replay_hs4
+9079 mem
+9082 bot replay replay_hs4
+9558 mem
+9561 bot replay replay_hs4
+10037 mem
+10040 bot replay replay_hs4
+10516 mem
+10519 bot replay replay_hs4
+10995 mem
+10998 bot replay replay_hs4
+11474 mem
+11477 bot replay replay_hs4
+11953 mem
+11961 quit

@@ -1,0 +1,5 @@
+20 load 2
+440 state time 2
+460 scene 2
+800 music
+1000 music

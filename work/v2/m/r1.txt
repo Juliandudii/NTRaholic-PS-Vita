@@ -1,0 +1,13 @@
+20 load 2
+460 scene 5
+600 shot r1a
+605 spots
+610 finger 1 960 540
+613 finger 1 up
+640 shot r1b
+660 finger 1 400 540
+663 finger 1 up
+690 finger 1 1500 540
+693 finger 1 up
+700 shot r1c
+760 shot r1d

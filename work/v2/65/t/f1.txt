@@ -1,0 +1,17 @@
+20 load 2
+462 state best_run 230
+470 scene 5
+800 pad ok
+1010 pad ok
+1020 ride 10 20
+1021 shot f1a
+1025 shot f1b
+1040 pad ok
+1050 shot f1c
+1060 ride 11 78.7
+1063 shot f1d
+1075 shot f1e
+1083 pad ok
+1100 shot f1f
+1120 ride 12 81.2
+1126 shot f1g

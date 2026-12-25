@@ -1,0 +1,21 @@
+20 load 2
+460 state days 12
+500 app arcade
+560 pad down
+640 pad ok
+660 shot a1a
+700 pad up
+740 pad right
+780 pad down
+820 pad left
+860 pad down
+900 pad right
+940 pad up
+980 pad right
+760 shot a1b
+900 shot a1c
+1000 shot a1d
+1010 pad back
+1050 shot a1e
+1060 pad ok
+1100 shot a1f

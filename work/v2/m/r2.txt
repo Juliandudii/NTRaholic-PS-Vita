@@ -1,0 +1,12 @@
+20 load 2
+460 scene 5
+600 pad ok
+603 finger 1 1708 570
+606 finger 1 up
+640 shot r2a
+700 shot r2b
+760 shot r2c
+820 shot r2d
+900 shot r2e
+1100 shot r2f
+1102 treeall Canvas 3

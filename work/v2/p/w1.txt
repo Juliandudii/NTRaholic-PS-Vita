@@ -1,0 +1,9 @@
+20 load 2
+460 hide sprite/real_sprite/chiho_home_ppl
+460 hide sprite/real_sprite/events/idle_ppl
+460 hide sprite/real_sprite/chiho_home
+460 hide All UI
+760 cam -8 0 7
+770 shot w1_a
+771 cam 4 0 7
+780 shot w1_b

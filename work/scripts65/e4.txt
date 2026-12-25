@@ -1,0 +1,5 @@
+<<<<
+padSt.tx[padSt.touches] = fingerAt[k][0]; padSt.ty[padSt.touches++] = fingerAt[k][1]; } } }
+====
+padSt.tid[padSt.touches] = k + 1; padSt.tx[padSt.touches] = fingerAt[k][0]; padSt.ty[padSt.touches++] = fingerAt[k][1]; } } }
+>>>>

@@ -1,0 +1,3 @@
+20 load 2
+460 call story_selecter.select_story story1_1
+700 tree Storyies 6

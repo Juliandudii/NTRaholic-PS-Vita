@@ -1,0 +1,7 @@
+20 load 2
+460 scene 4
+705 click 960 500
+708 up
+740 click 200 100
+743 up
+760 treeall error_msg 1

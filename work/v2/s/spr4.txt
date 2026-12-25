@@ -1,0 +1,30 @@
+Canvas/background/chiho_open_door/answer_total/Have_a_chat_inside	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/chiho_open_door/answer_total/Leave	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/gym_or_not/progress_bar/bar/1	1	sprite resources.assets:5514	texture resources.assets:296	2048x463
+Canvas/background/buttons/morning/Gym/blackbottom	black_bottom	sprite resources.assets:6972	texture resources.assets:1826	494x982
+Canvas/background/chiho_open_door/answer_total/collect_rent	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/go back home	exit_choice	sprite resources.assets:7583	texture resources.assets:2462	106x106
+Canvas/background/gym_or_not/progress_bar	1	sprite resources.assets:7882	texture resources.assets:2769	100x100
+Canvas/background/gym_or_not/progress_bar	2	sprite resources.assets:7459	texture resources.assets:2334	100x100
+Canvas/background/gym_or_not/progress_bar	mouse2	sprite resources.assets:5660	texture resources.assets:452	1100x1100
+Canvas/background/gym_or_not/progress_bar	mouse3	sprite resources.assets:7174	texture resources.assets:2034	1100x1100
+Canvas/background/buttons/morning/Chiho_home	choose	sprite resources.assets:8128	texture resources.assets:3027	494x982
+Canvas/background/buttons/morning/Gym/content	5	sprite resources.assets:8441	texture resources.assets:3353	468x956
+Canvas/background/gym_or_not/progress_bar/bar/3	3	sprite resources.assets:6810	texture resources.assets:1657	2048x463
+Canvas/background/gym_or_not/progress_bar/bar/2	2	sprite resources.assets:7945	texture resources.assets:2834	2048x463
+Canvas/background/work_or_not/no	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/work_or_not/question_frame	question	sprite resources.assets:5337	texture resources.assets:112	976x128
+Canvas/background/Get_Pay/answer_total/pay_window	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/work_or_not/yes	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/buttons/morning/Casual Jobs	work_arvo	sprite resources.assets:6129	texture resources.assets:945	468x956
+Canvas/background/buttons/morning/Casual Jobs	work_morning	sprite resources.assets:7594	texture resources.assets:2473	468x956
+Canvas/background/buttons/morning/Casual Jobs	choose	sprite resources.assets:8128	texture resources.assets:3027	494x982
+Canvas/background/gym_or_not/progress_bar/mouse	mouse	sprite resources.assets:6002	texture resources.assets:815	1100x1100
+Canvas/background/buttons/morning/Chiho_home/blackbottom	black_bottom	sprite resources.assets:6972	texture resources.assets:1826	494x982
+Canvas/background/gym_or_not/progress_bar/profile_icon	1	sprite resources.assets:7882	texture resources.assets:2769	100x100
+Canvas/background/buttons/morning/Gym	choose	sprite resources.assets:8128	texture resources.assets:3027	494x982
+Canvas/background/buttons/morning/Casual Jobs/content	work_morning	sprite resources.assets:7594	texture resources.assets:2473	468x956
+Canvas/background/buttons/morning/Casual Jobs/blackbottom	black_bottom	sprite resources.assets:6972	texture resources.assets:1826	494x982
+Canvas/background/chiho_open_door/answer_total/install_spycam	answer	sprite resources.assets:5405	texture resources.assets:181	478x87
+Canvas/background/buttons/morning/Chiho_home/content	home	sprite resources.assets:7053	texture resources.assets:1909	468x956
+Canvas/background/chiho_open_door/question_total/question_frame	question_left	sprite resources.assets:7962	texture resources.assets:2852	1002x134

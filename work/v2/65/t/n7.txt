@@ -1,0 +1,7 @@
+20 load 2
+470 scene 5
+800 pad ok
+920 pad ok
+950 pad ok
+1100 music
+1300 music

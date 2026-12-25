@@ -1,0 +1,4 @@
+20 load 2
+460 scene 7
+900 spots
+905 quit

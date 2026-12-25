@@ -1,0 +1,10 @@
+20 load 2
+470 bot chat chiho_msg_0
+540 shot i0a
+560 shot i0b
+580 shot i0c
+620 shot i0d
+680 shot i0e
+760 shot i0f
+800 pad back
+806 shot i0g

@@ -1,0 +1,23 @@
+title|150|210|sv_A|
+settings|200|250|sv_A|100 pad down;110 pad down;120 pad down;130 pad ok
+home|560|620|sv_A|20 load 2
+walk|560|640|sv_A|20 load 2;480 stick l 0.6 0.6
+phone|560|600|sv_A|20 load 2;480 pad triangle
+night|560|620|sv_N2|20 load 2
+midnight|560|620|sv_N3|20 load 2
+street|760|820|sv_A|20 load 2;460 scene 1
+balcony|760|820|sv_A|20 load 2;460 scene 3
+switch|760|820|sv_A|20 load 2;460 scene 4
+ride|760|860|sv_A|20 load 2;460 scene 5;700 pad ok
+battle|760|860|sv_A|20 load 2;460 scene 6;700 pad ok
+spring|760|820|sv_A|20 load 2;460 scene 7
+story0|600|700|sv_A|20 load 2;480 story story0
+chat|700|800|sv_A|20 load 2;480 chat 1
+h_story9|2930|3050|sv_A|20 load 2;450 speed 20;460 story story9
+h_story6|470|700|sv_A|20 load 2;450 speed 20;460 story story6
+h_night5|1150|1330|sv_A|20 load 2;300 scene 1;450 speed 20;460 story night_market_story5
+h_reward|2490|2590|sv_A|20 load 2;450 speed 20;460 story lilith_reward
+h_spring4|1470|1560|sv_A|20 load 2;300 scene 7;450 speed 20;460 story hot_spring_story4
+h_story4|2500|2600|sv_A|20 load 2;450 speed 20;460 story story4
+h_onsen1|880|960|sv_A|20 load 2;450 speed 20;460 story shota_pov_onsen1
+h_story8|3720|3820|sv_A|20 load 2;450 speed 20;460 story story8

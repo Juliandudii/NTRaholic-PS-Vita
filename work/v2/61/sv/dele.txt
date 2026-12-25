@@ -1,0 +1,32 @@
+20 load 2
+462 state money 222
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1360 796
+526 finger 1 up
+560 finger 1 1540 368
+566 finger 1 up
+590 finger 1 726 864
+596 finger 1 up
+616 shot d0
+620 finger 1 656 680
+626 finger 1 up
+660 shot d1
+670 finger 1 914 864
+676 finger 1 up
+696 shot d2
+700 finger 1 656 680
+706 finger 1 up
+740 shot d3
+750 finger 1 726 864
+756 finger 1 up
+780 finger 1 656 680
+786 finger 1 up
+820 finger 1 420 864
+826 finger 1 up
+870 shot d4
+880 finger 1 914 864
+886 finger 1 up
+910 finger 1 656 680
+916 finger 1 up
+950 shot d5

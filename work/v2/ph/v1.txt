@@ -1,0 +1,4 @@
+20 load 2
+470 treeall idle_ui 4
+475 treeall save 6
+480 bot items off

@@ -1,0 +1,5 @@
+20 load 2
+460 scene 4
+900 shot switch
+910 pad triangle
+940 shot switch2

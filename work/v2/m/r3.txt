@@ -1,0 +1,21 @@
+20 load 2
+460 scene 5
+600 shot r3a
+602 pad ok
+640 shot r3b
+660 shot r3c
+760 shot r3d
+800 finger 1 700 500
+802 finger 1 up
+815 finger 1 700 500
+817 finger 1 up
+822 shot r3e
+826 finger 1 1776 924
+832 shot r3f
+836 finger 1 up
+840 finger 1 1556 976
+843 finger 1 up
+846 shot r3g
+848 finger 1 1776 924
+852 finger 1 up
+1300 shot r3h

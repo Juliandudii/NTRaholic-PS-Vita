@@ -1,0 +1,12 @@
+20 load 2
+460 scene 3
+700 shot k1a
+705 pad l
+720 stick r 0.6 0
+760 stick r 0 0
+770 shot k1b
+780 finger 1 108 972
+784 shot k1c
+786 finger 1 up
+860 shot k1d
+1000 where

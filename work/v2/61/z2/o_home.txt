@@ -1,0 +1,5 @@
+20 load 2
+492 zoom 18
+584 zoom 3
+676 zoom 9
+900 texts

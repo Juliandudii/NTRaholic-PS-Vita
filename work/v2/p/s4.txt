@@ -1,0 +1,23 @@
+20 load 2
+460 call story_selecter.select_story night_market_story1
+620 finger 1 500 300
+622 finger 1 up
+640 finger 1 500 300
+642 finger 1 up
+700 finger 1 1632 768
+703 finger 1 up
+708 shot s4_a
+900 finger 1 1744 768
+903 finger 1 up
+906 shot s4_b
+930 finger 1 700 200
+933 finger 1 up
+960 finger 1 1856 768
+963 finger 1 up
+990 shot s4_c
+1000 finger 1 700 200
+1003 finger 1 up
+1020 finger 1 700 200
+1040 finger 1 700 500
+1050 finger 1 up
+1090 shot s4_d

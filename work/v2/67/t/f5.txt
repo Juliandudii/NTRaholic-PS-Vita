@@ -1,0 +1,8 @@
+20 load 2
+455 state days 13
+470 app trophies
+530 pad back
+560 shot f5_a
+600 app gear
+650 pad back
+690 shot f5_b

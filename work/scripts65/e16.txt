@@ -1,0 +1,7 @@
+<<<<
+enum { BL_MOVE, BL_OK, BL_BACK, BL_NO, BL_SAVE, BL_TICK, BL_SHUTTER, BL_COUNT, BLIPS }; void audio_blip(int kind, float vol);
+====
+enum { BL_MOVE, BL_OK, BL_BACK, BL_NO, BL_SAVE, BL_TICK, BL_SHUTTER, BL_COUNT, BL_COIN, BL_POP, BL_LAND, BL_GOOD, BL_OVER, BL_FAN, BL_MEW, BL_WATER, BL_RUB, BL_CRANK, BLIPS }; void audio_blip(int kind, float vol, float pitch = 1);
+void audio_rain(float level, float bright); void audio_thunder(float power); void audio_purr(float level); // calculated while they last; bright: 1 outside, less behind a window
+bool audio_track(int64_t pid); int64_t audio_track_now(); /* music of the player's own choice in place of the game's, 0: none */ bool audio_music(); /* the game itself plays music now */
+>>>>

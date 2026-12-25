@@ -1,0 +1,12 @@
+20 load 2
+470 pad triangle
+500 pad down
+512 pad down
+524 pad down
+536 pad ok
+580 shot q1_list
+585 pad down
+600 pad ok
+640 shot q1_over
+645 pad back
+690 shot q1_after

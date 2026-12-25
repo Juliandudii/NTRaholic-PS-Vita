@@ -1,0 +1,7 @@
+#!/bin/bash
+# links the console program's own object files and the real vitaGL with the simulated console and its stand-in graphics chip into $S/simgp/ntraholic (run simv.sh first for the bot)
+S=/tmp/claude-0/s/686048721286/scratchpad; export PATH=/usr/local/vitasdk/bin:$PATH; mkdir -p $S/simgp/o; P=/home/user/ntraholic-vita-port/port; F="-mthumb -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard"
+python3 -I $P/sim/shaders_cpu.py $P $S/simgp/shaders_cpu.inc
+(arm-vita-eabi-gcc -c -O1 -g1 $F -DREAL_GL -fno-builtin -fno-tree-loop-distribute-patterns -w -o $S/simgp/o/sim.o $P/sim/sim.c 2>&1 | grep -E "error|Error" -A3 | head -30) & (arm-vita-eabi-g++ -c -std=gnu++20 -O2 -ffast-math -fno-finite-math-only -g1 $F -fno-exceptions -fno-strict-aliasing -w -I$S/simg -o $S/simgp/o/simgxm.o $P/sim/simgxm.cpp 2>&1 | grep -E "error|Error" -A3 | cut -c1-260 | head -${N:-40}) & wait
+cd $S/vbuild && arm-vita-eabi-g++ $F -Wl,--gc-sections -Wl,-e,sim_start -Wl,-u,sim_start -o $S/simgp/ntraholic $S/simgp/o/sim.o $S/simgp/o/simgxm.o $S/simv/o/bot.o $S/simv/o/simbot.o $(find CMakeFiles/ntraholic.dir -name "*.obj" | sort) -Wl,--start-group -lvitaGL -lvitashark -lSceShaccCgExt -lmathneon -lvorbisfile -lvorbis -logg -lfreetype -lpng -lbz2 -lz -lm -Wl,--end-group 2>&1 | grep -E "error|undefined|multiple" | cut -c1-250 | sort -u | head -20
+arm-vita-eabi-readelf -SW $S/simgp/ntraholic | grep -o "vitalink[^ ]*" | sort -u | tr '\n' ' '

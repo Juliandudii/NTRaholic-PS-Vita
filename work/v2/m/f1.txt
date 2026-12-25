@@ -1,0 +1,98 @@
+20 load 2
+460 scene 6
+700 roots
+720 game
+732 game
+740 finger 1 1500 700
+744 game
+756 game
+768 game
+780 game
+792 game
+801 finger 1 1506 696
+802 finger 1 1512 692
+803 finger 1 1518 688
+804 game
+804 finger 1 1524 684
+805 finger 1 1530 680
+806 finger 1 1536 676
+807 finger 1 1542 672
+808 finger 1 1548 668
+809 finger 1 1554 664
+810 finger 1 1560 660
+811 finger 1 1566 656
+812 finger 1 1572 652
+813 finger 1 1578 648
+814 finger 1 1584 644
+815 finger 1 1590 640
+816 game
+816 finger 1 1596 636
+817 finger 1 1602 632
+818 finger 1 1608 628
+819 finger 1 1614 624
+820 finger 1 1620 620
+821 finger 1 1626 616
+822 finger 1 1632 612
+823 finger 1 1638 608
+824 finger 1 1644 604
+825 finger 1 1650 600
+826 finger 1 1656 596
+827 finger 1 1662 592
+828 game
+828 finger 1 1668 588
+829 finger 1 1674 584
+840 game
+852 game
+864 game
+870 finger 1 up
+876 game
+888 game
+900 game
+900 stick l 0.5 0
+912 game
+924 game
+936 game
+940 stick l 0 0
+948 game
+950 pad +r
+960 game
+972 game
+980 pad -r
+984 game
+996 game
+1008 game
+1020 game
+1032 game
+1044 game
+1056 game
+1068 game
+1080 game
+1092 game
+1104 game
+1116 game
+1128 game
+1140 game
+1152 game
+1164 game
+1176 game
+1188 game
+1200 game
+1212 game
+1224 game
+1236 game
+1248 game
+1260 game
+1272 game
+1284 game
+1296 game
+1308 game
+1320 game
+1332 game
+1344 game
+1356 game
+1368 game
+1380 game
+1392 game
+1404 game
+1416 game
+1428 game

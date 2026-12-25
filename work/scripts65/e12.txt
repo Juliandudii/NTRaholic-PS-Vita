@@ -1,0 +1,6 @@
+<<<<
+void page_tips(float), page_shares(float);
+====
+void phone_open(float up = 0); void phone_peek(); extern float phone_up; // phone.cpp; open: it comes up from that far; peek: a finger lifts it out of its corner
+void page_tips(float), page_shares(float);
+>>>>

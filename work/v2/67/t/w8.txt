@@ -1,0 +1,8 @@
+20 load 2
+470 scene 3
+760 shot w8_a
+770 scene 1
+990 shot w8_b
+1000 state time 2
+1010 scene 3
+1290 shot w8_c

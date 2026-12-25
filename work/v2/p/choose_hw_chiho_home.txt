@@ -1,0 +1,6 @@
+20 load 2
+460 show All UI/UI/idle_ui/choose_hw_chiho_home
+500 pad right
+520 shot choose_hw_chiho_home
+525 pad back
+560 shot choose_hw_chiho_home_b

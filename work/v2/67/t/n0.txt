@@ -1,0 +1,35 @@
+20 load 2
+455 state days 13
+457 more seed 12345
+458 more capsule 1 2 1 1 1 1 3 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 14 2 1 0 0 0
+459 more gear 1 0 2 0 0 1 1 0
+470 app weather
+520 shot n0_weather
+525 pad back
+560 app tasks
+610 shot n0_tasks
+615 pad back
+650 app trophies
+700 shot n0_trophies
+705 pad back
+740 app gear
+790 shot n0_gear
+795 pad back
+830 app bank
+880 shot n0_bank
+885 pad back
+920 app arcade
+970 shot n0_arcade
+975 pad back
+1010 app capsule
+1060 shot n0_capsule
+1065 pad back
+1100 app lucky
+1150 shot n0_lucky
+1152 pad ok
+1165 pad square
+1182 pad back
+1200 app music
+1215 pad down
+1222 pad ok
+1262 shot n0_music

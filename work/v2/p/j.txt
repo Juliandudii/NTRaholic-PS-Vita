@@ -1,0 +1,5 @@
+20 load 2
+460 pad triangle
+480 pad ok
+900 tree chiho_idle 3
+910 boxes

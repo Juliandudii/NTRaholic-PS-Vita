@@ -1,0 +1,11 @@
+20 load 2
+470 scene 1
+476 shot w1_a
+482 shot w1_b
+488 shot w1_c
+494 shot w1_d
+502 shot w1_e
+510 shot w1_f
+518 shot w1_g
+526 shot w1_h
+640 where

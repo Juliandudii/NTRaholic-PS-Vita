@@ -1,0 +1,19 @@
+20 load 2
+470 pad start
+500 shot h1a
+505 pad up
+515 pad right
+525 shot h1b
+526 pad ok
+560 shot h1c
+565 pad +r
+600 pad -r
+605 stick l 0.8 0.5
+640 stick l 0 0
+650 shot h1d
+655 pad ok
+657 shot h1e
+700 shot h1f
+760 pad back
+800 shot h1g
+810 bot items on

@@ -1,0 +1,14 @@
+20 load 2
+470 show All UI/UI/idle_ui/help_book
+600 shot g0
+610 pad down
+680 shot g1
+690 pad down
+760 shot g2
+770 pad down
+840 shot g3
+850 pad down
+920 shot g4
+930 pad down
+1000 shot g5
+1010 quit

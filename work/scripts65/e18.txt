@@ -1,0 +1,21 @@
+<<<<
+static VoiceP said; bool audio_saying(int e)
+====
+static VoiceP track; static int64_t trackPid; int64_t audio_track_now() { return track && !track->done && !track->stop ? trackPid : 0; } // the player's own choice of music
+bool audio_track(int64_t pid) { if (pid && audio_track_now() == pid) return true; if (track) track->stop = true; track = nullptr; trackOn = false; trackPid = pid; if (!pid) return true; int e = -1; for (size_t i = 0; i < snd.size(); i++) if (snd[i].pid == pid && snd[i].rate && snd[i].frames / snd[i].rate >= 12) e = (int)i; if (e < 0) return false; VoiceP v(new Voice(e)); v->own = v->music = true; v->loop = true; track = v; trackOn = true; Lock k(mu); voices.push_back(v); return true; }
+bool audio_music() { Lock k(mu); for (auto& v : voices) if (v->music && !v->own && !v->done && !v->stop && !v->paused && v->vol > .01f) return true; return false; }
+#ifndef __vita__
+void audio_log() { Lock k(mu); for (auto& v : voices) if (v->music && !v->done) LOG("[music] sound %d, number %lld, %u s, volume %.2f%s", v->e, (long long)snd[v->e].pid, snd[v->e].frames / std::max(1u, snd[v->e].rate), (double)(float)v->vol, v->own ? ", own choice" : ""); }
+#endif
+static VoiceP said; bool audio_saying(int e)
+>>>>
+<<<<
+float g = still1 ? 0 : v.vol * master * (v.music ? musicVol : effectVol),
+====
+float g = still1 || (v.music && !v.own && trackOn) ? 0 : v.vol * master * (v.music ? musicVol : effectVol),
+>>>>
+<<<<
+static std::atomic<bool> hold{false};
+====
+static std::atomic<bool> hold{false}, trackOn{false};
+>>>>

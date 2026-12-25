@@ -1,0 +1,25 @@
+20 load 2
+460 more gear 3 2 2 2 1 1 1 0
+470 scene 5
+800 pad ok
+905 shot r3a
+920 pad ok
+940 pad ok
+945 shot r3b
+950 pad ok
+975 pad ok
+1000 pad ok
+1010 shot r3c
+1030 pad ok
+1040 shot r3d
+1055 pad ok
+1080 pad ok
+1090 shot r3e
+1105 pad ok
+1130 pad ok
+1140 shot r3f
+1200 shot r3g
+1230 shot r3h
+1260 shot r3i
+1300 shot r3j
+1400 shot r3k

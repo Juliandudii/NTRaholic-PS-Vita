@@ -1,0 +1,3 @@
+#!/bin/bash
+# ARM Linux build without graphics, with the console's CPU settings; runs under qemu-arm
+S=/tmp/claude-0/s/686048721286/scratchpad; R=$S/armroot/root/usr; cd /home/user/ntraholic-vita-port/port/host && make -j${J:-4} GEN=$S/gen/cpp OUT=$S/buildarm NOGL=1 CXX="ccache arm-linux-gnueabihf-g++-13" LINK="arm-linux-gnueabihf-g++-13 -static -L$R/lib/arm-linux-gnueabihf" OPT="-O2 -fno-gcse -mthumb -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard" INC="-I$S/armroot/inc -I$R/include -I$R/include/freetype2 -I$R/include/arm-linux-gnueabihf" YLIBS="-lpng16 -lbz2 -lbrotlidec -lbrotlicommon" $S/buildarm/$1 2>&1 | grep -E "error|Error|undefined|cannot find" | cut -c1-${2:-260} | sort -u | head -${3:-30}

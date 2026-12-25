@@ -1,0 +1,6 @@
+20 load 2
+460 show All UI/UI/idle_ui/choose_lilith
+500 pad right
+520 shot choose_lilith
+525 pad back
+560 shot choose_lilith_b

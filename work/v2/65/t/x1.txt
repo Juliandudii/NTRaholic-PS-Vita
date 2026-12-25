@@ -1,0 +1,34 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+464 more garden 1 4 4 4 100 0 3 5 3 5 20 1 0 0 0 0 0 0 48 0 1 0 0 0
+470 scene 3
+760 finger 1 208 362
+764 finger 1 up
+830 shot x1a
+840 finger 1 844 660
+841 finger 1 846 625
+842 finger 1 848 590
+843 finger 1 850 555
+844 finger 1 852 520
+845 finger 1 854 485
+846 finger 1 856 450
+847 finger 1 858 415
+848 finger 1 860 380
+849 finger 1 up
+870 shot x1b
+880 finger 1 300 600
+881 finger 1 300 562
+882 finger 1 300 525
+883 finger 1 300 487
+884 finger 1 300 450
+885 finger 1 300 412
+886 finger 1 300 375
+887 finger 1 300 337
+888 finger 1 300 300
+889 finger 1 up
+905 shot x1c
+930 shot x1d
+935 life

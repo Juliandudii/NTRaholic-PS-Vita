@@ -1,0 +1,4 @@
+20 load 2
+460 scene 4
+740 show Canvas/background/Get_Pay
+800 shot f3_a

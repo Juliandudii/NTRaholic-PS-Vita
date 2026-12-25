@@ -1,0 +1,13 @@
+20 load 2
+455 state days 13
+470 app music
+530 shot g1_a
+540 pad down
+548 pad down
+560 pad ok
+640 shot g1_b
+700 pad down
+708 pad down
+716 pad down
+724 pad down
+760 shot g1_c

@@ -1,0 +1,15 @@
+90 pad down
+100 shot x1_t
+110 pad down
+120 pad down
+130 pad down
+140 pad down
+150 pad ok
+180 shot x1_a
+190 pad down
+200 pad ok
+240 shot x1_b
+250 pad back
+280 pad down
+290 pad ok
+330 shot x1_c

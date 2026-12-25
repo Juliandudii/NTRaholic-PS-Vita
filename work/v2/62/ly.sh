@@ -1,0 +1,3 @@
+#!/bin/bash
+# ly.sh <build> <folder of its port> <frame> "<scene kind name>": what is drawn in that picture, by name
+S=/tmp/claude-0/s/686048721286/scratchpad; read -r sc k n <<< "$4"; d=$(mktemp -d $S/v2/62/ly.XXXX); cp -r $S/sv_A $d/sv; ( echo "20 load 2"; [ $sc != 2 ] && echo "300 scene $sc"; echo "450 bot speed 20"; echo "460 bot $k $n"; echo "$3 layers 0.0005"; echo "$3 shot x" ) > $d/t; cd $2; unset PLAIN; AREA=111 GAME_FAST=1 CLOCK=1766430000 BOT_QUIT=1 GAME_SEED=5 $S/$1/ntraholic $S/vnew --shots $d --save $d/sv --scene 0 --frames $(($3+3)) --script $d/t > $d/log 2>&1; grep "layer" $d/log | cut -c1-${W:-150}; rm -rf "$d"

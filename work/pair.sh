@@ -1,0 +1,6 @@
+#!/bin/bash
+# (SIM_SCENE="<tick> <n>" jumps to a scene, SIM_BOT="<tick> <command> <argument>;..." gives the test bot orders) pair.sh <name> <save or -> <script> <last tick> "<ticks with pictures>": the same input for the PC build and the simulated console with the real vitaGL; compares the pictures
+S=/tmp/claude-0/s/686048721286/scratchpad; n=$1; d=$S/pair/$n; rm -rf $d; mkdir -p $d/pc $d/save; [ "$2" != - ] && cp -r $2/. $d/save; $S/venv/bin/python -I $S/scripts/pcin.py $3 > $d/pc.txt; for t in $5; do for k in -2 -1 0 1 2; do echo "$((t+k)) shot $((t+k))" >> $d/pc.txt; done; done
+[ -n "$SIM_SCENE" ] && echo "${SIM_SCENE/ / scene }" >> $d/pc.txt; [ -n "$SIM_BOT" ] && echo "${PCBOT:-$SIM_BOT}" | tr ";" "\n" >> $d/pc.txt; export GAME_SEED=7 SIM_SEED=7; (cd /home/user/ntraholic-vita-port/port; GAME_FAST=1 LP_NUM_THREADS=1 timeout ${T:-100} $S/build/ntraholic $S/vdata --shots $d/pc --save $d/save --scene 0 --frames $4 --fps 60 --script $d/pc.txt > $d/pc.log 2>&1) & p=$!
+R=pair-$n T=${T:-100} SHOT="$5" $S/simg_run.sh $3 $4 $([ "$2" != - ] && echo $2) & wait
+for t in $5; do f=$S/simg/pair-$n/shot-$t.ppm; [ -f $f ] && echo "$n $t: $($S/venv/bin/python -I $S/scripts/cmpimg.py $f $(for k in -2 -1 0 1 2; do echo $d/pc/$((t+k)).png; done) | head -1)" || echo "$n $t: no picture"; done; grep "REFUSED\|exit code" $S/simg/pair-$n/log | sort | uniq -c

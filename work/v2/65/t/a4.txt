@@ -1,0 +1,189 @@
+20 load 2
+460 state days 12
+500 app arcade
+560 finger 1 1500 710
+563 finger 1 up
+620 finger 1 600 760
+623 finger 1 up
+700 shot a4a
+720 finger 1 600 500
+721 finger 1 550 500
+722 finger 1 500 500
+723 finger 1 450 500
+724 finger 1 400 500
+725 finger 1 up
+740 finger 1 600 500
+741 finger 1 600 550
+742 finger 1 600 600
+743 finger 1 600 650
+744 finger 1 600 700
+745 finger 1 up
+760 finger 1 600 500
+761 finger 1 550 500
+762 finger 1 500 500
+763 finger 1 450 500
+764 finger 1 400 500
+765 finger 1 up
+780 finger 1 600 500
+781 finger 1 650 500
+782 finger 1 700 500
+783 finger 1 750 500
+784 finger 1 800 500
+785 finger 1 up
+800 finger 1 600 500
+801 finger 1 600 550
+802 finger 1 600 600
+803 finger 1 600 650
+804 finger 1 600 700
+805 finger 1 up
+820 finger 1 600 500
+821 finger 1 550 500
+822 finger 1 500 500
+823 finger 1 450 500
+824 finger 1 400 500
+825 finger 1 up
+840 finger 1 600 500
+841 finger 1 550 500
+842 finger 1 500 500
+843 finger 1 450 500
+844 finger 1 400 500
+845 finger 1 up
+860 finger 1 600 500
+861 finger 1 600 550
+862 finger 1 600 600
+863 finger 1 600 650
+864 finger 1 600 700
+865 finger 1 up
+880 finger 1 600 500
+881 finger 1 550 500
+882 finger 1 500 500
+883 finger 1 450 500
+884 finger 1 400 500
+885 finger 1 up
+900 finger 1 600 500
+901 finger 1 650 500
+902 finger 1 700 500
+903 finger 1 750 500
+904 finger 1 800 500
+905 finger 1 up
+920 finger 1 600 500
+921 finger 1 600 550
+922 finger 1 600 600
+923 finger 1 600 650
+924 finger 1 600 700
+925 finger 1 up
+940 finger 1 600 500
+941 finger 1 550 500
+942 finger 1 500 500
+943 finger 1 450 500
+944 finger 1 400 500
+945 finger 1 up
+960 finger 1 600 500
+961 finger 1 550 500
+962 finger 1 500 500
+963 finger 1 450 500
+964 finger 1 400 500
+965 finger 1 up
+980 finger 1 600 500
+981 finger 1 600 550
+982 finger 1 600 600
+983 finger 1 600 650
+984 finger 1 600 700
+985 finger 1 up
+1000 finger 1 600 500
+1001 finger 1 550 500
+1002 finger 1 500 500
+1003 finger 1 450 500
+1004 finger 1 400 500
+1005 finger 1 up
+1020 finger 1 600 500
+1021 finger 1 650 500
+1022 finger 1 700 500
+1023 finger 1 750 500
+1024 finger 1 800 500
+1025 finger 1 up
+1040 finger 1 600 500
+1041 finger 1 600 550
+1042 finger 1 600 600
+1043 finger 1 600 650
+1044 finger 1 600 700
+1045 finger 1 up
+1060 finger 1 600 500
+1061 finger 1 550 500
+1062 finger 1 500 500
+1063 finger 1 450 500
+1064 finger 1 400 500
+1065 finger 1 up
+1080 finger 1 600 500
+1081 finger 1 550 500
+1082 finger 1 500 500
+1083 finger 1 450 500
+1084 finger 1 400 500
+1085 finger 1 up
+1100 finger 1 600 500
+1101 finger 1 600 550
+1102 finger 1 600 600
+1103 finger 1 600 650
+1104 finger 1 600 700
+1105 finger 1 up
+1120 finger 1 600 500
+1121 finger 1 550 500
+1122 finger 1 500 500
+1123 finger 1 450 500
+1124 finger 1 400 500
+1125 finger 1 up
+1140 finger 1 600 500
+1141 finger 1 650 500
+1142 finger 1 700 500
+1143 finger 1 750 500
+1144 finger 1 800 500
+1145 finger 1 up
+1160 finger 1 600 500
+1161 finger 1 600 550
+1162 finger 1 600 600
+1163 finger 1 600 650
+1164 finger 1 600 700
+1165 finger 1 up
+1180 finger 1 600 500
+1181 finger 1 550 500
+1182 finger 1 500 500
+1183 finger 1 450 500
+1184 finger 1 400 500
+1185 finger 1 up
+1200 finger 1 600 500
+1201 finger 1 550 500
+1202 finger 1 500 500
+1203 finger 1 450 500
+1204 finger 1 400 500
+1205 finger 1 up
+1220 finger 1 600 500
+1221 finger 1 600 550
+1222 finger 1 600 600
+1223 finger 1 600 650
+1224 finger 1 600 700
+1225 finger 1 up
+1240 finger 1 600 500
+1241 finger 1 550 500
+1242 finger 1 500 500
+1243 finger 1 450 500
+1244 finger 1 400 500
+1245 finger 1 up
+1260 finger 1 600 500
+1261 finger 1 650 500
+1262 finger 1 700 500
+1263 finger 1 750 500
+1264 finger 1 800 500
+1265 finger 1 up
+1280 finger 1 600 500
+1281 finger 1 600 550
+1282 finger 1 600 600
+1283 finger 1 600 650
+1284 finger 1 600 700
+1285 finger 1 up
+1300 finger 1 600 500
+1301 finger 1 550 500
+1302 finger 1 500 500
+1303 finger 1 450 500
+1304 finger 1 400 500
+1305 finger 1 up
+1340 shot a4b

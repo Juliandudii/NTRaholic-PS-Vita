@@ -1,0 +1,5 @@
+20 load 2
+460 scene 7
+760 hide All UI
+900 cam 6 3 7
+910 shot w3_a

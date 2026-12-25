@@ -1,0 +1,14 @@
+20 load 2
+440 state prologue_hot_spring_day 11
+441 state days 17
+443 state hs_stories 0 1
+444 state hs_stories 1 1
+460 music
+470 scene 7
+800 music
+801 treeall idle_ui 0
+1000 scene 2
+1300 music
+1310 now
+1600 music
+1620 quit

@@ -1,0 +1,5 @@
+#!/bin/bash
+# winshot.sh <build A> <build B> <scene> <tick>...: the pictures of these ticks of the windows test in both programs, compared by numbers only (never to be looked at)
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; export SHAPES SHAPES_B S A=$1 B=$2 c=$3; shift 3; export t="$*" o=$(mktemp -d $S/v2/64/ws.XXXXXX)
+one() { b=$1; w=$(mktemp -d $o/w.XXXXXX); mkdir -p $o/p_$b; cp -r $S/sv_A $w/sv; { [ $c != 0 ] && echo "20 load 2"; [ $c != 0 ] && [ $c != 2 ] && echo "460 scene $c"; echo "$([ $c = 0 ] && echo 100 || echo 700) bot windows ${W:-5}"; for k in $t; do echo "$k shot s$k"; done; } > $w/s.txt; (cd /home/user/ntraholic-vita-port/port; SHAPES=$([ $b = $A ] && echo ${SHAPES-1000000000} || echo ${SHAPES_B-${SHAPES-1000000000}}) CLOCK=1766430000 GAME_SEED=5 GAME_FAST=1 LP_NUM_THREADS=1 LOADER=100000,100000 SPARE=95 timeout 900 $S/$b/ntraholic $S/vnew --save $w/sv --shots $o/p_$b --scene 0 --frames $((${t##* }+3)) --fps 60 --script $w/s.txt > $o/log_$b 2>&1); }; export -f one
+printf '%s\n' $A $B | xargs -P 2 -I{} bash -c 'one {}'; echo $o; python3 -I scripts61/shotdiff.py $o/p_$A $o/p_$B 40 | tr ';' '\n'

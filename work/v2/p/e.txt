@@ -1,0 +1,13 @@
+20 load 2
+460 pad triangle
+480 pad right
+490 pad right
+500 pad ok
+570 shot shop
+575 pad right
+590 shot shop2
+600 pad ok
+615 shot shop3
+700 shot shop4
+705 pad down
+735 shot shop5

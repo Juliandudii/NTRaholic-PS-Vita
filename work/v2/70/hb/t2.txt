@@ -1,0 +1,11 @@
+20 load 2
+300 scene 7
+700 pad select
+860 pad down
+900 pad down
+940 pad down
+980 pad back
+1040 pad start
+1080 pad up
+1120 pad back
+1200 quit

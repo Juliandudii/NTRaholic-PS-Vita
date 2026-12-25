@@ -1,0 +1,5 @@
+40 treeall UI 5
+60 shot ti
+62 shot ti1
+64 shot ti2
+90 shot ti3

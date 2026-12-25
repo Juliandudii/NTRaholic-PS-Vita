@@ -1,0 +1,8 @@
+20 load 2
+470 scene 4
+700 show Canvas/background/chiho_open_door
+706 shot h5a
+714 shot h5b
+760 shot h5c
+780 pad down
+790 shot h5d

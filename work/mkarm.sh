@@ -1,0 +1,5 @@
+#!/bin/bash
+# random clicking on the emulated ARM CPU (or another build: B=): mkarm.sh <frames> <save:seed> ...
+S=/tmp/claude-0/s/686048721286/scratchpad; fr=$1; shift; mkdir -p $S/mk; for a in "$@"; do v=${a%:*}; k=${a#*:}; ( printf "60 click 960 865\n160 click 1090 573\n500 bot speed ${SP:-12}\n501 bot monkey $k\n" > $S/mk/${P:-Q}$v-$k.txt; rm -rf $S/mk/${P:-Q}$v-$k.save; cp -r $S/sv_$v $S/mk/${P:-Q}$v-$k.save; ${DRAW:+env -u GAME_FAST} env ${DRAW:-GAME_FAST=1} BOT_LOG=1 timeout ${T:-110} ${B:-qemu-arm -cpu cortex-a9 $S/buildarm/ntraholic} $S/vdata --shots $S/shots --save $S/mk/${P:-Q}$v-$k.save --scene 0 --frames $fr --script $S/mk/${P:-Q}$v-$k.txt > $S/mk/${P:-Q}$v-$k.log 2>&1; echo "exit code $?" >> $S/mk/${P:-Q}$v-$k.log ) & done; wait
+for a in "$@"; do f=$S/mk/${P:-Q}${a%:*}-${a#*:}.log; echo "$a: $(grep "clicks on" $f | cut -c1-90) $(tail -1 $f)"; done
+cat $(for a in "$@"; do echo $S/mk/${P:-Q}${a%:*}-${a#*:}.log; done) | grep "^\[exception\]\|^\[missing\]\|cannot add\|not part of\|runtime error\|signal" | sed 's/0x[0-9a-f]*/ADDR/g' | sort | uniq -c | sort -rn | head -${N:-40} | cut -c1-220

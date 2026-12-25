@@ -1,0 +1,9 @@
+20 load 2
+430 pad triangle
+460 finger 1 1736 588
+463 finger 1 up
+540 shot plan
+545 pad r
+560 shot plan2
+565 pad back
+600 shot after

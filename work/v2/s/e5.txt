@@ -1,0 +1,10 @@
+20 load 2
+460 scene 5
+720 finger 1 200 600
+724 finger 1 up
+740 shot e5_ride
+745 finger 1 1624 372
+750 finger 1 up
+780 shot e5_count
+960 game
+1000 shot e5_go

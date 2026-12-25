@@ -1,0 +1,3 @@
+import sys; sys.path.insert(0,sys.argv[1]); import numpy as np; from PIL import Image; from grade import grade
+a=np.asarray(Image.open(sys.argv[2]).convert('RGB'))/255.; b=np.asarray(Image.open(sys.argv[3]).convert('RGB'))/255.; r=grade(a); same=(np.abs(a-b).max(2)<=1/255.); d=np.abs(b-r).max(2)*255; g=~same
+print('unchanged pixels (black, interface): %.1f %%; the others against the exact formula: mean %.2f, 95%% below %.1f, 99%% below %.1f, most %.1f; without the grade the mean would be %.2f'%(same.mean()*100,d[g].mean(),np.percentile(d[g],95),np.percentile(d[g],99),d[g].max(),(np.abs(a-r).max(2)*255)[g].mean()))

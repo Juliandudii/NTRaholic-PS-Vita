@@ -1,0 +1,11 @@
+== x0 (1040)
+== x1 (945)
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+== x1b (1011)
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+[exception] time_pointer.Update: System.NullReferenceException: null reference
+== x3 (911)
+== x2 (911)

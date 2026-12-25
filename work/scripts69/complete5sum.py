@@ -1,0 +1,4 @@
+import glob,numpy as np
+S='/tmp/claude-0/s/686048721286/scratchpad'; R=[l.rstrip('\n').split('\t') for p in sorted(glob.glob(S+'/v2/70/det/p*.tsv')) for l in open(p)]; print('not readable',sum(len(r)<11 for r in R)); R=[r for r in R if len(r)>=11]; f=np.array([[float(r[4]),float(r[7]),float(r[10])] for r in R]); g=f[f[:,1]<9]
+print('pictures',len(R)); print('largest difference of a block\'s mean colour: half %.1f, 90 %% %.1f, 99 %% %.1f, most %.1f of 255'%(*np.percentile(f[:,0],[50,90,99]),f[:,0].max())); print('detail left in the poorest block: half %.2f, 10 %% below %.2f, 1 %% below %.2f, least %.2f'%(*np.percentile(g[:,1],[50,10,1]),g[:,1].min())); print('detail left in the whole picture: half %.2f, 1 %% below %.2f, least %.2f'%(*np.percentile(g[:,2],[50,1]),g[:,2].min()))
+print('--- mean colour'); [print('  ',r) for r in sorted(R,key=lambda r:-float(r[4]))[:14]]; print('--- detail'); [print('  ',r) for r in sorted(R,key=lambda r:float(r[7]))[:22]]

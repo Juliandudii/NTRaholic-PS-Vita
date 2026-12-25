@@ -1,0 +1,12 @@
+20 load 2
+460 scene 4
+705 finger 1 1540 500
+708 finger 1 up
+750 shot o8a
+760 pad ok
+800 shot o8b
+900 shot o8c
+1100 shot o8d
+1110 pad ok
+1160 shot o8e
+1300 shot o8f

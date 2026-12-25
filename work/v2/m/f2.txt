@@ -1,0 +1,116 @@
+20 load 2
+460 scene 6
+700 pad ok
+720 game
+797 pad ok
+894 pad ok
+991 pad ok
+1020 game
+1088 pad ok
+1185 pad ok
+1282 pad ok
+1320 game
+1379 pad ok
+1476 pad ok
+1573 pad ok
+1620 game
+1670 pad ok
+1767 pad ok
+1864 pad ok
+1920 game
+1961 pad ok
+2058 pad ok
+2155 pad ok
+2220 game
+2252 pad ok
+2349 pad ok
+2446 pad ok
+2520 game
+2543 pad ok
+2640 pad ok
+2737 pad ok
+2820 game
+2834 pad ok
+2931 pad ok
+3028 pad ok
+3120 game
+3125 pad ok
+3222 pad ok
+3319 pad ok
+3416 pad ok
+3420 game
+3513 pad ok
+3610 pad ok
+3707 pad ok
+3720 game
+3804 pad ok
+3901 pad ok
+3998 pad ok
+4020 game
+4095 pad ok
+4192 pad ok
+4289 pad ok
+4320 game
+4386 pad ok
+4483 pad ok
+4580 pad ok
+4620 game
+4677 pad ok
+4774 pad ok
+4871 pad ok
+4920 game
+4968 pad ok
+5065 pad ok
+5162 pad ok
+5220 game
+5259 pad ok
+5356 pad ok
+5453 pad ok
+5520 game
+5550 pad ok
+5647 pad ok
+5744 pad ok
+5820 game
+5841 pad ok
+5938 pad ok
+6035 pad ok
+6120 game
+6132 pad ok
+6229 pad ok
+6326 pad ok
+6420 game
+6423 pad ok
+6520 pad ok
+6617 pad ok
+6714 pad ok
+6720 game
+6811 pad ok
+6908 pad ok
+7005 pad ok
+7020 game
+7102 pad ok
+7199 pad ok
+7296 pad ok
+7320 game
+7393 pad ok
+7490 pad ok
+7587 pad ok
+7620 game
+7684 pad ok
+7781 pad ok
+7878 pad ok
+7920 game
+7975 pad ok
+8072 pad ok
+8169 pad ok
+8220 game
+8266 pad ok
+8363 pad ok
+8460 pad ok
+8520 game
+8557 pad ok
+8654 pad ok
+8751 pad ok
+8820 game
+8848 pad ok
+8945 pad ok

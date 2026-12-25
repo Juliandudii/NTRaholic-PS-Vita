@@ -1,0 +1,11 @@
+20 load 2
+470 show All UI/UI/idle_ui/items_list
+510 shot c2_items
+520 pad right
+540 shot c2_items2
+560 pad back
+580 show All UI/UI/idle_ui/calendar
+620 shot c2_plan
+630 pad r
+660 shot c2_plan2
+680 bot items off

@@ -1,0 +1,5 @@
+#!/bin/bash
+# simhands.sh <ticks> <save:scene:seed>...: random use of all inputs on the simulated console; one line each: complaints of the graphics stand-in, crashes, memory
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; export t=$1 S; shift
+one() { IFS=: read -r s c k <<< "$1"; q=""; [ $c != 0 ] && q="20 load 2;"; [ $c != 0 ] && [ $c != 2 ] && q="$q 460 scene $c;"; a=700; [ $c = 0 ] && a=60; r=sh_$s-$c-$k; T=${T:-900} ./sg.sh $r $t $S/sv_$s "$q $a hands $k" > /dev/null 2>&1; l=simg/$r/log; echo "$1: refused $(grep -c REFUSED $l), $(grep "exit code\|uncaught" $l | tr '\n' ' ')no place $(grep -c "\[pictures\]" $l), waits $(grep "\[speed\]" $l | grep -o "waited [0-9]*" | awk '{s+=$2} END {print s+0}'), least graphics memory free $(grep -o "vitaGL free [0-9]* + [0-9]*" $l | awk '{v=$3+$5; if (!m||v<m) m=v} END {print m+0}') KB, most C++ memory $(grep -o "C++ [0-9]* of [0-9]*" $l | awk '{if ($4>m) m=$4} END {print m+0}') KB"; }
+export -f one; printf "%s\n" "$@" | xargs -P${PAR:-4} -I{} bash -c 'one {}'

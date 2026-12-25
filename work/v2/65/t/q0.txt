@@ -1,0 +1,13 @@
+150 where
+200 shot q0a
+210 pad down
+214 shot q0b
+218 shot q0c
+240 shot q0d
+300 shot q0e
+310 pad down
+320 pad down
+330 pad ok
+334 shot q0f
+340 shot q0g
+400 shot q0h

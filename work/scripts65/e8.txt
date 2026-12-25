@@ -1,0 +1,14 @@
+<<<<
+Item d = ui_item(id ^ 77, {t.x - 24, b.y, t.w + 48, b.h}); static uint32_t mine; if (!ui_dead && ui_in.down && Area{t.x - 24, b.y, t.w + 48, b.h}.has(ui_in.at)) { mine = id; ui_grab = id; } if (!ui_in.touch) mine = 0; int n = v; if (mine == id) n = (int)std::lround((ui_in.at.x - t.x) / t.w * 10); else if (step) n = v + step; n = std::max(0, std::min(10, n)); if (n != v) { opt_set(r.o, n); ui_sound(US_TICK); } (void)d;
+    float k = ui_ease(id ^ 99, n * .1f, 30); ui_round(t, 3, fade(C_LINE, in)); ui_round({t.x, t.y, std::max(6.f, t.w * k), 6}, 3, fade(C_PINK, in)); ui_disc(t.x + t.w * k, y, mine == id ? 15.f : 12.f, fade(C_PAPER, in)); ui_text(UF_BOLD, 19, b.r() - 16, y + 7, n ? std::to_string(n * 10) : "Off", fade(n ? C_PAPER : C_SOFT, in), RIGHT); left = t.x - 24; }
+====
+Area q{t.x - 24, b.y, t.w + 48, b.h}; ui_item(id ^ 77, q); static uint32_t mine; if (!ui_dead && ui_in.down && q.has(ui_in.at)) { mine = id; if (fabsf(ui_in.at.x - t.x - t.w * v * .1f) < 28) ui_grab = id; } // the knob itself is taken at once; beside it, a finger that moves sideways takes it, one that moves up or down has the list, and a tap sends the knob there
+    if (mine == id && ui_grab != id) { if (ui_in.axis == 2) mine = 0; else if (ui_in.axis == 1) ui_grab = id; } const bool own = mine == id && ui_in.touch && ui_grab == id, tap = mine == id && ui_in.up && !ui_in.drag; if (!ui_in.touch) mine = 0; const float to = clamp01((ui_in.at.x - t.x) / t.w); int n = v; if (own || tap) n = (int)std::lround(to * 10); else if (step) n = v + step; n = std::max(0, std::min(10, n)); if (n != v) { opt_set(r.o, n); ui_sound(US_TICK); }
+    float k = ui_ease(id ^ 99, own ? to : n * .1f, own ? 70 : 22), big = ui_ease(id ^ 98, own ? 1.f : 0.f, 24), kx = t.x + t.w * k; ui_round(t, 3, fade(C_LINE, in)); ui_round({t.x, t.y - big, std::max(6.f, t.w * k), 6 + 2 * big}, 3 + big, fade(C_PINK, in)); if (big > .02f) ui_disc(kx, y, 12 + 12 * big, fade(C_PINK, .28f * big * in)); ui_disc(kx, y, 12 + 2 * big, fade(C_PAPER, in)); ui_text(UF_BOLD, 19, b.r() - 16, y + 7, n ? std::to_string(n * 10) : "Off", fade(n ? C_PAPER : C_SOFT, in), RIGHT); left = t.x - 24;
+    if (big > .02f) { ui_push({kx, y - 18}, .5f + .5f * big, {0, 0}, big * in); Area o{kx - 25, y - 60, 50, 34}; V2 p[3] = {{kx - 7, y - 27}, {kx + 7, y - 27}, {kx, y - 19}}; ui_round(o, 9, C_PINK); ui_poly(p, 3, C_PINK); ui_text(UF_BOLD, 19, kx, o.y + 24, n ? std::to_string(n * 10) : "Off", C_INK, MID); ui_pop(); } }
+>>>>
+<<<<
+ui_round(t, 17, fade(blend(C_LINE, C_PINK, k), in)); ui_disc(t.x + 17 + 32 * k, y, 13, fade(C_PAPER, in));
+====
+ui_round(t, 17, fade(blend(C_LINE, C_PINK, k), in)); { const float go = 1 - fabsf(2 * k - 1), w = 26 + 9 * std::max(go * .8f, it.push); ui_round({t.x + 4 + (58 - w) * k, y - 13, w, 26}, 13, fade(C_PAPER, in)); }
+>>>>

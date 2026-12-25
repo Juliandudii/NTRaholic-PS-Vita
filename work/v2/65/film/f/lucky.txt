@@ -1,0 +1,203 @@
+20 load 2
+460 state days 13
+462 state money 900
+464 more seed 12345
+480 app lucky
+552 shot lucky_000
+555 shot lucky_001
+558 shot lucky_002
+560 finger 1 624 600
+561 shot lucky_003
+563 finger 1 up
+564 shot lucky_004
+567 shot lucky_005
+570 shot lucky_006
+573 shot lucky_007
+576 shot lucky_008
+579 shot lucky_009
+582 shot lucky_010
+585 shot lucky_011
+588 shot lucky_012
+591 shot lucky_013
+594 shot lucky_014
+597 shot lucky_015
+600 finger 1 260 296
+600 shot lucky_016
+601 finger 1 351 302
+602 finger 1 442 307
+603 finger 1 533 312
+603 shot lucky_017
+604 finger 1 624 318
+605 finger 1 715 324
+606 finger 1 806 329
+606 shot lucky_018
+607 finger 1 897 334
+608 finger 1 988 340
+609 finger 1 988 340
+609 shot lucky_019
+610 finger 1 897 346
+611 finger 1 806 351
+612 finger 1 715 356
+612 shot lucky_020
+613 finger 1 624 362
+614 finger 1 533 368
+615 finger 1 442 373
+615 shot lucky_021
+616 finger 1 351 378
+617 finger 1 260 384
+618 finger 1 260 384
+618 shot lucky_022
+619 finger 1 351 390
+620 finger 1 442 395
+621 finger 1 533 400
+621 shot lucky_023
+622 finger 1 624 406
+623 finger 1 715 412
+624 finger 1 806 417
+624 shot lucky_024
+625 finger 1 897 422
+626 finger 1 988 428
+627 finger 1 988 428
+627 shot lucky_025
+628 finger 1 897 434
+629 finger 1 806 439
+630 finger 1 715 444
+630 shot lucky_026
+631 finger 1 624 450
+632 finger 1 533 456
+633 finger 1 442 461
+633 shot lucky_027
+634 finger 1 351 466
+635 finger 1 260 472
+636 finger 1 up
+636 shot lucky_028
+639 finger 1 260 480
+639 shot lucky_029
+640 finger 1 351 486
+641 finger 1 442 491
+642 finger 1 533 496
+642 shot lucky_030
+643 finger 1 624 502
+644 finger 1 715 508
+645 finger 1 806 513
+645 shot lucky_031
+646 finger 1 897 518
+647 finger 1 988 524
+648 finger 1 988 524
+648 shot lucky_032
+649 finger 1 897 530
+650 finger 1 806 535
+651 finger 1 715 540
+651 shot lucky_033
+652 finger 1 624 546
+653 finger 1 533 552
+654 finger 1 442 557
+654 shot lucky_034
+655 finger 1 351 562
+656 finger 1 260 568
+657 finger 1 260 568
+657 shot lucky_035
+658 finger 1 351 574
+659 finger 1 442 579
+660 finger 1 533 584
+660 shot lucky_036
+661 finger 1 624 590
+662 finger 1 715 596
+663 finger 1 806 601
+663 shot lucky_037
+664 finger 1 897 606
+665 finger 1 988 612
+666 finger 1 988 612
+666 shot lucky_038
+667 finger 1 897 618
+668 finger 1 806 623
+669 finger 1 715 628
+669 shot lucky_039
+670 finger 1 624 634
+671 finger 1 533 640
+672 finger 1 442 645
+672 shot lucky_040
+673 finger 1 351 650
+674 finger 1 260 656
+675 finger 1 up
+675 shot lucky_041
+678 finger 1 260 664
+678 shot lucky_042
+679 finger 1 351 670
+680 finger 1 442 675
+681 finger 1 533 680
+681 shot lucky_043
+682 finger 1 624 686
+683 finger 1 715 692
+684 finger 1 806 697
+684 shot lucky_044
+685 finger 1 897 702
+686 finger 1 988 708
+687 finger 1 988 708
+687 shot lucky_045
+688 finger 1 897 714
+689 finger 1 806 719
+690 finger 1 715 724
+690 shot lucky_046
+691 finger 1 624 730
+692 finger 1 533 736
+693 finger 1 442 741
+693 shot lucky_047
+694 finger 1 351 746
+695 finger 1 260 752
+696 finger 1 260 752
+696 shot lucky_048
+697 finger 1 351 758
+698 finger 1 442 763
+699 finger 1 533 768
+699 shot lucky_049
+700 finger 1 624 774
+701 finger 1 715 780
+702 finger 1 806 785
+702 shot lucky_050
+703 finger 1 897 790
+704 finger 1 988 796
+705 finger 1 988 796
+705 shot lucky_051
+706 finger 1 897 802
+707 finger 1 806 807
+708 finger 1 715 812
+708 shot lucky_052
+709 finger 1 624 818
+710 finger 1 533 824
+711 finger 1 442 829
+711 shot lucky_053
+712 finger 1 351 834
+713 finger 1 260 840
+714 finger 1 up
+714 shot lucky_054
+717 shot lucky_055
+720 shot lucky_056
+723 shot lucky_057
+726 shot lucky_058
+729 shot lucky_059
+732 shot lucky_060
+735 shot lucky_061
+738 shot lucky_062
+741 shot lucky_063
+744 shot lucky_064
+747 shot lucky_065
+750 shot lucky_066
+753 shot lucky_067
+756 shot lucky_068
+759 shot lucky_069
+762 shot lucky_070
+765 shot lucky_071
+768 shot lucky_072
+771 shot lucky_073
+774 shot lucky_074
+777 shot lucky_075
+780 shot lucky_076
+783 shot lucky_077
+786 shot lucky_078
+789 shot lucky_079
+792 shot lucky_080
+795 shot lucky_081
+798 shot lucky_082
+801 shot lucky_083
+804 shot lucky_084

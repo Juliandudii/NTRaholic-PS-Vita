@@ -1,0 +1,24 @@
+20 load 2
+455 more seed 12345
+460 state days 12
+461 state time 0
+462 state money 900
+464 more capsule 1 1 1 5 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 40 0 14 0 0 0
+470 app capsule
+560 shot x3a
+570 pad square
+600 shot x3b
+640 shot x3c
+660 pad ok
+685 shot x3d
+740 shot x3e
+745 pad triangle
+760 life
+770 pad back
+800 pad back
+860 pad triangle
+940 shot x3f
+950 pad r
+956 shot x3g
+964 shot x3h
+1000 shot x3i

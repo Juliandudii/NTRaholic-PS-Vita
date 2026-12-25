@@ -1,0 +1,5 @@
+20 load 2
+460 scene 1
+772 zoom 9
+864 zoom 2
+1100 texts

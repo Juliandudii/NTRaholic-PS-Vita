@@ -1,0 +1,5 @@
+#!/bin/bash
+# pairstory.sh "<scene> <kind> <name>" "<ticks>": the same story on the PC and on the simulated console with the real vitaGL; compares pictures by numbers and deletes them
+S=/tmp/claude-0/s/686048721286/scratchpad; set -- $1 "$2"; sc=$1; k=$2; n=$3; t="$4"; last=0; for x in $t; do [ $x -gt $last ] && last=$x; done; sv=A; [ $k = replay ] && sv=B; slot=2; go=""; [ $sc != 2 ] && go="300 scene $sc;"
+echo > $S/v2/63/none.txt; export SIM_BOT="20 load $slot;${go}450 speed ${SPEED:-20};460 $k $n" PCBOT="20 load $slot;${go}450 bot speed ${SPEED:-20};460 bot $k $n" T=${T:-400}; $S/pair.sh st_$n $S/sv_$sv $S/v2/63/none.txt $((last + 5)) "$t"
+grep -a "\[bot\] story" $S/pair/st_$n/pc.log | cut -c1-90 | sed "s/^/PC   /"; grep -a "\[bot\] story" $S/simg/pair-st_$n/log | cut -c1-90 | sed "s/^/Vita /"; $S/venv/bin/python -I $S/scripts61/meanshot.py $(for x in $t; do echo $S/simg/pair-st_$n/shot-$x.ppm; done) | awk '{printf "%s %s; ", $1, $3} END{print ""}'; [ -z "$KEEP" ] && rm -rf $S/pair/st_$n $S/simg/pair-st_$n/shot-*.ppm $S/simg/pair-st_$n/ux0

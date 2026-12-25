@@ -1,0 +1,5 @@
+20 load 2
+460 scene 3
+700 finger 1 1722 990
+703 finger 1 up
+760 treeall UI 3

@@ -1,0 +1,23 @@
+20 load 2
+460 state days 12
+462 state money 900
+464 more capsule 1 0 3 0 1 0 0 2 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 5 1 0 0 0 0 0
+480 app capsule
+540 shot k0a
+600 pad ok
+616 shot k0b
+640 shot k0c
+650 pad +ok
+670 shot k0d
+712 shot k0e
+730 pad -ok
+780 shot k0f
+800 shot k0g
+840 shot k0h
+860 pad ok
+866 shot k0i
+880 shot k0j
+960 shot k0k
+970 pad triangle
+1000 shot k0l
+1010 log

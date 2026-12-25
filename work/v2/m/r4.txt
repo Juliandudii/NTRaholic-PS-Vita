@@ -1,0 +1,11 @@
+20 load 2
+460 scene 5
+600 finger 1 1516 742
+603 finger 1 up
+800 finger 1 700 500
+802 finger 1 up
+815 finger 1 700 500
+817 finger 1 up
+822 shot r4a
+840 pad ok
+846 shot r4b

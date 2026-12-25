@@ -1,0 +1,5 @@
+<<<<
+"A short note when the story hasn't moved for days.", nullptr, nullptr},
+====
+"A short note when the story hasn't moved for days.", nullptr, nullptr}, {K_SWITCH, O_REPORT, "Morning report", "What the night has brought, once a day at home.", nullptr, nullptr},
+>>>>

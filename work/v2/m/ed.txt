@@ -1,0 +1,2 @@
+20 load 2
+470 shot ed

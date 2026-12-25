@@ -1,0 +1,22 @@
+20 load 2
+480 pad start
+505 pad up
+515 pad right
+526 pad ok
+565 pad +l
+590 pad -l
+600 finger 1 1796 544
+606 finger 1 up
+1500 shot h2a
+1510 finger 1 1200 500
+1520 finger 1 900 420
+1540 finger 1 up
+1560 shot h2b
+1570 finger 1 144 140
+1575 finger 1 up
+1700 shot h2c
+1705 power 14
+2320 shot h2d
+2330 power 4
+2950 shot h2e
+2960 bot items off

@@ -1,0 +1,3 @@
+#!/bin/bash
+# compares runs with the port's interface (own/<a>) with the runs of the first round (st/<b>)
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; n=0; for f in ${ST:-own}/$1/*.log; do n=$((n+1)); k=$(basename $f .log); o=st/$2/$k.log; [ -f $o ] || { echo "$1 $k: no old run"; continue; }; na=$(grep -c "finished after" $f); nb=$(grep -c "finished after" $o); xa=$(grep -h xception $f | sed 's/^.*exception\] //' | sort -u | cut -c1-120 | grep -v "next line\|\.Update" | md5sum); xb=$(grep -h xception $o | sed 's/^.*exception\] //' | sort -u | cut -c1-120 | grep -v "next line\|\.Update" | md5sum); [ "$na$xa" != "$nb$xb" ] && echo "$1 $k: new $na old $nb"; grep -h "exit code" $f; done; echo "$1: $n runs compared"

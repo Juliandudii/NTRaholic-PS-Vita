@@ -1,0 +1,9 @@
+index,scene,objects,live2d_objects,live2d_models,inactive_objects,gameobjects,gameobjects_active_on_load,textures_referenced,textures_referenced_pc_mb,textures_active_pc_mb,sprite_coverage_screens,near_full_screen_layers
+0,menu,2655,1642,1,775,505,319,,,31.8,0.0,0
+1,nightmarket,4752,0,0,4106,1098,137,715,1133.6,107.2,3.3,1
+2,home scene_ryunosuke,45718,34022,25,44003,8732,356,1534,2224.1,411.1,13.8,6
+3,balcony,877,0,0,632,204,59,335,208.5,22.0,4.6,1
+4,switch_scene,508,0,0,441,102,7,26,27.4,1.1,0.0,0
+5,delivery,2113,0,0,1904,428,43,26,6.7,4.2,0.0,0
+6,galaxy_battle,598,0,0,390,138,49,99,139.6,8.5,0.0,0
+7,hot_spring,15672,10025,6,14522,3024,254,859,1319.9,108.1,6.0,1

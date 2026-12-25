@@ -1,0 +1,7 @@
+20 load 2
+470 show All UI/UI/idle_ui/message
+471 show All UI/UI/idle_ui/message/mobileBG
+472 hide All UI/UI/idle_ui/notice_system
+473 show All UI/UI/idle_ui/message/mobileBG/response/Button (1)
+520 shot s2
+525 bot items off

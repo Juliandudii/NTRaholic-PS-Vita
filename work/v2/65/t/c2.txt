@@ -1,0 +1,10 @@
+20 load 2
+470 show All UI/UI/idle_ui/calendar
+474 shot c2a
+478 shot c2b
+484 shot c2c
+540 shot c2d
+550 pad r
+554 shot c2e
+558 shot c2f
+600 shot c2g

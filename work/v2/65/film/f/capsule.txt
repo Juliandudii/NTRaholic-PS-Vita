@@ -1,0 +1,169 @@
+20 load 2
+460 state days 12
+462 state money 900
+464 more capsule 1 1 0 1 0 1 1 1 1 0 1 1 0 1 0 0 1 0 1 0 0 1 0 0 5 1 13 0 3 0
+480 app capsule
+552 shot capsule_000
+555 shot capsule_001
+558 shot capsule_002
+560 finger 1 896 918
+561 shot capsule_003
+563 finger 1 up
+564 shot capsule_004
+567 shot capsule_005
+570 shot capsule_006
+573 shot capsule_007
+576 shot capsule_008
+579 shot capsule_009
+582 shot capsule_010
+585 shot capsule_011
+588 shot capsule_012
+591 shot capsule_013
+594 shot capsule_014
+597 shot capsule_015
+600 finger 1 289 602
+600 shot capsule_016
+601 finger 1 290 602
+602 finger 1 292 602
+603 finger 1 294 602
+603 shot capsule_017
+604 finger 1 298 602
+605 finger 1 302 603
+606 finger 1 308 603
+606 shot capsule_018
+607 finger 1 314 605
+608 finger 1 321 606
+609 finger 1 329 609
+609 shot capsule_019
+610 finger 1 337 612
+611 finger 1 346 617
+612 finger 1 355 622
+612 shot capsule_020
+613 finger 1 363 629
+614 finger 1 372 637
+615 finger 1 380 646
+615 shot capsule_021
+616 finger 1 388 656
+617 finger 1 394 668
+618 finger 1 399 681
+618 shot capsule_022
+619 finger 1 403 695
+620 finger 1 405 710
+621 finger 1 405 726
+621 shot capsule_023
+622 finger 1 403 741
+623 finger 1 399 757
+624 finger 1 392 772
+624 shot capsule_024
+625 finger 1 383 786
+626 finger 1 372 799
+627 finger 1 359 810
+627 shot capsule_025
+628 finger 1 345 820
+629 finger 1 329 827
+630 finger 1 312 832
+630 shot capsule_026
+631 finger 1 294 834
+632 finger 1 276 833
+633 finger 1 259 830
+633 shot capsule_027
+634 finger 1 242 824
+635 finger 1 227 816
+636 finger 1 213 805
+636 shot capsule_028
+637 finger 1 200 792
+638 finger 1 190 778
+639 finger 1 182 763
+639 shot capsule_029
+640 finger 1 177 747
+641 finger 1 174 730
+642 finger 1 173 714
+642 shot capsule_030
+643 finger 1 175 698
+644 finger 1 179 682
+645 finger 1 185 668
+645 shot capsule_031
+646 finger 1 192 655
+647 finger 1 201 643
+648 finger 1 210 633
+648 shot capsule_032
+649 finger 1 221 625
+650 finger 1 231 618
+651 finger 1 242 612
+651 shot capsule_033
+652 finger 1 253 608
+653 finger 1 264 605
+654 finger 1 274 603
+654 shot capsule_034
+655 finger 1 284 602
+656 finger 1 293 602
+657 finger 1 301 603
+657 shot capsule_035
+658 finger 1 308 604
+659 finger 1 314 605
+660 finger 1 320 606
+660 shot capsule_036
+661 finger 1 324 607
+662 finger 1 328 608
+663 finger 1 330 609
+663 shot capsule_037
+664 finger 1 332 610
+665 finger 1 332 610
+666 finger 1 up
+666 shot capsule_038
+669 shot capsule_039
+672 shot capsule_040
+675 shot capsule_041
+678 shot capsule_042
+681 shot capsule_043
+684 shot capsule_044
+687 shot capsule_045
+690 shot capsule_046
+693 shot capsule_047
+696 shot capsule_048
+699 shot capsule_049
+702 shot capsule_050
+705 shot capsule_051
+708 shot capsule_052
+711 shot capsule_053
+714 shot capsule_054
+717 shot capsule_055
+720 shot capsule_056
+723 shot capsule_057
+726 shot capsule_058
+729 shot capsule_059
+732 shot capsule_060
+735 shot capsule_061
+738 shot capsule_062
+741 shot capsule_063
+744 shot capsule_064
+747 shot capsule_065
+748 finger 1 896 412
+750 shot capsule_066
+751 finger 1 up
+753 shot capsule_067
+756 shot capsule_068
+759 shot capsule_069
+762 shot capsule_070
+765 shot capsule_071
+768 shot capsule_072
+771 shot capsule_073
+774 shot capsule_074
+777 shot capsule_075
+780 shot capsule_076
+783 shot capsule_077
+786 shot capsule_078
+789 shot capsule_079
+792 shot capsule_080
+795 shot capsule_081
+798 shot capsule_082
+801 shot capsule_083
+804 shot capsule_084
+807 shot capsule_085
+810 shot capsule_086
+813 shot capsule_087
+816 shot capsule_088
+819 shot capsule_089
+822 shot capsule_090
+825 shot capsule_091
+828 shot capsule_092

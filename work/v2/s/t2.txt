@@ -1,0 +1,6 @@
+20 load 2
+470 treeall choose_hw 6
+475 treeall choose_sm 6
+480 treeall choose_lilith 5
+485 treeall read_book 5
+490 bot items off

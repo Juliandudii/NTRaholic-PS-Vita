@@ -1,0 +1,32 @@
+<<<<
+static std::vector<float> blips[BLIPS]; struct Blip { int kind = -1; size_t at = 0; float vol = 0; }; static Blip blipOn[4]; static Mutex blipMu;
+====
+static std::vector<float> blips[BLIPS]; struct Blip { int kind = -1; float at = 0, vol = 0, pitch = 1; }; static Blip blipOn[6]; static Mutex blipMu; static std::atomic<float> rainTo{0}, rainBright{1}, thunder{0}, purrTo{0};
+void audio_rain(float level, float bright) { rainTo = level; rainBright = bright; } void audio_thunder(float p) { thunder = p; } void audio_purr(float level) { purrTo = level; }
+>>>>
+<<<<
+ tone(blips[BL_COUNT], 0, .1f, 780, 780, .16f, 24, .3f); }
+void audio_blip(int kind, float vol) { if (vol <= 0) return;
+====
+ tone(blips[BL_COUNT], 0, .1f, 780, 780, .16f, 24, .3f);
+  tone(blips[BL_COIN], 0, .06f, 1320, 1320, .09f, 20, .3f); tone(blips[BL_COIN], .05f, .24f, 1760, 1760, .10f, 16, .3f); tone(blips[BL_POP], 0, .07f, 420, 980, .16f, 34, .1f); tone(blips[BL_LAND], 0, .12f, 150, 70, .34f, 26, .4f); noise(blips[BL_LAND], 0, .04f, .22f, 110); { float g[3] = {784, 988, 1175}; for (int i = 0; i < 3; i++) tone(blips[BL_GOOD], i * .045f, .16f, g[i], g[i], .10f, 20, .2f); } tone(blips[BL_OVER], 0, .2f, 440, 330, .15f, 9, .3f); tone(blips[BL_OVER], .17f, .2f, 330, 247, .15f, 9, .3f); tone(blips[BL_OVER], .34f, .4f, 247, 165, .16f, 7, .3f);
+  { const float f[7] = {523, 659, 784, 1047, 784, 1047, 1319}, at[7] = {0, .1f, .2f, .3f, .45f, .52f, .6f}; for (int i = 0; i < 7; i++) tone(blips[BL_FAN], at[i], i == 6 ? .6f : .2f, f[i], f[i], .10f, i == 6 ? 5 : 12, .35f); } for (int i = 0; i < 5; i++) tone(blips[BL_WATER], i * .055f + (i & 1) * .012f, .06f, 500 + 170 * (i * 7 % 5), 900 + 150 * (i * 3 % 5), .05f, 40, .1f); noise(blips[BL_RUB], 0, .075f, .26f, 26); noise(blips[BL_CRANK], 0, .03f, .4f, 130); tone(blips[BL_CRANK], .004f, .03f, 240, 190, .2f, 90, .4f);
+  { std::vector<float>& o = blips[BL_MEW]; const int n = (int)(.46f * 44100); o.resize((size_t)n); double p = 0; for (int i = 0; i < n; i++) { const float k = (float)i / n, f0 = k < .3f ? 540 + 760 * k : 768 - 330 * (k - .3f), form = k < .4f ? 1000 + 2400 * k : 1960 - 1500 * (k - .4f); p += 6.283185307 * f0 / 44100; float s = 0; for (int h = 1; h < 8; h++) { const float d = (h * f0 - form) / 620; s += sinf((float)p * h) * expf(-d * d) / sqrtf((float)h); } o[(size_t)i] = s * .13f * sinf(3.14159f * powf(k, .7f)); } } }
+void audio_blip(int kind, float vol, float pitch) { if (vol <= 0) return;
+>>>>
+<<<<
+ *b = {kind, 0, vol}; }
+std::atomic<int> g_voices{0};
+====
+ *b = {kind, 0, vol, pitch}; }
+static void weather_mix(float* o, int frames) { // rain is noise without its highest and lowest parts, thunder the lowest part of noise, purring the same in quick small pushes
+  static float lv, br, a[2], b[2], c, d, tEnv, purr; static double pAt; static uint32_t r = 22222; const float v = master * effectVol, to = hold ? 0 : rainTo * v, bt = rainBright, pu = purrTo * v; if (const float t = thunder; t > 0) { thunder = 0; tEnv = t * v; } if (to < 1e-4f && lv < 1e-4f && tEnv < 1e-4f && pu < 1e-4f && purr < 1e-4f) { lv = purr = tEnv = 0; return; }
+  const bool low = tEnv > 1e-4f || pu > 1e-4f || purr > 1e-4f; for (int i = 0; i < frames; i++) { lv += (to - lv) * .00004f; br += (bt - br) * .00004f; r = r * 1664525u + 1013904223u; const float w = (float)(int32_t)r * 4.6566e-10f; r = r * 1664525u + 1013904223u; const float x = (float)(int32_t)r * 4.6566e-10f; a[0] += (w - a[0]) * .42f; a[1] += (x - a[1]) * .42f; b[0] += (a[0] - b[0]) * .05f; b[1] += (a[1] - b[1]) * .05f; float l = ((a[0] - b[0]) * .085f * br + b[0] * .30f) * lv, q = ((a[1] - b[1]) * .085f * br + b[1] * .30f) * lv;
+    if (low) { c += (w - c) * .011f; d += (c - d) * .02f; tEnv *= .99997f; purr += (pu - purr) * .0002f; pAt += 24.5 / 44100; if (pAt >= 1) pAt -= 1; const float push = (float)pAt < .55f ? sinf((float)pAt * 5.712f) : 0, m = (c * 3.4f + d * 5) * tEnv + c * push * 2.6f * purr; l += m; q += m; } o[i * 2] += l; o[i * 2 + 1] += q; } }
+std::atomic<int> g_voices{0};
+>>>>
+<<<<
+auto& p = blips[b.kind]; for (int i = 0; i < frames && b.at < p.size(); i++, b.at++) { mix[i * 2] += p[b.at] * b.vol; mix[i * 2 + 1] += p[b.at] * b.vol; } if (b.at >= p.size()) b.kind = -1; } }
+====
+auto& p = blips[b.kind]; const size_t n = p.size(); for (int i = 0; i < frames; i++, b.at += b.pitch) { const size_t k = (size_t)b.at; if (k + 1 >= n) { b.at = (float)n; break; } const float f = b.at - (float)k, v = (p[k] + (p[k + 1] - p[k]) * f) * b.vol; mix[i * 2] += v; mix[i * 2 + 1] += v; } if ((size_t)b.at + 1 >= n) b.kind = -1; } } weather_mix(mix.data(), frames);
+>>>>

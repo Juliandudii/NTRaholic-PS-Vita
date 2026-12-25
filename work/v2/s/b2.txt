@@ -1,0 +1,13 @@
+20 load 2
+470 pad left
+473 pad -left
+500 stick l -0.7 0.2
+560 stick l 0 0
+590 shot b2_a
+595 pad +select
+615 shot b2_b
+618 pad -select
+622 finger 1 1200 760
+625 finger 1 up
+636 shot b2_c
+645 bot items off

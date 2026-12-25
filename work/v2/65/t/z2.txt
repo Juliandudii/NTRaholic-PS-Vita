@@ -1,0 +1,55 @@
+20 load 2
+460 state days 12
+470 bot story story0
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+520 bot items off
+690 bot rest 4000
+700 finger 1 600 6
+702 finger 1 600 60
+704 finger 1 600 130
+706 finger 1 600 200
+708 finger 1 600 260
+710 finger 1 up
+730 finger 1 1290 136
+732 finger 1 up
+745 shot z2a
+760 finger 1 1170 136
+762 finger 1 up
+790 shot z2b
+800 pad back
+830 finger 1 600 6
+832 finger 1 600 100
+834 finger 1 600 260
+836 finger 1 up
+850 finger 1 1412 136
+852 finger 1 up
+880 shot z2c
+890 pad back
+920 pad back
+930 finger 1 600 6
+932 finger 1 600 100
+934 finger 1 600 260
+936 finger 1 up
+950 finger 1 1536 136
+952 finger 1 up
+980 shot z2d
+990 pad back
+1020 shot z2e
+1040 finger 1 960 160
+1044 finger 1 960 300
+1048 finger 1 960 460
+1052 finger 1 960 620
+1053 finger 1 up
+1080 shot z2f
+1090 pad back
+1120 finger 1 960 620
+1124 finger 1 960 460
+1128 finger 1 960 300
+1130 finger 1 up
+1150 shot z2g
+1170 finger 1 960 300
+1172 finger 1 up
+1190 shot z2h

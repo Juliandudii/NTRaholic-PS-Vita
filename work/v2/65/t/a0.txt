@@ -1,0 +1,21 @@
+20 load 2
+460 state days 12
+500 app arcade
+540 shot a0a
+560 pad down
+590 shot a0b
+600 pad down
+630 shot a0c
+640 pad up
+644 pad up
+680 pad ok
+700 shot a0d
+720 pad ok
+800 pad ok
+830 shot a0e
+900 pad ok
+930 shot a0f
+1000 pad ok
+1060 shot a0g
+1200 shot a0h
+1210 log play

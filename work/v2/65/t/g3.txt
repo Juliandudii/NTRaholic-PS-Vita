@@ -1,0 +1,15 @@
+20 load 2
+460 state days 12
+470 state money 2345
+480 more bank 1000 12 1000 19 8 550 19 0 0 0 0 0
+490 life
+500 state days 13
+560 life
+570 state days 14
+640 life
+650 state days 19
+720 life
+730 state days 20
+800 life
+810 state days 21
+880 life

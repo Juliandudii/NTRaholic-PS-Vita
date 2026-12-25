@@ -1,0 +1,7 @@
+20 load 2
+470 pad triangle
+500 pad down
+512 pad down
+524 pad down
+530 pad right
+545 shot q2_focus

@@ -1,0 +1,30 @@
+20 load 2
+462 state money 20000
+464 state days 17
+466 state progress 4
+470 apps
+472 game
+480 finger 1 1812 948
+486 finger 1 up
+530 shot r0
+540 pad back
+600 finger 1 1812 948
+606 finger 1 up
+650 finger 1 1360 796
+656 finger 1 up
+700 finger 1 1540 512
+706 finger 1 up
+730 shot r1
+740 finger 1 420 864
+746 finger 1 up
+790 shot r2
+800 pad back
+840 apps
+842 game
+900 load 2
+1360 apps
+1362 game
+1400 load 3
+1860 apps
+1862 game
+1870 shot r3

@@ -1,0 +1,16 @@
+20 load 2
+450 state best_run 900
+452 state money 1000
+460 scene 5
+590 apps
+602 pad ok
+845 ride 9 30
+852 shot r1
+854 ride 37 40
+859 shot r2
+860 ride 37 89.5
+960 shot r3
+962 pad ok
+1210 apps
+1220 scene 5
+1360 shot r4

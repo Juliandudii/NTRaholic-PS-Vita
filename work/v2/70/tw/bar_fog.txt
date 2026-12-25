@@ -1,0 +1,16 @@
+20 load 2
+30 more seed 1004
+290 state nm_first 1
+291 state time 2
+300 scene 1
+630 cam -8.79 13.77 4
+650 finger 1 960 540
+654 finger 1 up
+656 cam off
+1100 pad triangle
+1160 pad back
+1200 cam -8.233 13.21 3.4
+1210 finger 1 960 540
+1214 finger 1 up
+1216 cam off
+1420 quit

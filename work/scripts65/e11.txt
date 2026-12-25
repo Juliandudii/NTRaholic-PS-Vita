@@ -1,0 +1,15 @@
+<<<<
+ float page_age() { return drawing ? drawing->age : 9; }
+====
+ float page_age() { return drawing ? drawing->age : 9; } bool page_leaving() { return drawing && drawing->closing; }
+>>>>
+<<<<
+ lens_on() ? lens_draw() : home_draw(); ui_finger = false;
+====
+ { lens_on() ? lens_draw() : home_draw(); if (!lens_on()) phone_peek(); } ui_finger = false;
+>>>>
+<<<<
+ (pages[i + 1].f == page_slots || pages[i + 1].f == page_shares) && 
+====
+ (pages[i + 1].flags & P_PHONE) && 
+>>>>

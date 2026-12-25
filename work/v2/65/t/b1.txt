@@ -1,0 +1,33 @@
+20 load 2
+460 state days 12
+462 state time 0
+463 state money 900
+464 more garden 3 12 10 12 80 0 1 1 1 1 20 1 0 0 0 0 0 0 48 0 1 0 0 0
+466 more cat 40 2 5 0 3 0 0 0 12 12 1 0 0 0
+470 scene 3
+700 shot b1a
+710 pad triangle
+730 shot b1b
+770 shot b1c
+800 pad ok
+830 shot b1d
+870 shot b1e
+880 pad ok
+900 pad right
+920 pad ok
+930 shot b1f
+960 pad ok
+990 shot b1g
+1010 shot b1h
+1060 pad right
+1080 pad ok
+1110 shot b1i
+1120 pad right
+1130 pad right
+1150 shot b1j
+1160 pad ok
+1185 shot b1k
+1230 shot b1l
+1240 life
+1260 pad back
+1290 shot b1m

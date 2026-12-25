@@ -1,0 +1,2 @@
+import sys; sys.path.insert(0,'/tmp/claude-0/s/686048721286/scratchpad/scripts67'); from sub import sub
+sub('engine/weather.cpp','const float x0 = 22 + X * 1400; const V2 q = e.at(x0 - 96.7f + 3.8f, .5f * x0 + 111 + 13 * Y); splash(q, u, s); }','const float x0 = 22 + X * 1400, y0 = .5f * x0 + 109 + 14 * Y; splash(e.at(x0 - 480 - 1.16f * 270 / 3.24f, y0 - 270 + .30f * 270 / 3.24f), u, s); /* a point of the view the balcony starts with */ }')

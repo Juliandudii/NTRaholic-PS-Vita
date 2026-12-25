@@ -1,0 +1,18 @@
+20 load 2
+455 state days 13
+456 more capsule 1 2 1 1 1 1 3 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 14 2 1 0 0 0
+457 more seed 12345
+470 app capsule
+530 shot f8_a
+540 pad ok
+556 shot f8_b
+570 pad +ok
+600 shot f8_c
+660 pad -ok
+664 shot f8_d
+690 shot f8_e
+710 pad ok
+716 shot f8_f
+760 shot f8_g
+800 pad r
+840 shot f8_h

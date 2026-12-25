@@ -1,0 +1,6 @@
+20 load 2
+440 music
+470 scene 6
+800 music
+1100 music
+1300 music

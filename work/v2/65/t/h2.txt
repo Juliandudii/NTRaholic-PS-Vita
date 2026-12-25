@@ -1,0 +1,7 @@
+20 load 2
+470 show All UI/UI/idle_ui/read_book/delivery
+476 shot h2a
+484 shot h2b
+540 shot h2c
+560 pad ok
+566 shot h2d

@@ -1,0 +1,9 @@
+20 load 2
+460 scene 7
+900 shot hs1
+905 finger 1 1804 160
+907 finger 1 up
+960 shot hs2
+965 finger 1 1290 690
+967 finger 1 up
+1010 shot hs3

@@ -1,0 +1,8 @@
+20 load 2
+460 scene 5
+700 finger 1 1624 372
+706 finger 1 up
+1010 finger 1 600 700
+1013 finger 1 up
+1250 shot f1_a
+1400 shot f1_b

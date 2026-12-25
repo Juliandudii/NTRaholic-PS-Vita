@@ -1,0 +1,9 @@
+20 load 2
+460 scene 4
+705 finger 1 960 500
+708 finger 1 up
+750 shot o9a
+760 pad ok
+800 shot o9b
+900 shot o9c
+1100 where

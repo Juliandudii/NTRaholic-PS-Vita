@@ -1,0 +1,16 @@
+200 pad down
+210 pad down
+220 pad down
+226 pad down
+232 pad down
+240 pad ok
+300 pad down
+310 pad down
+340 pad ok
+346 shot i1a
+356 shot i1b
+420 shot i1c
+430 stick r 0 -1
+470 shot i1d
+480 stick r 0 1
+560 shot i1e

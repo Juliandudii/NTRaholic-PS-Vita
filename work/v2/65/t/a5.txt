@@ -1,0 +1,15 @@
+20 load 2
+460 state days 12
+500 app arcade
+620 finger 1 600 760
+623 finger 1 up
+700 shot a5a
+749 finger 1 600 500
+752 finger 1 up
+840 finger 1 600 500
+843 finger 1 up
+980 finger 1 600 500
+983 finger 1 up
+760 shot a5b
+770 shot a5c
+870 shot a5d

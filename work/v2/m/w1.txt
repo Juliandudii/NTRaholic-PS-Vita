@@ -1,0 +1,8 @@
+20 load 2
+460 scene 1
+700 treeall UI 14
+701 treeall sprite 14
+702 treeall Sprite 14
+703 treeall Canvas 14
+704 treeall timeline 14
+705 treeall Timeline 14

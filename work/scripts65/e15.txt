@@ -1,0 +1,35 @@
+<<<<
+black = std::min(1.f, black + dt / .22f);
+====
+black = std::min(1.f, black + std::min(dt, .05f) / (ui_calm ? .22f : .34f));
+>>>>
+<<<<
+black -= std::min(dt, .05f) / .4f;
+====
+black -= std::min(dt, .05f) / (ui_calm ? .4f : .62f);
+>>>>
+<<<<
+  ui_dead = true; draw_toasts();
+====
+  ui_dead = true; fx_draw(); draw_toasts();
+>>>>
+<<<<
+ if (black > 0) ui_rect({0, -2, 960, 544}, ink(0, black));
+====
+ if (black > 0) { if (ui_calm) ui_rect({0, -2, 960, 544}, ink(0, black)); else fx_curtain(1 - black, {480, 300}); }
+>>>>
+<<<<
+if (out && t.in < .02f) { toasts.erase(toasts.begin() + (long)i); continue; } float k = t.in;
+====
+if (out && t.in < .02f) { toasts.erase(toasts.begin() + (long)i); continue; } float k = t.in; t.age += ui_in.dt; const float pop = out || ui_calm ? 1 : .8f + .2f * out_back(t.age / .32f, 2.2f);
+>>>>
+<<<<
+ bw, h}; if (own) { ui_round(b, 10, fade(C_INK, .92f * k));
+====
+ bw, h}; if (pop != 1) ui_push(b.mid(), pop); if (own) { ui_round(b, 10, fade(C_INK, .92f * k));
+>>>>
+<<<<
+ l[j], fade(own ? C_PAPER : K_YELLOW, k)); y += (low ? -1 : 1) * (h + 8) * k; i++; } }
+====
+ l[j], fade(own ? C_PAPER : K_YELLOW, k)); if (pop != 1) ui_pop(); y += (low ? -1 : 1) * (h + 8) * k; i++; } }
+>>>>

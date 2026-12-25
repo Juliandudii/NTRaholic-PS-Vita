@@ -1,0 +1,25 @@
+20 load 2
+470 bot story story0
+500 hide Storyies/Stories/left
+500 hide Storyies/Stories/right
+500 hide Storyies/Stories/middle
+500 hide Storyies/Stories/items
+700 finger 1 600 8
+701 finger 1 600 37
+702 finger 1 600 66
+703 finger 1 600 95
+704 finger 1 600 124
+705 finger 1 600 153
+706 finger 1 600 182
+707 finger 1 600 211
+708 finger 1 600 240
+709 finger 1 up
+740 shot d4a
+750 pad right
+752 pad right
+760 pad ok
+775 shot d4c
+790 pad ok
+810 shot d4d
+830 pad back
+860 shot d4e

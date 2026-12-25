@@ -1,0 +1,13 @@
+20 load 2
+470 show All UI/UI/idle_ui/calendar
+540 finger 1 1200 500
+542 finger 1 1100 500
+544 finger 1 900 500
+546 finger 1 700 500
+547 shot d1a
+548 finger 1 up
+552 shot d1b
+600 shot d1c
+620 pad l
+626 shot d1d
+660 shot d1e

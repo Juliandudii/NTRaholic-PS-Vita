@@ -1,0 +1,31 @@
+20 load 2
+470 finger 1 1812 948
+476 finger 1 up
+520 finger 1 1744 576
+526 finger 1 up
+562 finger 1 1540 468
+568 finger 1 up
+580 finger 1 680 868
+586 finger 1 up
+600 apps
+602 finger 1 1552 944
+608 finger 1 up
+640 shot h1
+650 finger 1 1360 796
+656 finger 1 up
+700 finger 1 1540 512
+706 finger 1 up
+730 finger 1 420 864
+736 finger 1 up
+770 shot h2
+780 apps
+782 load 2
+1240 apps
+1242 load 3
+1700 apps
+1702 state days 13
+1760 apps
+1762 load 3
+2220 apps
+2222 state days 13
+2280 apps

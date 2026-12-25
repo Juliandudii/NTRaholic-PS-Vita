@@ -1,0 +1,6 @@
+<<<<
+      if (e.cmd == "apps") { void apps_log(); apps_log(); } /* the next hint, the shares, the day's order */
+====
+      if (e.cmd == "apps") { void apps_log(); apps_log(); } /* the next hint, the shares, the day's order */
+      if (e.cmd == "life") { void life_log(); life_log(); } /* the weather, the tasks, the balcony ... */ if (e.cmd == "feat") { char w[40]; int n = 1; void feat(const char*, int); if (sscanf(e.a.c_str(), "%39s %d", w, &n) >= 1) feat(w, n); } if (e.cmd == "report") { void report_open(); report_open(); } if (e.cmd == "app") { bool life_open(const std::string&); if (!life_open(e.a)) LOG("no app %s", e.a.c_str()); } if (e.cmd == "more") { size_t k = e.a.find(' '); void more_set(const char*, const std::string&); more_set(e.a.substr(0, k).c_str(), k == std::string::npos ? "" : e.a.substr(k + 1)); }
+>>>>

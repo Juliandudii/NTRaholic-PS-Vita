@@ -1,0 +1,13 @@
+20 load 2
+470 pad triangle
+540 pad r
+600 pad ok
+602 shot d2a
+604 shot d2b
+607 shot d2c
+611 shot d2d
+640 shot d2e
+700 pad back
+702 shot d2f
+705 shot d2g
+730 shot d2h

@@ -1,0 +1,5 @@
+#!/bin/bash
+# safeset.sh <suffix>: places, changes of place and a story with the setting "Safe pictures" on the simulated console
+S=/tmp/claude-0/s/686048721286/scratchpad; cd $S; X=$1
+one() { n=${1%%|*}; r=${1#*|}; t=${r%%|*}; c=${r#*|}; T=400 ./sg.sh safe_$n$X $t $S/v2/61/safe/sv "$c" > /dev/null 2>&1; l=simg/safe_$n$X/log; echo "$n: $(grep -c "safe pictures" $l) safe, refused $(grep -c REFUSED $l), $(grep "exit code\|uncaught" $l | tr '\n' ' ') places $(grep -c "\[speed\]" $l); $(grep "\[speed\]" $l | grep -o "memory:.*" | tr '\n' '|' | cut -c1-420)"; }
+export -f one; export S X; printf '%s\0' "home|1000|20 load 2" "street|1000|20 load 2;460 scene 1" "round|2600|20 load 2;460 scene 1;800 scene 2;1200 scene 7;1500 scene 2;1900 scene 3;2200 scene 2" "minis|2400|20 load 2;460 scene 5;700 pad ok;1200 scene 2;1500 scene 6;1700 pad ok;2100 scene 2" "story|2400|20 load 2;460 speed 6;470 story story4" "zoom|1000|20 load 2;480 pad +l;640 pad -l;650 pad +r;890 pad -r" | xargs -0 -P 4 -I{} bash -c 'one "$1"' _ {}

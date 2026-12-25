@@ -1,0 +1,5 @@
+20 load 2
+470 show All UI/UI/idle_ui/gotobed
+472 hide All UI/UI/idle_ui/notice_system
+520 shot s3
+525 bot items off

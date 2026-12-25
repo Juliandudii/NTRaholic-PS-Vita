@@ -1,0 +1,10 @@
+20 load 2
+450 state best_run 900
+451 state salary 330
+452 state money 1000
+460 scene 5
+602 pad ok
+700 ride 9 30
+1000 shot q0
+1002 pad ok
+1250 apps
